@@ -1,0 +1,10 @@
+API INFORMATION
+Swagger: http://localhost:8088/swagger-ui/index.html
+Gateway base URL: http://localhost:8080
+Endpoints:
+- POST /api/sms/send
+- GET /api/sms
+- GET /actuator/health
+
+========== SMS SERVICE ==========
+Records outgoing SMS requests and simulates delivery with the SIMULATED status for local testing. SMS is available through Gateway only for callers supplying a Bearer JWT.

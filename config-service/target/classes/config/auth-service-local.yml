@@ -1,0 +1,16 @@
+server:
+  port: 8092
+spring:
+  datasource:
+    url: "jdbc:h2:mem:auth;MODE=PostgreSQL;DB_CLOSE_DELAY=-1"
+    username: sa
+    password: ""
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+  flyway:
+    enabled: false
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka/

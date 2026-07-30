@@ -1,0 +1,10 @@
+server: { port: 8085 }
+spring:
+  application: { name: order-service }
+  datasource:
+    url: "${ORDER_DATABASE_URL:jdbc:postgresql://localhost:5432/fooddelivery}"
+    username: "${ORDER_DATABASE_USERNAME:food}"
+    password: "${ORDER_DATABASE_PASSWORD:food}"
+  jpa: { hibernate: { ddl-auto: validate }, open-in-view: false }
+  flyway: { enabled: true }
+features: { kafka: { enabled: false } }

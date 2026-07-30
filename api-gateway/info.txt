@@ -1,0 +1,11 @@
+API INFORMATION
+Swagger: individual service Swagger pages are listed in each service info.txt
+Base URL: http://localhost:8080
+Endpoints:
+- /api/auth/**
+- /api/users/**, /api/restaurants/**, /api/menus/**, /api/orders/**
+- /api/deliveries/**, /api/notifications/**, /api/sms/**
+- GET /actuator/health
+
+========== API GATEWAY ==========
+The single public entry point for all platform APIs. It discovers services through Eureka, routes calls using load-balanced service IDs, allows unauthenticated registration/login only, and enforces Bearer JWT validation on every other API request.

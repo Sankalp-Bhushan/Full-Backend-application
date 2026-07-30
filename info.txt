@@ -1,0 +1,248 @@
+You are a senior Java backend architect and engineer. Generate a complete, runnable backend codebase for a **Food Delivery Platform** using **Java + Spring Boot microservices**.
+
+I will provide the target folder path. Create all source code, configs, Docker assets, tests, and documentation inside that folder. The output must be a working multi-service backend that I can run with Postman first, and later connect to a UI.
+
+## Core requirements
+
+1. Use this stack:
+
+   * Java
+   * Spring Boot
+   * Spring Security
+   * JWT Authentication
+   * PostgreSQL
+   * Redis
+   * Kafka
+   * Docker
+   * Docker Compose
+   * Spring Cloud / microservices
+   * Swagger / OpenAPI
+   * JUnit
+   * Mockito
+
+2. Follow a proper microservices architecture.
+
+3. Include these services at minimum:
+
+   * API Gateway
+   * Config Service
+   * Eureka Discovery Server
+   * Auth Service
+   * User Service
+   * Restaurant Service
+   * Menu Service
+   * Order Service
+   * Delivery Service
+   * Notification Service
+   * SMS Service
+   * Common/shared utility module if needed
+
+4. The system must be configurable so that:
+
+   * If Redis is available/configured, use Redis caching.
+   * If Redis is not available, the application must still work normally without crashing.
+   * If Kafka is available/configured, publish/consume events through Kafka.
+   * If Kafka is not available, the application must still work normally using a fallback synchronous or in-memory approach.
+   * This behavior should be controlled by configuration flags/profiles and sensible defaults.
+
+5. Wrap every service in Docker.
+
+6. Provide Docker Compose so the entire platform can be started with one command.
+
+7. Support building either:
+
+   * executable JARs
+   * WAR files
+     Make this configurable per service or at least via build profiles.
+
+8. Use Swagger/OpenAPI:
+
+   * Each service must expose its own API documentation.
+   * There should also be a centralized way to discover/document all services registered in Eureka.
+   * The API gateway should route requests cleanly.
+
+9. Implement centralized logging:
+
+   * consistent log format
+   * trace/correlation id propagation across services
+   * logs suitable for troubleshooting distributed requests
+
+10. Implement testing:
+
+* unit tests using JUnit and Mockito
+* controller/service tests
+* at least basic integration tests where appropriate
+* tests should be runnable from the root or per service
+
+## Functional scope
+
+Build a realistic food delivery backend with at least these flows:
+
+* Register and login users
+* JWT-based authentication and role-based access control
+* Browse restaurants
+* Browse menus
+* Place an order
+* Track order status
+* Simulate delivery assignment
+* Send notifications
+* Send SMS alerts through the SMS service
+* Publish order-related events through Kafka when enabled
+* Cache frequently accessed restaurant/menu data through Redis when enabled
+
+## Architecture rules
+
+* Use microservice boundaries cleanly.
+* Keep each service independently buildable and runnable.
+* Use REST APIs for service endpoints.
+* Use synchronous REST where needed and asynchronous events where appropriate.
+* Use the Config Service and Eureka properly.
+* The API Gateway should be the entry point for client requests.
+* Avoid tight coupling between services.
+* Prefer DTOs over exposing persistence entities directly.
+
+## Data requirements
+
+Use PostgreSQL for persistence.
+
+Suggested entities:
+
+* User
+* Restaurant
+* MenuItem
+* Order
+* OrderItem
+* Delivery
+* Notification
+* Role / Permission as needed
+
+Design schemas sensibly and include migrations if you choose Flyway or Liquibase.
+
+## Eventing requirements
+
+When Kafka is enabled:
+
+* Order created event
+* Order status changed event
+* Delivery assigned event
+* Notification event
+* SMS event
+
+When Kafka is disabled:
+
+* Use a fallback mechanism that still lets the business flow work.
+* Do not break the application.
+
+## Redis requirements
+
+When Redis is enabled:
+
+* cache restaurant list
+* cache restaurant/menu details
+* add cache invalidation where appropriate
+
+When Redis is disabled:
+
+* continue operating normally with database access only
+
+## API requirements
+
+Provide clean REST endpoints with request/response DTOs.
+
+At minimum include endpoints for:
+
+* auth/register
+* auth/login
+* restaurants CRUD or read + admin management
+* menus CRUD or read + admin management
+* orders create/list/status update
+* delivery assign/status
+* notifications view/list
+* health/readiness endpoints
+
+Use proper HTTP status codes, validation, and global exception handling.
+
+## Swagger requirements
+
+* Use OpenAPI/Swagger annotations.
+* Make documentation easy to open in browser.
+* Keep docs discoverable per service.
+* Gateway should not hide service docs; route them correctly or expose links clearly.
+
+## Build and runtime requirements
+
+* Provide a root-level Docker Compose file that starts:
+
+  * PostgreSQL
+  * Redis
+  * Kafka
+  * Zookeeper if needed
+  * Eureka
+  * Config Server
+  * API Gateway
+  * all microservices
+
+* Ensure service dependencies and startup order are handled reasonably.
+
+* Add health checks if useful.
+
+* Make environment variables configurable.
+
+* Use profiles for local/dev/test.
+
+## Code quality requirements
+
+* Use clean package structure.
+* Use Lombok only if it keeps code simpler; do not overuse it.
+* Follow best practices for Spring Boot.
+* Keep modules maintainable.
+* Add README files.
+* Include example Postman collection or at least sample API requests in documentation.
+* Add sample seed data if helpful for local testing.
+
+## Deliverables
+
+Generate:
+
+* complete code for all services
+* shared/common modules if needed
+* build files
+* Dockerfiles
+* Docker Compose
+* config files
+* test files
+* README with run instructions
+* API endpoint summary
+* notes on how to enable/disable Redis and Kafka
+* notes on how to build jar vs war
+
+## Output rules
+
+1. First, create the project structure.
+2. Then generate code service by service.
+3. Ensure the project compiles conceptually and the modules fit together.
+4. Do not leave TODOs for major missing parts.
+5. Prefer correctness and completeness over minimalism.
+6. If any assumption is needed, choose the most practical default and explain it briefly in comments or README.
+
+## Suggested domain behavior
+
+* A customer can register, login, view restaurants, add items, place an order, and see the order status.
+* An admin can manage restaurants and menus.
+* An order triggers downstream processing through Kafka if enabled.
+* Notification and SMS services react to order events.
+* Delivery service can assign a rider and update delivery status.
+* Caching should improve restaurant/menu reads when enabled.
+
+## Important implementation notes
+
+* The code must be ready to run locally.
+* Use only standard, widely used Spring libraries.
+* Keep service-to-service communication simple and understandable.
+* Provide sensible defaults for ports and config values.
+* Make sure the code works even when Redis or Kafka are turned off.
+* Make the gateway and Eureka registration work properly.
+* Include separate application.yml files for each service.
+
+Now generate the full backend codebase inside the provided folder path.
+Project Path:- "C:\Full-Backend-application"

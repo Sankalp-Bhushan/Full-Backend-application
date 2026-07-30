@@ -1,0 +1,5 @@
+spring:
+  main:
+    web-application-type: reactive
+  config:
+    import: optional:configserver:http://localhost:8888

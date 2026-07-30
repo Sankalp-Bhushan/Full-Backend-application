@@ -1,0 +1,1 @@
+This folder had jdk-21.0.11 and apache-maven-3.9.16.

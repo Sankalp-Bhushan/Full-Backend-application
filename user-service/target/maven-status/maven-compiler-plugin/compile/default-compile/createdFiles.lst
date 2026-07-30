@@ -1,0 +1,9 @@
+com\fooddelivery\user\AppUser.class
+com\fooddelivery\user\UserRequest.class
+com\fooddelivery\user\UserSeedData.class
+com\fooddelivery\user\UserService.class
+com\fooddelivery\user\UserResponse.class
+com\fooddelivery\user\UserApplication.class
+com\fooddelivery\user\UserRepository.class
+com\fooddelivery\user\CreateUserRequest.class
+com\fooddelivery\user\UserController.class

@@ -1,0 +1,9 @@
+API INFORMATION
+Swagger: not applicable; this is an infrastructure service
+Eureka dashboard: http://localhost:8761
+Endpoints:
+- GET /eureka/apps
+- GET /actuator/health
+
+========== DISCOVERY SERVICE ==========
+Eureka registry for all runnable microservices. Services register here and API Gateway uses the registry to route load-balanced requests.

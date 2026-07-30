@@ -1,0 +1,9 @@
+API INFORMATION
+Swagger: not applicable; this is an infrastructure service
+Base URL: http://localhost:8888
+Endpoints:
+- GET /{application}/{profile}
+- GET /actuator/health
+
+========== CONFIG SERVICE ==========
+Centralized native configuration server for local profiles. It supplies H2, Eureka, and Gateway route settings to all runnable services at startup.

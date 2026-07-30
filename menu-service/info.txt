@@ -1,0 +1,10 @@
+API INFORMATION
+Swagger: http://localhost:8084/swagger-ui/index.html
+Gateway base URL: http://localhost:8080
+Endpoints:
+- GET /api/menus/restaurant/{restaurantId}
+- POST /api/menus
+- GET /actuator/health
+
+========== MENU SERVICE ==========
+Stores available menu items for restaurants and exposes restaurant-specific menus. Local H2 includes Paneer Tikka and Butter Naan for restaurant 1; Gateway requests require a Bearer JWT.

@@ -1,0 +1,10 @@
+API INFORMATION
+Swagger: http://localhost:8092/swagger-ui/index.html
+Gateway base URL: http://localhost:8080
+Endpoints:
+- POST /api/auth/register
+- POST /api/auth/login
+- GET /actuator/health
+
+========== AUTH SERVICE ==========
+Creates customer accounts and authenticates seeded or registered users. Login returns the Bearer JWT used for all protected Gateway APIs. Local H2 seed accounts are customer@example.com, admin@example.com, and rider@example.com; each uses password123.

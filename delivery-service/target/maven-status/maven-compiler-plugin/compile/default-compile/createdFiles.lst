@@ -1,0 +1,10 @@
+com\fooddelivery\delivery\DeliveryResponse.class
+com\fooddelivery\delivery\AssignDeliveryRequest.class
+com\fooddelivery\delivery\DeliverySeedData.class
+com\fooddelivery\delivery\DeliveryApplication.class
+com\fooddelivery\delivery\Delivery.class
+com\fooddelivery\delivery\DeliveryStatus.class
+com\fooddelivery\delivery\DeliveryRepository.class
+com\fooddelivery\delivery\DeliveryController.class
+com\fooddelivery\delivery\DeliveryStatusRequest.class
+com\fooddelivery\delivery\DeliveryService.class

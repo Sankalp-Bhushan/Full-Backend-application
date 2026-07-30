@@ -1,0 +1,11 @@
+API INFORMATION
+Swagger: http://localhost:8083/swagger-ui/index.html
+Gateway base URL: http://localhost:8080
+Endpoints:
+- GET /api/restaurants
+- GET /api/restaurants/{id}
+- POST /api/restaurants
+- GET /actuator/health
+
+========== RESTAURANT SERVICE ==========
+Maintains restaurant listings used by the food-delivery platform. Local H2 starts with Spice House and Pasta Corner; Gateway requests require a Bearer JWT.

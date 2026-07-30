@@ -1,0 +1,9 @@
+server: { port: 8087 }
+spring:
+  application: { name: notification-service }
+  datasource:
+    url: "${NOTIFICATION_DATABASE_URL:jdbc:postgresql://localhost:5432/fooddelivery}"
+    username: "${NOTIFICATION_DATABASE_USERNAME:food}"
+    password: "${NOTIFICATION_DATABASE_PASSWORD:food}"
+  jpa: { hibernate: { ddl-auto: validate }, open-in-view: false }
+  flyway: { enabled: true }

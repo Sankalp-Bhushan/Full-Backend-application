@@ -1,0 +1,10 @@
+server: { port: 8083 }
+spring:
+  application: { name: restaurant-service }
+  datasource:
+    url: ${RESTAURANT_DATABASE_URL:jdbc:postgresql://localhost:5432/fooddelivery}
+    username: ${RESTAURANT_DATABASE_USERNAME:food}
+    password: ${RESTAURANT_DATABASE_PASSWORD:food}
+  jpa: { hibernate: { ddl-auto: validate }, open-in-view: false }
+  flyway: { enabled: true }
+features: { redis: { enabled: false } }

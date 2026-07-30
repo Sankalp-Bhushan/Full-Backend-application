@@ -1,0 +1,9 @@
+server: { port: 8081 }
+spring:
+  application: { name: auth-service }
+  datasource:
+    url: ${AUTH_DATABASE_URL:jdbc:postgresql://localhost:5432/fooddelivery}
+    username: ${AUTH_DATABASE_USERNAME:food}
+    password: ${AUTH_DATABASE_PASSWORD:food}
+  jpa: { hibernate: { ddl-auto: validate }, open-in-view: false }
+  flyway: { enabled: true }

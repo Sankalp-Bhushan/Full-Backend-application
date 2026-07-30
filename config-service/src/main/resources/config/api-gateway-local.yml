@@ -1,0 +1,145 @@
+eureka:
+  instance:
+    prefer-ip-address: true
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
+spring:
+  cloud:
+    gateway:
+      globalcors:
+        add-to-simple-url-handler-mapping: true
+        cors-configurations:
+          '[/**]':
+            allowedOrigins: http://localhost:5173
+            allowedMethods: "*"
+            allowedHeaders: "*"
+      routes:
+        - id: swagger-auth
+          uri: http://localhost:8092
+          predicates: [ "Path=/api/swagger/auth/**" ]
+          filters: [ 'RewritePath=/api/swagger/auth/(?<segment>.*), /${segment}', "RemoveResponseHeader=X-Frame-Options" ]
+        - id: swagger-config
+          uri: http://localhost:8888
+          predicates: [ "Path=/api/swagger/config/**" ]
+          filters: [ 'RewritePath=/api/swagger/config/(?<segment>.*), /${segment}', "RemoveResponseHeader=X-Frame-Options" ]
+        - id: swagger-user
+          uri: http://localhost:8082
+          predicates: [ "Path=/api/swagger/user/**" ]
+          filters: [ 'RewritePath=/api/swagger/user/(?<segment>.*), /${segment}', "RemoveResponseHeader=X-Frame-Options" ]
+        - id: swagger-restaurant
+          uri: http://localhost:8083
+          predicates: [ "Path=/api/swagger/restaurant/**" ]
+          filters: [ 'RewritePath=/api/swagger/restaurant/(?<segment>.*), /${segment}', "RemoveResponseHeader=X-Frame-Options" ]
+        - id: swagger-menu
+          uri: http://localhost:8084
+          predicates: [ "Path=/api/swagger/menu/**" ]
+          filters: [ 'RewritePath=/api/swagger/menu/(?<segment>.*), /${segment}', "RemoveResponseHeader=X-Frame-Options" ]
+        - id: swagger-order
+          uri: http://localhost:8085
+          predicates: [ "Path=/api/swagger/order/**" ]
+          filters: [ 'RewritePath=/api/swagger/order/(?<segment>.*), /${segment}', "RemoveResponseHeader=X-Frame-Options" ]
+        - id: swagger-delivery
+          uri: http://localhost:8086
+          predicates: [ "Path=/api/swagger/delivery/**" ]
+          filters: [ 'RewritePath=/api/swagger/delivery/(?<segment>.*), /${segment}', "RemoveResponseHeader=X-Frame-Options" ]
+        - id: swagger-notification
+          uri: http://localhost:8087
+          predicates: [ "Path=/api/swagger/notification/**" ]
+          filters: [ 'RewritePath=/api/swagger/notification/(?<segment>.*), /${segment}', "RemoveResponseHeader=X-Frame-Options" ]
+        - id: swagger-sms
+          uri: http://localhost:8088
+          predicates: [ "Path=/api/swagger/sms/**" ]
+          filters: [ 'RewritePath=/api/swagger/sms/(?<segment>.*), /${segment}', "RemoveResponseHeader=X-Frame-Options" ]
+        - id: docs-auth
+          uri: http://localhost:8092
+          predicates: [ "Path=/api/openapi/auth" ]
+          filters: [ "SetPath=/v3/api-docs" ]
+        - id: docs-user
+          uri: http://localhost:8082
+          predicates: [ "Path=/api/openapi/user" ]
+          filters: [ "SetPath=/v3/api-docs" ]
+        - id: docs-restaurant
+          uri: http://localhost:8083
+          predicates: [ "Path=/api/openapi/restaurant" ]
+          filters: [ "SetPath=/v3/api-docs" ]
+        - id: docs-menu
+          uri: http://localhost:8084
+          predicates: [ "Path=/api/openapi/menu" ]
+          filters: [ "SetPath=/v3/api-docs" ]
+        - id: docs-delivery
+          uri: http://localhost:8086
+          predicates: [ "Path=/api/openapi/delivery" ]
+          filters: [ "SetPath=/v3/api-docs" ]
+        - id: docs-notification
+          uri: http://localhost:8087
+          predicates: [ "Path=/api/openapi/notification" ]
+          filters: [ "SetPath=/v3/api-docs" ]
+        - id: docs-order
+          uri: http://localhost:8085
+          predicates: [ "Path=/api/openapi/order" ]
+          filters: [ "SetPath=/v3/api-docs" ]
+        - id: docs-config
+          uri: http://localhost:8888
+          predicates: [ "Path=/api/openapi/config" ]
+          filters: [ "SetPath=/v3/api-docs" ]
+        - id: docs-users
+          uri: http://localhost:8082
+          predicates: [ "Path=/api/openapi/users" ]
+          filters: [ "SetPath=/v3/api-docs" ]
+        - id: docs-restaurants
+          uri: http://localhost:8083
+          predicates: [ "Path=/api/openapi/restaurants" ]
+          filters: [ "SetPath=/v3/api-docs" ]
+        - id: docs-menus
+          uri: http://localhost:8084
+          predicates: [ "Path=/api/openapi/menus" ]
+          filters: [ "SetPath=/v3/api-docs" ]
+        - id: docs-orders
+          uri: http://localhost:8085
+          predicates: [ "Path=/api/openapi/orders" ]
+          filters: [ "SetPath=/v3/api-docs" ]
+        - id: docs-deliveries
+          uri: http://localhost:8086
+          predicates: [ "Path=/api/openapi/deliveries" ]
+          filters: [ "SetPath=/v3/api-docs" ]
+        - id: docs-notifications
+          uri: http://localhost:8087
+          predicates: [ "Path=/api/openapi/notifications" ]
+          filters: [ "SetPath=/v3/api-docs" ]
+        - id: docs-sms
+          uri: http://localhost:8088
+          predicates: [ "Path=/api/openapi/sms" ]
+          filters: [ "SetPath=/v3/api-docs" ]
+        - id: discovery-admin
+          uri: http://localhost:8761
+          predicates: [ "Path=/eureka/**" ]
+        - id: auth
+          uri: http://localhost:8092
+          predicates: [ "Path=/api/auth/**" ]
+        - id: sms
+          uri: lb://SMS-SERVICE
+          predicates: [ "Path=/api/sms/**" ]
+        - id: users
+          uri: lb://USER-SERVICE
+          predicates: [ "Path=/api/users/**" ]
+        - id: restaurants
+          uri: lb://RESTAURANT-SERVICE
+          predicates: [ "Path=/api/restaurants/**" ]
+        - id: menus
+          uri: lb://MENU-SERVICE
+          predicates: [ "Path=/api/menus/**" ]
+        - id: orders
+          uri: lb://ORDER-SERVICE
+          predicates: [ "Path=/api/orders/**" ]
+        - id: deliveries
+          uri: lb://DELIVERY-SERVICE
+          predicates: [ "Path=/api/deliveries/**" ]
+        - id: notifications
+          uri: lb://NOTIFICATION-SERVICE
+          predicates: [ "Path=/api/notifications/**" ]
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,gateway

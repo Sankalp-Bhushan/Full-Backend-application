@@ -1,0 +1,3 @@
+com\fooddelivery\gateway\JwtGatewayFilter.class
+com\fooddelivery\gateway\GatewayOpenApiController.class
+com\fooddelivery\gateway\GatewayApplication.class

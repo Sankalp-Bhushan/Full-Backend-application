@@ -1,0 +1,11 @@
+API INFORMATION
+Swagger: http://localhost:8087/swagger-ui/index.html
+Gateway base URL: http://localhost:8080
+Endpoints:
+- POST /api/notifications
+- GET /api/notifications
+- PATCH /api/notifications/{id}/read
+- GET /actuator/health
+
+========== NOTIFICATION SERVICE ==========
+Persists in-app messages for users and supports read-state tracking. Local H2 starts with an order notification; Gateway requests require a Bearer JWT.

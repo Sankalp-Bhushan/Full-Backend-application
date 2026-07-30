@@ -1,0 +1,7 @@
+API INFORMATION
+Development URL: http://localhost:5173
+Gateway URL: http://localhost:8080 (override with VITE_GATEWAY_URL)
+Commands: npm install, npm run dev, npm run build
+
+========== WEB UI ==========
+React operations console for the Food Delivery Platform. It logs in through API Gateway, stores the JWT locally, and uses it for all protected service calls.

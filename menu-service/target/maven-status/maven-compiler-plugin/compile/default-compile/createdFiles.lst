@@ -1,0 +1,8 @@
+com\fooddelivery\menu\MenuController.class
+com\fooddelivery\menu\MenuItemResponse.class
+com\fooddelivery\menu\MenuItem.class
+com\fooddelivery\menu\MenuSeedData.class
+com\fooddelivery\menu\CreateMenuItemRequest.class
+com\fooddelivery\menu\MenuService.class
+com\fooddelivery\menu\MenuItemRepository.class
+com\fooddelivery\menu\MenuApplication.class

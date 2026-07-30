@@ -1,0 +1,2 @@
+/** @type {import('tailwindcss').Config} */
+export default { content: ['./index.html', './src/**/*.{js,jsx}'], theme: { extend: { colors: { tomato: { 50:'#fff4f2',100:'#ffe7e2',300:'#f7aa9d',500:'#ef4b36',600:'#dc3c29',700:'#bd301f' } }, boxShadow: { float:'0 12px 30px rgba(25,28,32,.10)' }, animation: { 'slide-up':'slide-up .32s ease-out', pop:'pop .24s ease-out' }, keyframes: { 'slide-up':{'0%':{opacity:0,transform:'translateY(12px)'},'100%':{opacity:1,transform:'translateY(0)'}},pop:{'0%':{transform:'scale(.92)'},'100%':{transform:'scale(1)'}} } } }, plugins: [] }

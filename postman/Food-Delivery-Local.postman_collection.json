@@ -1,0 +1,1032 @@
+{
+  "info": {
+    "_postman_id": "4cc1a6de-5d23-4ded-8d4c-5e2609fbd001",
+    "name": "Food Delivery Platform - Complete Local APIs",
+    "description": "Generated from the live Springdoc documents. Run Login and store JWT first. Every request description contains a copy-ready cURL example.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "auth": {
+    "type": "bearer",
+    "bearer": [
+      {
+        "key": "token",
+        "value": "{{accessToken}}",
+        "type": "string"
+      }
+    ]
+  },
+  "variable": [
+    {
+      "key": "gatewayUrl",
+      "value": "http://localhost:8080"
+    },
+    {
+      "key": "configUrl",
+      "value": "http://localhost:8888"
+    },
+    {
+      "key": "discoveryUrl",
+      "value": "http://localhost:8761"
+    },
+    {
+      "key": "accessToken",
+      "value": ""
+    },
+    {
+      "key": "loginEmail",
+      "value": "admin@example.com"
+    },
+    {
+      "key": "loginPassword",
+      "value": ""
+    },
+    {
+      "key": "registrationEmail",
+      "value": "postman.demo@example.com"
+    },
+    {
+      "key": "registrationPassword",
+      "value": ""
+    },
+    {
+      "key": "userId",
+      "value": "1"
+    },
+    {
+      "key": "riderId",
+      "value": "2"
+    },
+    {
+      "key": "restaurantId",
+      "value": "1"
+    },
+    {
+      "key": "menuItemId",
+      "value": "1"
+    },
+    {
+      "key": "orderId",
+      "value": "1"
+    },
+    {
+      "key": "deliveryId",
+      "value": "1"
+    },
+    {
+      "key": "notificationId",
+      "value": "1"
+    },
+    {
+      "key": "configApplication",
+      "value": "order-service"
+    },
+    {
+      "key": "configProfile",
+      "value": "local"
+    },
+    {
+      "key": "configLabel",
+      "value": "main"
+    },
+    {
+      "key": "configPath",
+      "value": "application.yml"
+    }
+  ],
+  "item": [
+    {
+      "name": "00 - Platform and Discovery",
+      "item": [
+        {
+          "name": "Gateway health",
+          "request": {
+            "method": "GET",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [],
+            "url": "{{gatewayUrl}}/actuator/health",
+            "description": "Checks the API Gateway health endpoint.\n\ncURL\n```bash\ncurl --request GET '{{gatewayUrl}}/actuator/health'\n```"
+          }
+        },
+        {
+          "name": "Eureka registered applications",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{gatewayUrl}}/eureka/apps",
+            "description": "Lists the applications currently registered in Eureka.\n\ncURL\n```bash\ncurl --request GET '{{gatewayUrl}}/eureka/apps' \\\n  --header 'Authorization: Bearer {{accessToken}}'\n```"
+          }
+        }
+      ]
+    },
+    {
+      "name": "01 - Authentication",
+      "item": [
+        {
+          "name": "Register customer",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{gatewayUrl}}/api/auth/register",
+            "description": "OpenAPI operation POST /api/auth/register.\n\ncURL\n```bash\ncurl --request POST '{{gatewayUrl}}/api/auth/register' \\\n  --header 'Content-Type: application/json' \\\n  --data-raw '{\n  \"email\": \"{{registrationEmail}}\",\n  \"password\": \"{{registrationPassword}}\"\n}'\n```",
+            "auth": {
+              "type": "noauth"
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"{{registrationEmail}}\",\n  \"password\": \"{{registrationPassword}}\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "Login and store JWT",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const body = pm.response.json();",
+                  "pm.collectionVariables.set(\"accessToken\", body.accessToken);",
+                  "pm.test(\"accessToken was saved\", () => pm.expect(body.accessToken).to.exist);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{gatewayUrl}}/api/auth/login",
+            "description": "OpenAPI operation POST /api/auth/login.\n\ncURL\n```bash\ncurl --request POST '{{gatewayUrl}}/api/auth/login' \\\n  --header 'Content-Type: application/json' \\\n  --data-raw '{\n  \"email\": \"{{loginEmail}}\",\n  \"password\": \"{{loginPassword}}\"\n}'\n```",
+            "auth": {
+              "type": "noauth"
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"{{loginEmail}}\",\n  \"password\": \"{{loginPassword}}\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "02 - Users",
+      "item": [
+        {
+          "name": "Update user",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{gatewayUrl}}/api/users/{{userId}}",
+            "description": "OpenAPI operation PUT /api/users/{id}.\n\ncURL\n```bash\ncurl --request PUT '{{gatewayUrl}}/api/users/{{userId}}' \\\n  --header 'Authorization: Bearer {{accessToken}}' \\\n  --header 'Content-Type: application/json' \\\n  --data-raw '{\n  \"name\": \"Updated Postman Customer\",\n  \"phone\": \"+919999999998\"\n}'\n```",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"Updated Postman Customer\",\n  \"phone\": \"+919999999998\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "List users",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{gatewayUrl}}/api/users",
+            "description": "OpenAPI operation GET /api/users.\n\ncURL\n```bash\ncurl --request GET '{{gatewayUrl}}/api/users' \\\n  --header 'Authorization: Bearer {{accessToken}}'\n```"
+          }
+        },
+        {
+          "name": "Create user",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const body = pm.response.json();",
+                  "pm.collectionVariables.set(\"userId\", body.id);",
+                  "pm.test(\"userId was saved\", () => pm.expect(body.id).to.exist);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{gatewayUrl}}/api/users",
+            "description": "OpenAPI operation POST /api/users.\n\ncURL\n```bash\ncurl --request POST '{{gatewayUrl}}/api/users' \\\n  --header 'Authorization: Bearer {{accessToken}}' \\\n  --header 'Content-Type: application/json' \\\n  --data-raw '{\n  \"name\": \"Postman Customer\",\n  \"email\": \"postman.user@example.com\",\n  \"role\": \"CUSTOMER\",\n  \"phone\": \"+919999999999\"\n}'\n```",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"Postman Customer\",\n  \"email\": \"postman.user@example.com\",\n  \"role\": \"CUSTOMER\",\n  \"phone\": \"+919999999999\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "03 - Restaurants",
+      "item": [
+        {
+          "name": "List restaurants",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{gatewayUrl}}/api/restaurants",
+            "description": "OpenAPI operation GET /api/restaurants.\n\ncURL\n```bash\ncurl --request GET '{{gatewayUrl}}/api/restaurants' \\\n  --header 'Authorization: Bearer {{accessToken}}'\n```"
+          }
+        },
+        {
+          "name": "Create restaurant",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const body = pm.response.json();",
+                  "pm.collectionVariables.set(\"restaurantId\", body.id);",
+                  "pm.test(\"restaurantId was saved\", () => pm.expect(body.id).to.exist);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{gatewayUrl}}/api/restaurants",
+            "description": "OpenAPI operation POST /api/restaurants.\n\ncURL\n```bash\ncurl --request POST '{{gatewayUrl}}/api/restaurants' \\\n  --header 'Authorization: Bearer {{accessToken}}' \\\n  --header 'Content-Type: application/json' \\\n  --data-raw '{\n  \"name\": \"Postman Kitchen\",\n  \"address\": \"21 Park Street, Kolkata\",\n  \"cuisine\": \"Indian\"\n}'\n```",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"Postman Kitchen\",\n  \"address\": \"21 Park Street, Kolkata\",\n  \"cuisine\": \"Indian\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "Get restaurant by ID",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{gatewayUrl}}/api/restaurants/{{restaurantId}}",
+            "description": "OpenAPI operation GET /api/restaurants/{id}.\n\ncURL\n```bash\ncurl --request GET '{{gatewayUrl}}/api/restaurants/{{restaurantId}}' \\\n  --header 'Authorization: Bearer {{accessToken}}'\n```"
+          }
+        }
+      ]
+    },
+    {
+      "name": "04 - Menus",
+      "item": [
+        {
+          "name": "Create menu item",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const body = pm.response.json();",
+                  "pm.collectionVariables.set(\"menuItemId\", body.id);",
+                  "pm.test(\"menuItemId was saved\", () => pm.expect(body.id).to.exist);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{gatewayUrl}}/api/menus",
+            "description": "OpenAPI operation POST /api/menus.\n\ncURL\n```bash\ncurl --request POST '{{gatewayUrl}}/api/menus' \\\n  --header 'Authorization: Bearer {{accessToken}}' \\\n  --header 'Content-Type: application/json' \\\n  --data-raw '{\n  \"restaurantId\": {{restaurantId}},\n  \"name\": \"Postman Paneer Bowl\",\n  \"description\": \"Paneer, rice, vegetables and house sauce\",\n  \"price\": 249\n}'\n```",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"restaurantId\": {{restaurantId}},\n  \"name\": \"Postman Paneer Bowl\",\n  \"description\": \"Paneer, rice, vegetables and house sauce\",\n  \"price\": 249\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "List restaurant menu",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{gatewayUrl}}/api/menus/restaurant/{{restaurantId}}",
+            "description": "OpenAPI operation GET /api/menus/restaurant/{restaurantId}.\n\ncURL\n```bash\ncurl --request GET '{{gatewayUrl}}/api/menus/restaurant/{{restaurantId}}' \\\n  --header 'Authorization: Bearer {{accessToken}}'\n```"
+          }
+        }
+      ]
+    },
+    {
+      "name": "05 - Orders",
+      "item": [
+        {
+          "name": "List orders",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{gatewayUrl}}/api/orders",
+            "description": "OpenAPI operation GET /api/orders.\n\ncURL\n```bash\ncurl --request GET '{{gatewayUrl}}/api/orders' \\\n  --header 'Authorization: Bearer {{accessToken}}'\n```"
+          }
+        },
+        {
+          "name": "Create order",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const body = pm.response.json();",
+                  "pm.collectionVariables.set(\"orderId\", body.id);",
+                  "pm.test(\"orderId was saved\", () => pm.expect(body.id).to.exist);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{gatewayUrl}}/api/orders",
+            "description": "OpenAPI operation POST /api/orders.\n\ncURL\n```bash\ncurl --request POST '{{gatewayUrl}}/api/orders' \\\n  --header 'Authorization: Bearer {{accessToken}}' \\\n  --header 'Content-Type: application/json' \\\n  --data-raw '{\n  \"userId\": {{userId}},\n  \"restaurantId\": {{restaurantId}},\n  \"items\": [\n    {\n      \"menuItemId\": {{menuItemId}},\n      \"name\": \"Postman Paneer Bowl\",\n      \"quantity\": 1,\n      \"unitPrice\": 249\n    }\n  ]\n}'\n```",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"userId\": {{userId}},\n  \"restaurantId\": {{restaurantId}},\n  \"items\": [\n    {\n      \"menuItemId\": {{menuItemId}},\n      \"name\": \"Postman Paneer Bowl\",\n      \"quantity\": 1,\n      \"unitPrice\": 249\n    }\n  ]\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "Update order status",
+          "request": {
+            "method": "PATCH",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{gatewayUrl}}/api/orders/{{orderId}}/status",
+            "description": "OpenAPI operation PATCH /api/orders/{id}/status.\n\ncURL\n```bash\ncurl --request PATCH '{{gatewayUrl}}/api/orders/{{orderId}}/status' \\\n  --header 'Authorization: Bearer {{accessToken}}' \\\n  --header 'Content-Type: application/json' \\\n  --data-raw '{\n  \"status\": \"CONFIRMED\"\n}'\n```",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"status\": \"CONFIRMED\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "06 - Deliveries",
+      "item": [
+        {
+          "name": "Assign delivery",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const body = pm.response.json();",
+                  "pm.collectionVariables.set(\"deliveryId\", body.id);",
+                  "pm.test(\"deliveryId was saved\", () => pm.expect(body.id).to.exist);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{gatewayUrl}}/api/deliveries/assign",
+            "description": "OpenAPI operation POST /api/deliveries/assign.\n\ncURL\n```bash\ncurl --request POST '{{gatewayUrl}}/api/deliveries/assign' \\\n  --header 'Authorization: Bearer {{accessToken}}' \\\n  --header 'Content-Type: application/json' \\\n  --data-raw '{\n  \"orderId\": {{orderId}},\n  \"riderId\": {{riderId}}\n}'\n```",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"orderId\": {{orderId}},\n  \"riderId\": {{riderId}}\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "Update delivery status",
+          "request": {
+            "method": "PATCH",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{gatewayUrl}}/api/deliveries/{{deliveryId}}/status",
+            "description": "OpenAPI operation PATCH /api/deliveries/{id}/status.\n\ncURL\n```bash\ncurl --request PATCH '{{gatewayUrl}}/api/deliveries/{{deliveryId}}/status' \\\n  --header 'Authorization: Bearer {{accessToken}}' \\\n  --header 'Content-Type: application/json' \\\n  --data-raw '{\n  \"status\": \"PICKED_UP\"\n}'\n```",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"status\": \"PICKED_UP\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "List deliveries",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{gatewayUrl}}/api/deliveries",
+            "description": "OpenAPI operation GET /api/deliveries.\n\ncURL\n```bash\ncurl --request GET '{{gatewayUrl}}/api/deliveries' \\\n  --header 'Authorization: Bearer {{accessToken}}'\n```"
+          }
+        }
+      ]
+    },
+    {
+      "name": "07 - Notifications",
+      "item": [
+        {
+          "name": "List notifications",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{gatewayUrl}}/api/notifications",
+            "description": "OpenAPI operation GET /api/notifications.\n\ncURL\n```bash\ncurl --request GET '{{gatewayUrl}}/api/notifications' \\\n  --header 'Authorization: Bearer {{accessToken}}'\n```"
+          }
+        },
+        {
+          "name": "Send notification",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const body = pm.response.json();",
+                  "pm.collectionVariables.set(\"notificationId\", body.id);",
+                  "pm.test(\"notificationId was saved\", () => pm.expect(body.id).to.exist);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{gatewayUrl}}/api/notifications",
+            "description": "OpenAPI operation POST /api/notifications.\n\ncURL\n```bash\ncurl --request POST '{{gatewayUrl}}/api/notifications' \\\n  --header 'Authorization: Bearer {{accessToken}}' \\\n  --header 'Content-Type: application/json' \\\n  --data-raw '{\n  \"userId\": {{userId}},\n  \"message\": \"Your order was confirmed\"\n}'\n```",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"userId\": {{userId}},\n  \"message\": \"Your order was confirmed\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "Mark notification as read",
+          "request": {
+            "method": "PATCH",
+            "header": [],
+            "url": "{{gatewayUrl}}/api/notifications/{{notificationId}}/read",
+            "description": "OpenAPI operation PATCH /api/notifications/{id}/read.\n\ncURL\n```bash\ncurl --request PATCH '{{gatewayUrl}}/api/notifications/{{notificationId}}/read' \\\n  --header 'Authorization: Bearer {{accessToken}}'\n```"
+          }
+        }
+      ]
+    },
+    {
+      "name": "08 - SMS",
+      "item": [
+        {
+          "name": "Send simulated SMS",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{gatewayUrl}}/api/sms/send",
+            "description": "OpenAPI operation POST /api/sms/send.\n\ncURL\n```bash\ncurl --request POST '{{gatewayUrl}}/api/sms/send' \\\n  --header 'Authorization: Bearer {{accessToken}}' \\\n  --header 'Content-Type: application/json' \\\n  --data-raw '{\n  \"to\": \"+919999999999\",\n  \"message\": \"Your order was confirmed\"\n}'\n```",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"to\": \"+919999999999\",\n  \"message\": \"Your order was confirmed\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "List SMS history",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{gatewayUrl}}/api/sms",
+            "description": "OpenAPI operation GET /api/sms.\n\ncURL\n```bash\ncurl --request GET '{{gatewayUrl}}/api/sms' \\\n  --header 'Authorization: Bearer {{accessToken}}'\n```"
+          }
+        }
+      ]
+    },
+    {
+      "name": "09 - Config Server",
+      "item": [
+        {
+          "name": "Encrypt value",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "text/plain"
+              }
+            ],
+            "url": "{{configUrl}}/encrypt",
+            "description": "OpenAPI operation POST /encrypt.\n\ncURL\n```bash\ncurl --request POST '{{configUrl}}/encrypt' \\\n  --header 'Content-Type: text/plain' \\\n  --data-raw 'food-delivery-secret'\n```",
+            "auth": {
+              "type": "noauth"
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "food-delivery-secret",
+              "options": {
+                "raw": {
+                  "language": "text"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "Encrypt value for application",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "text/plain"
+              }
+            ],
+            "url": "{{configUrl}}/encrypt/{{configApplication}}/{{configProfile}}",
+            "description": "OpenAPI operation POST /encrypt/{name}/{profiles}.\n\ncURL\n```bash\ncurl --request POST '{{configUrl}}/encrypt/{{configApplication}}/{{configProfile}}' \\\n  --header 'Content-Type: text/plain' \\\n  --data-raw 'food-delivery-secret'\n```",
+            "auth": {
+              "type": "noauth"
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "food-delivery-secret",
+              "options": {
+                "raw": {
+                  "language": "text"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "Decrypt value",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "text/plain"
+              }
+            ],
+            "url": "{{configUrl}}/decrypt",
+            "description": "OpenAPI operation POST /decrypt.\n\ncURL\n```bash\ncurl --request POST '{{configUrl}}/decrypt' \\\n  --header 'Content-Type: text/plain' \\\n  --data-raw '{cipher}replace-with-encrypted-value'\n```",
+            "auth": {
+              "type": "noauth"
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{cipher}replace-with-encrypted-value",
+              "options": {
+                "raw": {
+                  "language": "text"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "Decrypt value for application",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "text/plain"
+              }
+            ],
+            "url": "{{configUrl}}/decrypt/{{configApplication}}/{{configProfile}}",
+            "description": "OpenAPI operation POST /decrypt/{name}/{profiles}.\n\ncURL\n```bash\ncurl --request POST '{{configUrl}}/decrypt/{{configApplication}}/{{configProfile}}' \\\n  --header 'Content-Type: text/plain' \\\n  --data-raw '{cipher}replace-with-encrypted-value'\n```",
+            "auth": {
+              "type": "noauth"
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{cipher}replace-with-encrypted-value",
+              "options": {
+                "raw": {
+                  "language": "text"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "Get configuration resource",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{configUrl}}/{{configApplication}}/{{configProfile}}/{{configPath}}",
+            "description": "OpenAPI operation GET /{name}/{profile}/{path}.\n\ncURL\n```bash\ncurl --request GET '{{configUrl}}/{{configApplication}}/{{configProfile}}/{{configPath}}'\n```",
+            "auth": {
+              "type": "noauth"
+            }
+          }
+        },
+        {
+          "name": "Get labelled configuration resource",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{configUrl}}/{{configApplication}}/{{configProfile}}/{{configLabel}}/{{configPath}}",
+            "description": "OpenAPI operation GET /{name}/{profile}/{label}/**.\n\ncURL\n```bash\ncurl --request GET '{{configUrl}}/{{configApplication}}/{{configProfile}}/{{configLabel}}/{{configPath}}'\n```",
+            "auth": {
+              "type": "noauth"
+            }
+          }
+        },
+        {
+          "name": "Get labelled environment",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{configUrl}}/{{configApplication}}/{{configProfile}}/{{configLabel}}",
+            "description": "OpenAPI operation GET /{name}/{profiles}/{label}.\n\ncURL\n```bash\ncurl --request GET '{{configUrl}}/{{configApplication}}/{{configProfile}}/{{configLabel}}'\n```",
+            "auth": {
+              "type": "noauth"
+            }
+          }
+        },
+        {
+          "name": "Get environment",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{configUrl}}/{{configApplication}}/{{configProfile}}",
+            "description": "OpenAPI operation GET /{name}/{profiles}.\n\ncURL\n```bash\ncurl --request GET '{{configUrl}}/{{configApplication}}/{{configProfile}}'\n```",
+            "auth": {
+              "type": "noauth"
+            }
+          }
+        },
+        {
+          "name": "Get environment as YAML",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{configUrl}}/{{configApplication}}-{{configProfile}}.yml",
+            "description": "OpenAPI operation GET /{name}-{profiles}.yml.\n\ncURL\n```bash\ncurl --request GET '{{configUrl}}/{{configApplication}}-{{configProfile}}.yml'\n```",
+            "auth": {
+              "type": "noauth"
+            }
+          }
+        },
+        {
+          "name": "Get environment as YAML (yaml)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{configUrl}}/{{configApplication}}-{{configProfile}}.yaml",
+            "description": "OpenAPI operation GET /{name}-{profiles}.yaml.\n\ncURL\n```bash\ncurl --request GET '{{configUrl}}/{{configApplication}}-{{configProfile}}.yaml'\n```",
+            "auth": {
+              "type": "noauth"
+            }
+          }
+        },
+        {
+          "name": "Get environment as properties",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{configUrl}}/{{configApplication}}-{{configProfile}}.properties",
+            "description": "OpenAPI operation GET /{name}-{profiles}.properties.\n\ncURL\n```bash\ncurl --request GET '{{configUrl}}/{{configApplication}}-{{configProfile}}.properties'\n```",
+            "auth": {
+              "type": "noauth"
+            }
+          }
+        },
+        {
+          "name": "Get environment as JSON",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{configUrl}}/{{configApplication}}-{{configProfile}}.json",
+            "description": "OpenAPI operation GET /{name}-{profiles}.json.\n\ncURL\n```bash\ncurl --request GET '{{configUrl}}/{{configApplication}}-{{configProfile}}.json'\n```",
+            "auth": {
+              "type": "noauth"
+            }
+          }
+        },
+        {
+          "name": "Get labelled YAML",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{configUrl}}/{{configLabel}}/{{configApplication}}-{{configProfile}}.yml",
+            "description": "OpenAPI operation GET /{label}/{name}-{profiles}.yml.\n\ncURL\n```bash\ncurl --request GET '{{configUrl}}/{{configLabel}}/{{configApplication}}-{{configProfile}}.yml'\n```",
+            "auth": {
+              "type": "noauth"
+            }
+          }
+        },
+        {
+          "name": "Get labelled YAML (yaml)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{configUrl}}/{{configLabel}}/{{configApplication}}-{{configProfile}}.yaml",
+            "description": "OpenAPI operation GET /{label}/{name}-{profiles}.yaml.\n\ncURL\n```bash\ncurl --request GET '{{configUrl}}/{{configLabel}}/{{configApplication}}-{{configProfile}}.yaml'\n```",
+            "auth": {
+              "type": "noauth"
+            }
+          }
+        },
+        {
+          "name": "Get labelled properties",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{configUrl}}/{{configLabel}}/{{configApplication}}-{{configProfile}}.properties",
+            "description": "OpenAPI operation GET /{label}/{name}-{profiles}.properties.\n\ncURL\n```bash\ncurl --request GET '{{configUrl}}/{{configLabel}}/{{configApplication}}-{{configProfile}}.properties'\n```",
+            "auth": {
+              "type": "noauth"
+            }
+          }
+        },
+        {
+          "name": "Get labelled JSON",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{configUrl}}/{{configLabel}}/{{configApplication}}-{{configProfile}}.json",
+            "description": "OpenAPI operation GET /{label}/{name}-{profiles}.json.\n\ncURL\n```bash\ncurl --request GET '{{configUrl}}/{{configLabel}}/{{configApplication}}-{{configProfile}}.json'\n```",
+            "auth": {
+              "type": "noauth"
+            }
+          }
+        },
+        {
+          "name": "Get encryption public key",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{configUrl}}/key",
+            "description": "OpenAPI operation GET /key.\n\ncURL\n```bash\ncurl --request GET '{{configUrl}}/key'\n```",
+            "auth": {
+              "type": "noauth"
+            }
+          }
+        },
+        {
+          "name": "Get application encryption public key",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{configUrl}}/key/{{configApplication}}/{{configProfile}}",
+            "description": "OpenAPI operation GET /key/{name}/{profiles}.\n\ncURL\n```bash\ncurl --request GET '{{configUrl}}/key/{{configApplication}}/{{configProfile}}'\n```",
+            "auth": {
+              "type": "noauth"
+            }
+          }
+        },
+        {
+          "name": "Get encryption status",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{configUrl}}/encrypt/status",
+            "description": "OpenAPI operation GET /encrypt/status.\n\ncURL\n```bash\ncurl --request GET '{{configUrl}}/encrypt/status'\n```",
+            "auth": {
+              "type": "noauth"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "10 - OpenAPI Documents",
+      "item": [
+        {
+          "name": "api-gateway OpenAPI JSON",
+          "request": {
+            "method": "GET",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [],
+            "url": "{{gatewayUrl}}/api/openapi/api-gateway",
+            "description": "Returns the live api-gateway OpenAPI document through the Gateway.\n\ncURL\n```bash\ncurl --request GET '{{gatewayUrl}}/api/openapi/api-gateway'\n```"
+          }
+        },
+        {
+          "name": "auth OpenAPI JSON",
+          "request": {
+            "method": "GET",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [],
+            "url": "{{gatewayUrl}}/api/openapi/auth",
+            "description": "Returns the live auth OpenAPI document through the Gateway.\n\ncURL\n```bash\ncurl --request GET '{{gatewayUrl}}/api/openapi/auth'\n```"
+          }
+        },
+        {
+          "name": "config OpenAPI JSON",
+          "request": {
+            "method": "GET",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [],
+            "url": "{{gatewayUrl}}/api/openapi/config",
+            "description": "Returns the live config OpenAPI document through the Gateway.\n\ncURL\n```bash\ncurl --request GET '{{gatewayUrl}}/api/openapi/config'\n```"
+          }
+        },
+        {
+          "name": "user OpenAPI JSON",
+          "request": {
+            "method": "GET",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [],
+            "url": "{{gatewayUrl}}/api/openapi/user",
+            "description": "Returns the live user OpenAPI document through the Gateway.\n\ncURL\n```bash\ncurl --request GET '{{gatewayUrl}}/api/openapi/user'\n```"
+          }
+        },
+        {
+          "name": "restaurant OpenAPI JSON",
+          "request": {
+            "method": "GET",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [],
+            "url": "{{gatewayUrl}}/api/openapi/restaurant",
+            "description": "Returns the live restaurant OpenAPI document through the Gateway.\n\ncURL\n```bash\ncurl --request GET '{{gatewayUrl}}/api/openapi/restaurant'\n```"
+          }
+        },
+        {
+          "name": "menu OpenAPI JSON",
+          "request": {
+            "method": "GET",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [],
+            "url": "{{gatewayUrl}}/api/openapi/menu",
+            "description": "Returns the live menu OpenAPI document through the Gateway.\n\ncURL\n```bash\ncurl --request GET '{{gatewayUrl}}/api/openapi/menu'\n```"
+          }
+        },
+        {
+          "name": "order OpenAPI JSON",
+          "request": {
+            "method": "GET",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [],
+            "url": "{{gatewayUrl}}/api/openapi/order",
+            "description": "Returns the live order OpenAPI document through the Gateway.\n\ncURL\n```bash\ncurl --request GET '{{gatewayUrl}}/api/openapi/order'\n```"
+          }
+        },
+        {
+          "name": "delivery OpenAPI JSON",
+          "request": {
+            "method": "GET",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [],
+            "url": "{{gatewayUrl}}/api/openapi/delivery",
+            "description": "Returns the live delivery OpenAPI document through the Gateway.\n\ncURL\n```bash\ncurl --request GET '{{gatewayUrl}}/api/openapi/delivery'\n```"
+          }
+        },
+        {
+          "name": "notification OpenAPI JSON",
+          "request": {
+            "method": "GET",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [],
+            "url": "{{gatewayUrl}}/api/openapi/notification",
+            "description": "Returns the live notification OpenAPI document through the Gateway.\n\ncURL\n```bash\ncurl --request GET '{{gatewayUrl}}/api/openapi/notification'\n```"
+          }
+        },
+        {
+          "name": "sms OpenAPI JSON",
+          "request": {
+            "method": "GET",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [],
+            "url": "{{gatewayUrl}}/api/openapi/sms",
+            "description": "Returns the live sms OpenAPI document through the Gateway.\n\ncURL\n```bash\ncurl --request GET '{{gatewayUrl}}/api/openapi/sms'\n```"
+          }
+        }
+      ]
+    }
+  ]
+}

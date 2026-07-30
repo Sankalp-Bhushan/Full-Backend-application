@@ -1,0 +1,11 @@
+API INFORMATION
+Swagger: http://localhost:8086/swagger-ui/index.html
+Gateway base URL: http://localhost:8080
+Endpoints:
+- POST /api/deliveries/assign
+- PATCH /api/deliveries/{id}/status
+- GET /api/deliveries
+- GET /actuator/health
+
+========== DELIVERY SERVICE ==========
+Assigns orders to riders and progresses deliveries through ASSIGNED, PICKED_UP, DELIVERED, or CANCELLED. Local H2 includes a sample assignment; Gateway requests require a Bearer JWT.

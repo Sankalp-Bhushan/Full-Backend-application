@@ -1,0 +1,10 @@
+API INFORMATION
+Swagger: http://localhost:8082/swagger-ui/index.html
+Gateway base URL: http://localhost:8080
+Endpoints:
+- GET /api/users
+- PUT /api/users/{id}
+- GET /actuator/health
+
+========== USER SERVICE ==========
+Manages customer, rider, and administrator profile records. It provides seeded H2 users for local testing and requires a Bearer JWT when accessed through Gateway.

@@ -1,0 +1,6 @@
+API INFORMATION
+Swagger: not applicable; this is a shared library
+Endpoints: none
+
+========== PLATFORM COMMON ==========
+Shared Java library containing cross-service helpers such as JWT issuing/parsing, correlation tracing, and common API error handling. It is not a standalone application and does not register with Eureka.

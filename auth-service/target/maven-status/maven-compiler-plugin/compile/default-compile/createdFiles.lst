@@ -1,0 +1,11 @@
+com\fooddelivery\auth\AuthService.class
+com\fooddelivery\auth\LoginRequest.class
+com\fooddelivery\auth\LoginResponse.class
+com\fooddelivery\auth\UserAccount.class
+com\fooddelivery\auth\AuthSeedData.class
+com\fooddelivery\auth\SecurityConfiguration.class
+com\fooddelivery\auth\AuthApplication.class
+com\fooddelivery\auth\RegisterRequest.class
+com\fooddelivery\auth\AuthController.class
+com\fooddelivery\auth\UserRepository.class
+com\fooddelivery\auth\RegisteredUserResponse.class

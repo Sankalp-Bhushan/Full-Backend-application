@@ -1,0 +1,11 @@
+API INFORMATION
+Swagger: http://localhost:8085/swagger-ui/index.html
+Gateway base URL: http://localhost:8080
+Endpoints:
+- POST /api/orders
+- GET /api/orders
+- PATCH /api/orders/{id}/status
+- GET /actuator/health
+
+========== ORDER SERVICE ==========
+Creates orders with line items, calculates totals, and tracks the order lifecycle from PLACED through delivery or cancellation. Local H2 includes one sample order; Gateway requests require a Bearer JWT.

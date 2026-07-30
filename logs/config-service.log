@@ -1,0 +1,153 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ------------------< com.fooddelivery:config-service >-------------------
+[INFO] Building config-service 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:3.3.5:run (default-cli) > test-compile @ config-service >>>
+[INFO] 
+[INFO] --- resources:3.4.0:resources (default-resources) @ config-service ---
+[INFO] Copying 11 resources from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ config-service ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.4.0:testResources (default-testResources) @ config-service ---
+[INFO] skip non existing resourceDirectory C:\Full-Backend-application\config-service\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ config-service ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] <<< spring-boot:3.3.5:run (default-cli) < test-compile @ config-service <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:3.3.5:run (default-cli) @ config-service ---
+[INFO] Attaching agents: []
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.3.5)
+
+2026-07-30T18:58:57.228+05:30  INFO 36332 --- [config-service] [           main] c.fooddelivery.config.ConfigApplication  : Starting ConfigApplication using Java 21.0.11 with PID 36332 (C:\Full-Backend-application\config-service\target\classes started by Sankalp Bhushan in C:\Full-Backend-application\config-service)
+2026-07-30T18:58:57.232+05:30  INFO 36332 --- [config-service] [           main] c.fooddelivery.config.ConfigApplication  : The following 2 profiles are active: "native", "local"
+2026-07-30T18:58:58.476+05:30  INFO 36332 --- [config-service] [           main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=204831c0-e57e-3bcb-9f95-9e1c6743d7f0
+2026-07-30T18:58:58.563+05:30  WARN 36332 --- [config-service] [           main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). The currently created BeanPostProcessor [lbRestClientPostProcessor] is declared through a non-static factory method on that class; consider declaring it as static instead.
+2026-07-30T18:58:58.567+05:30  WARN 36332 --- [config-service] [           main] trationDelegate$BeanPostProcessorChecker : Bean 'deferringLoadBalancerInterceptor' of type [org.springframework.cloud.client.loadbalancer.DeferringLoadBalancerInterceptor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-07-30T18:58:58.903+05:30  INFO 36332 --- [config-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8888 (http)
+2026-07-30T18:58:58.923+05:30  INFO 36332 --- [config-service] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-07-30T18:58:58.924+05:30  INFO 36332 --- [config-service] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.31]
+2026-07-30T18:58:59.050+05:30  INFO 36332 --- [config-service] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-07-30T18:58:59.052+05:30  INFO 36332 --- [config-service] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1784 ms
+2026-07-30T18:59:01.367+05:30  INFO 36332 --- [config-service] [           main] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2026-07-30T18:59:01.712+05:30  WARN 36332 --- [config-service] [           main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-07-30T18:59:01.725+05:30  INFO 36332 --- [config-service] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2026-07-30T18:59:01.842+05:30  INFO 36332 --- [config-service] [           main] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2026-07-30T18:59:01.897+05:30  INFO 36332 --- [config-service] [           main] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2026-07-30T18:59:01.907+05:30  INFO 36332 --- [config-service] [           main] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-07-30T18:59:01.930+05:30  INFO 36332 --- [config-service] [           main] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2026-07-30T18:59:01.931+05:30  INFO 36332 --- [config-service] [           main] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2026-07-30T18:59:01.931+05:30  INFO 36332 --- [config-service] [           main] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2026-07-30T18:59:01.931+05:30  INFO 36332 --- [config-service] [           main] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2026-07-30T18:59:01.932+05:30  INFO 36332 --- [config-service] [           main] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2026-07-30T18:59:01.932+05:30  INFO 36332 --- [config-service] [           main] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2026-07-30T18:59:01.934+05:30  INFO 36332 --- [config-service] [           main] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2026-07-30T18:59:02.757+05:30  INFO 36332 --- [config-service] [           main] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2026-07-30T18:59:02.763+05:30  INFO 36332 --- [config-service] [           main] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2026-07-30T18:59:02.767+05:30  INFO 36332 --- [config-service] [           main] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2026-07-30T18:59:02.773+05:30  INFO 36332 --- [config-service] [           main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1785418142771 with initial instances count: 10
+2026-07-30T18:59:02.780+05:30  INFO 36332 --- [config-service] [           main] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application CONFIG-SERVICE with eureka with status UP
+2026-07-30T18:59:02.781+05:30  INFO 36332 --- [config-service] [           main] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1785418142781, current=UP, previous=STARTING]
+2026-07-30T18:59:02.784+05:30  INFO 36332 --- [config-service] [foReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_CONFIG-SERVICE/DESKTOP-2B6J6VK:config-service:8888: registering service...
+2026-07-30T18:59:02.844+05:30  INFO 36332 --- [config-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8888 (http) with context path '/'
+2026-07-30T18:59:02.846+05:30  INFO 36332 --- [config-service] [           main] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8888
+2026-07-30T18:59:02.866+05:30  INFO 36332 --- [config-service] [foReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_CONFIG-SERVICE/DESKTOP-2B6J6VK:config-service:8888 - registration status: 204
+2026-07-30T18:59:02.900+05:30  INFO 36332 --- [config-service] [           main] c.fooddelivery.config.ConfigApplication  : Started ConfigApplication in 6.088 seconds (process running for 6.413)
+2026-07-30T18:59:09.062+05:30  INFO 36332 --- [config-service] [nio-8888-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-07-30T18:59:09.064+05:30  INFO 36332 --- [config-service] [nio-8888-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-07-30T18:59:09.066+05:30  INFO 36332 --- [config-service] [nio-8888-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-07-30T18:59:09.196+05:30  INFO 36332 --- [config-service] [nio-8888-exec-1] o.s.c.c.s.e.NativeEnvironmentRepository  : Adding property source: Config resource 'class path resource [config/api-gateway-local.yml]' via location 'classpath:/config/'
+2026-07-30T19:01:22.336+05:30  INFO 36332 --- [config-service] [nio-8888-exec-4] o.s.c.c.s.e.NativeEnvironmentRepository  : Adding property source: Config resource 'class path resource [config/api-gateway-local.yml]' via location 'classpath:/config/'
+2026-07-30T19:04:01.950+05:30  INFO 36332 --- [config-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-07-30T19:05:04.277+05:30  INFO 36332 --- [config-service] [nio-8888-exec-7] o.s.c.c.s.e.NativeEnvironmentRepository  : Adding property source: Config resource 'class path resource [config/api-gateway-local.yml]' via location 'classpath:/config/'
+2026-07-30T19:09:01.961+05:30  INFO 36332 --- [config-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-07-30T19:14:01.971+05:30  INFO 36332 --- [config-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-07-30T19:15:01.086+05:30  INFO 36332 --- [config-service] [io-8888-exec-10] o.springdoc.api.AbstractOpenApiResource  : Init duration for springdoc-openapi is: 552 ms
+2026-07-30T19:19:01.982+05:30  INFO 36332 --- [config-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-07-30T19:19:45.081+05:30  INFO 36332 --- [config-service] [io-8888-exec-10] o.s.c.c.s.e.NativeEnvironmentRepository  : Adding property source: Config resource 'class path resource [config/api-gateway-local.yml]' via location 'classpath:/config/'
+2026-07-30T19:24:01.997+05:30  INFO 36332 --- [config-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-07-30T19:29:02.012+05:30  INFO 36332 --- [config-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-07-30T19:34:02.030+05:30  INFO 36332 --- [config-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-07-30T19:39:02.044+05:30  INFO 36332 --- [config-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-07-30T19:44:02.048+05:30  INFO 36332 --- [config-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-07-30T19:49:02.059+05:30  INFO 36332 --- [config-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-07-30T19:54:02.071+05:30  INFO 36332 --- [config-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-07-30T19:59:02.086+05:30  INFO 36332 --- [config-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-07-30T20:04:02.100+05:30  INFO 36332 --- [config-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-07-30T20:09:02.116+05:30  INFO 36332 --- [config-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-07-30T20:14:02.123+05:30  INFO 36332 --- [config-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-07-30T20:19:02.129+05:30  INFO 36332 --- [config-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-07-30T20:24:02.133+05:30  INFO 36332 --- [config-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-07-30T20:29:02.147+05:30  INFO 36332 --- [config-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-07-30T20:34:02.156+05:30  INFO 36332 --- [config-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-07-30T20:34:37.335+05:30  INFO 36332 --- [config-service] [nio-8888-exec-1] o.s.c.c.s.e.NativeEnvironmentRepository  : Adding property source: Config resource 'class path resource [config/order-service-local.yml]' via location 'classpath:/config/'
+2026-07-30T20:34:57.534+05:30  INFO 36332 --- [config-service] [nio-8888-exec-3] o.s.c.c.s.e.NativeEnvironmentRepository  : Adding property source: Config resource 'class path resource [config/order-service-local.yml]' via location 'classpath:/config/'
+2026-07-30T20:35:24.703+05:30  INFO 36332 --- [config-service] [nio-8888-exec-6] o.s.c.c.s.e.NativeEnvironmentRepository  : Adding property source: Config resource 'class path resource [config/order-service-local.yml]' via location 'classpath:/config/'
+2026-07-30T20:36:15.975+05:30  WARN 36332 --- [config-service] [io-8888-exec-10] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.HttpRequestMethodNotSupportedException: Request method 'POST' is not supported]
+2026-07-30T20:36:19.850+05:30  INFO 36332 --- [config-service] [nio-8888-exec-1] o.s.c.c.s.e.NativeEnvironmentRepository  : Adding property source: Config resource 'class path resource [config/order-service-local.yml]' via location 'classpath:/config/'
+2026-07-30T20:39:02.168+05:30  INFO 36332 --- [config-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-07-30T20:39:15.055+05:30  INFO 36332 --- [config-service] [nio-8888-exec-4] o.s.c.c.s.e.NativeEnvironmentRepository  : Adding property source: Config resource 'class path resource [config/order-service-local.yml]' via location 'classpath:/config/'
+2026-07-30T20:39:59.332+05:30  INFO 36332 --- [config-service] [nio-8888-exec-6] o.s.c.c.s.e.NativeEnvironmentRepository  : Adding property source: Config resource 'class path resource [config/order-service-local.yml]' via location 'classpath:/config/'
+2026-07-30T20:43:35.911+05:30  INFO 36332 --- [config-service] [io-8888-exec-10] o.s.c.c.s.e.NativeEnvironmentRepository  : Adding property source: Config resource 'class path resource [config/sms-service-local.yml]' via location 'classpath:/config/'
+2026-07-30T20:44:01.901+05:30  INFO 36332 --- [config-service] [nio-8888-exec-1] o.s.c.c.s.e.NativeEnvironmentRepository  : Adding property source: Config resource 'class path resource [config/order-service-local.yml]' via location 'classpath:/config/'
+2026-07-30T20:44:02.181+05:30  INFO 36332 --- [config-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-07-30T20:49:02.188+05:30  INFO 36332 --- [config-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-07-30T20:51:11.503+05:30  INFO 36332 --- [config-service] [nio-8888-exec-3] o.s.c.c.s.e.NativeEnvironmentRepository  : Adding property source: Config resource 'class path resource [config/sms-service-local.yml]' via location 'classpath:/config/'
+2026-07-30T20:54:02.198+05:30  INFO 36332 --- [config-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-07-30T20:59:02.210+05:30  INFO 36332 --- [config-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-07-30T21:04:02.222+05:30  INFO 36332 --- [config-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-07-30T21:09:02.227+05:30  INFO 36332 --- [config-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-07-30T21:14:02.234+05:30  INFO 36332 --- [config-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-07-30T21:19:02.249+05:30  INFO 36332 --- [config-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-07-30T21:24:02.258+05:30  INFO 36332 --- [config-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-07-30T21:29:02.259+05:30  INFO 36332 --- [config-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-07-30T21:34:02.263+05:30  INFO 36332 --- [config-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-07-30T21:39:02.269+05:30  INFO 36332 --- [config-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-07-30T21:39:33.279+05:30  INFO 36332 --- [config-service] [nio-8888-exec-1] o.springdoc.api.AbstractOpenApiResource  : Init duration for springdoc-openapi is: 175 ms
+2026-07-30T21:44:02.283+05:30  INFO 36332 --- [config-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-07-30T21:49:02.288+05:30  INFO 36332 --- [config-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-07-30T21:54:02.290+05:30  INFO 36332 --- [config-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-07-30T21:59:02.302+05:30  INFO 36332 --- [config-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-07-30T22:04:02.320+05:30  INFO 36332 --- [config-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-07-30T22:09:02.337+05:30  INFO 36332 --- [config-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-07-30T22:14:02.341+05:30  INFO 36332 --- [config-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-07-30T22:19:02.355+05:30  INFO 36332 --- [config-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-07-30T22:24:02.367+05:30  INFO 36332 --- [config-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-07-30T22:29:02.380+05:30  INFO 36332 --- [config-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-07-30T22:57:19.785+05:30  INFO 36332 --- [config-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-07-30T23:56:25.831+05:30  INFO 36332 --- [config-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-07-31T00:01:25.847+05:30  INFO 36332 --- [config-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-07-31T00:06:25.850+05:30  INFO 36332 --- [config-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-07-31T00:11:25.867+05:30  INFO 36332 --- [config-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-07-31T00:16:25.879+05:30  INFO 36332 --- [config-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-07-31T00:21:25.882+05:30  INFO 36332 --- [config-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-07-31T00:21:46.413+05:30  INFO 36332 --- [config-service] [nio-8888-exec-2] o.springdoc.api.AbstractOpenApiResource  : Init duration for springdoc-openapi is: 309 ms
+2026-07-31T00:26:25.890+05:30  INFO 36332 --- [config-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  05:31 h
+[INFO] Finished at: 2026-07-31T00:30:33+05:30
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.springframework.boot:spring-boot-maven-plugin:3.3.5:run (default-cli) on project config-service: Process terminated with exit code: -1 -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoExecutionException

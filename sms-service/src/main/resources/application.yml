@@ -1,0 +1,9 @@
+server: { port: 8088 }
+spring:
+  application: { name: sms-service }
+  datasource:
+    url: "${SMS_DATABASE_URL:jdbc:postgresql://localhost:5432/fooddelivery}"
+    username: "${SMS_DATABASE_USERNAME:food}"
+    password: "${SMS_DATABASE_PASSWORD:food}"
+  jpa: { hibernate: { ddl-auto: validate }, open-in-view: false }
+  flyway: { enabled: true }

@@ -1,0 +1,48 @@
+[11-08-2026 14:54:06.29] Food Delivery Platform launcher started.
+Command: start-all.cmd 
+[11-08-2026 14:54:06.43] Prerequisite validation passed.
+[11-08-2026 14:54:06.88] Port validation passed.
+[11-08-2026 14:54:10.67] Shared Maven modules are ready.
+[11-08-2026 14:54:10.68] Launching Config Service (config-service, profile native,local).
+[11-08-2026 14:54:17.28] Config Service is ready on port 8888.
+[11-08-2026 14:54:17.28] Launching Discovery Service (discovery-service, profile local).
+[11-08-2026 14:54:23.87] Discovery Service is ready on port 8761.
+[11-08-2026 14:54:23.88] Launching API Gateway (api-gateway, profile local).
+[11-08-2026 14:54:31.49] API Gateway is ready on port 8080.
+[11-08-2026 14:54:31.50] Launching Auth Service (auth-service, profile local).
+[11-08-2026 14:54:31.51] Launching User Service (user-service, profile local).
+[11-08-2026 14:54:31.53] Launching Restaurant Service (restaurant-service, profile local).
+[11-08-2026 14:54:31.54] Launching Menu Service (menu-service, profile local).
+[11-08-2026 14:54:31.55] Launching Order Service (order-service, profile local).
+[11-08-2026 14:54:31.57] Launching Delivery Service (delivery-service, profile local).
+[11-08-2026 14:54:31.58] Launching Notification Service (notification-service, profile local).
+[11-08-2026 14:54:31.60] Launching SMS Service (sms-service, profile local).
+[11-08-2026 14:55:10.29] Auth Service is ready on port 8092.
+[11-08-2026 14:55:10.75] User Service is ready on port 8082.
+[11-08-2026 14:55:11.43] Restaurant Service is ready on port 8083.
+[11-08-2026 14:55:12.13] Menu Service is ready on port 8084.
+[11-08-2026 14:55:12.82] Order Service is ready on port 8085.
+[11-08-2026 14:55:13.46] Delivery Service is ready on port 8086.
+[11-08-2026 14:55:14.01] Notification Service is ready on port 8087.
+[11-08-2026 14:55:14.56] SMS Service is ready on port 8088.
+[11-08-2026 14:55:17.96] Web UI is ready on port 5173.
+[11-08-2026 14:55:17.98] All applications are live.
+============================================================
+Application endpoints
+============================================================
+Web UI:          http://localhost:5173
+API Gateway:     http://localhost:8080
+Gateway Swagger: http://localhost:8080/swagger-ui.html
+Eureka:          http://localhost:8761
+Config Service:  http://localhost:8888
+Auth Service:    http://localhost:8092
+Auth Swagger:    http://localhost:8092/swagger-ui/index.html
+User Service:    http://localhost:8082
+Restaurant:      http://localhost:8083
+Menu Service:    http://localhost:8084
+Order Service:   http://localhost:8085
+Delivery:        http://localhost:8086
+Notification:    http://localhost:8087
+SMS Service:     http://localhost:8088
+Logs directory:  C:\Full-Backend-application\logs
+============================================================

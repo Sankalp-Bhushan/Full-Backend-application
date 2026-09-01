@@ -27,10 +27,15 @@ const variables = [
   ["configUrl", "http://localhost:8888"],
   ["discoveryUrl", "http://localhost:8761"],
   ["accessToken", ""],
+  ["refreshToken", ""],
   ["loginEmail", "admin@example.com"],
   ["loginPassword", ""],
   ["registrationEmail", "postman.demo@example.com"],
   ["registrationPassword", ""],
+  ["resetEmail", "postman.demo@example.com"],
+  ["resetToken", ""],
+  ["currentPassword", ""],
+  ["newPassword", ""],
   ["userId", "1"],
   ["riderId", "2"],
   ["restaurantId", "1"],
@@ -47,6 +52,15 @@ const variables = [
 const names = {
   "POST /api/auth/register": "Register customer",
   "POST /api/auth/login": "Login and store JWT",
+  "POST /api/auth/refresh": "Rotate refresh token and store new tokens",
+  "POST /api/auth/refresh-cookie": "Refresh using HttpOnly OAuth cookie",
+  "POST /api/auth/logout": "Revoke refresh token",
+  "POST /api/auth/password/change": "Change current password",
+  "POST /api/auth/password/reset/request": "Request password-reset email",
+  "POST /api/auth/password/reset/confirm": "Confirm password reset",
+  "GET /api/auth/me": "Get current authenticated user",
+  "GET /api/auth/admin/example": "ADMIN authorization example",
+  "GET /api/auth/rider/example": "RIDER authorization example",
   "GET /api/users": "List users",
   "POST /api/users": "Create user",
   "PUT /api/users/{id}": "Update user",
@@ -95,6 +109,17 @@ const bodies = {
   "POST /api/auth/login": {
     email: "{{loginEmail}}",
     password: "{{loginPassword}}",
+  },
+  "POST /api/auth/refresh": { refreshToken: "{{refreshToken}}" },
+  "POST /api/auth/logout": { refreshToken: "{{refreshToken}}" },
+  "POST /api/auth/password/change": {
+    currentPassword: "{{currentPassword}}",
+    newPassword: "{{newPassword}}",
+  },
+  "POST /api/auth/password/reset/request": { email: "{{resetEmail}}" },
+  "POST /api/auth/password/reset/confirm": {
+    token: "{{resetToken}}",
+    newPassword: "{{newPassword}}",
   },
   "POST /api/users": {
     name: "Postman Customer",
@@ -150,13 +175,14 @@ const bodies = {
 };
 
 const savedVariables = {
-  "POST /api/auth/login": ["accessToken", "accessToken"],
-  "POST /api/users": ["userId", "id"],
-  "POST /api/restaurants": ["restaurantId", "id"],
-  "POST /api/menus": ["menuItemId", "id"],
-  "POST /api/orders": ["orderId", "id"],
-  "POST /api/deliveries/assign": ["deliveryId", "id"],
-  "POST /api/notifications": ["notificationId", "id"],
+  "POST /api/auth/login": [["accessToken", "accessToken"], ["refreshToken", "refreshToken"]],
+  "POST /api/auth/refresh": [["accessToken", "accessToken"], ["refreshToken", "refreshToken"]],
+  "POST /api/users": [["userId", "id"]],
+  "POST /api/restaurants": [["restaurantId", "id"]],
+  "POST /api/menus": [["menuItemId", "id"]],
+  "POST /api/orders": [["orderId", "id"]],
+  "POST /api/deliveries/assign": [["deliveryId", "id"]],
+  "POST /api/notifications": [["notificationId", "id"]],
 };
 
 function replacePathVariables(path) {
@@ -197,18 +223,17 @@ function curlFor({ method, url, authenticated, body, contentType }) {
   return lines.join(" \\\n");
 }
 
-function testEvent(variable, responseField) {
-  if (!variable) return undefined;
+function testEvent(saved) {
+  if (!saved?.length) return undefined;
   return [
     {
       listen: "test",
       script: {
         type: "text/javascript",
-        exec: [
-          "const body = pm.response.json();",
+        exec: ["const body = pm.response.json();", ...saved.flatMap(([variable, responseField]) => [
           `pm.collectionVariables.set("${variable}", body.${responseField});`,
           `pm.test("${variable} was saved", () => pm.expect(body.${responseField}).to.exist);`,
-        ],
+        ])],
       },
     },
   ];
@@ -219,7 +244,12 @@ function operationRequest(service, path, method, operation) {
   const resolvedPath = replacePathVariables(path);
   const url = `${service.base}${resolvedPath}`;
   const body = bodies[key];
-  const authenticated = service.slug !== "auth" && service.slug !== "config";
+  const publicAuthOperations = new Set([
+    "POST /api/auth/register", "POST /api/auth/login", "POST /api/auth/refresh",
+    "POST /api/auth/refresh-cookie", "POST /api/auth/logout",
+    "POST /api/auth/password/reset/request", "POST /api/auth/password/reset/confirm",
+  ]);
+  const authenticated = service.slug !== "config" && !(service.slug === "auth" && publicAuthOperations.has(key));
   const contentType =
     service.slug === "config" && body !== undefined
       ? "text/plain"
@@ -261,7 +291,7 @@ function operationRequest(service, path, method, operation) {
   const saved = savedVariables[key];
   return {
     name: names[key] || operation.operationId || key,
-    event: saved ? testEvent(saved[0], saved[1]) : undefined,
+    event: saved ? testEvent(saved) : undefined,
     request,
   };
 }
@@ -283,6 +313,13 @@ async function serviceFolder(service) {
         items.push(operationRequest(service, path, method, pathItem[method]));
       }
     }
+  }
+  if (service.slug === "auth") {
+    items.push(simpleRequest({
+      name: "Start Google sign in",
+      url: "{{gatewayUrl}}/oauth2/authorization/google",
+      description: "Starts the browser-based Google OAuth2/OIDC authorization flow through the API Gateway. The Google client and redirect URI must be configured before use.",
+    }));
   }
   return { name: service.name, item: items };
 }

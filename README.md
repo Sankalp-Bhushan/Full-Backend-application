@@ -2,7 +2,9 @@
 
 # 🍽️ Full-Backend-application
 
-A **production-ready Food Delivery Platform Backend** built using **Spring Boot Microservices** following cloud-native and enterprise architecture principles. The project demonstrates secure authentication, service discovery, centralized configuration, event-driven communication, caching, containerization, and scalable deployment.
+A **production-ready Food Delivery Platform Backend** built using **Spring Boot Microservices** following cloud-native
+and enterprise architecture principles. The project demonstrates secure authentication, service discovery, centralized
+configuration, event-driven communication, caching, containerization, and scalable deployment.
 
 ---
 
@@ -24,23 +26,23 @@ A **production-ready Food Delivery Platform Backend** built using **Spring Boot 
 
 ## 🛠️ Tech Stack
 
-| Category | Technologies |
-|----------|--------------|
-| Language | Java 21 |
-| Framework | Spring Boot 3.x, Spring Cloud |
-| Security | Spring Security, JWT |
-| Database | PostgreSQL |
-| Cache | Redis |
-| Messaging | Apache Kafka |
-| Service Discovery | Netflix Eureka |
-| API Gateway | Spring Cloud Gateway |
-| Configuration | Spring Cloud Config |
-| Documentation | Swagger (OpenAPI) |
-| Testing | JUnit 5, Mockito |
-| Containerization | Docker, Docker Compose |
-| CI/CD | GitHub Actions |
-| Monitoring | Prometheus, Grafana *(Optional)* |
-| Logging | Loki / ELK *(Optional)* |
+| Category          | Technologies                     |
+|-------------------|----------------------------------|
+| Language          | Java 21                          |
+| Framework         | Spring Boot 3.x, Spring Cloud    |
+| Security          | Spring Security, JWT             |
+| Database          | PostgreSQL                       |
+| Cache             | Redis                            |
+| Messaging         | Apache Kafka                     |
+| Service Discovery | Netflix Eureka                   |
+| API Gateway       | Spring Cloud Gateway             |
+| Configuration     | Spring Cloud Config              |
+| Documentation     | Swagger (OpenAPI)                |
+| Testing           | JUnit 5, Mockito                 |
+| Containerization  | Docker, Docker Compose           |
+| CI/CD             | GitHub Actions                   |
+| Monitoring        | Prometheus, Grafana *(Optional)* |
+| Logging           | Loki / ELK *(Optional)*          |
 
 ---
 
@@ -61,6 +63,7 @@ A **production-ready Food Delivery Platform Backend** built using **Spring Boot 
 ## 👥 User Roles
 
 ### 👨‍💼 Admin
+
 - Manage Users
 - Manage Riders
 - Monitor Services
@@ -68,6 +71,7 @@ A **production-ready Food Delivery Platform Backend** built using **Spring Boot 
 - System Administration
 
 ### 👤 Customer
+
 - Register & Login
 - Browse Restaurants
 - Place Orders
@@ -75,6 +79,7 @@ A **production-ready Food Delivery Platform Backend** built using **Spring Boot 
 - Order History
 
 ### 🛵 Rider
+
 - View Assigned Orders
 - Update Delivery Status
 - Delivery History

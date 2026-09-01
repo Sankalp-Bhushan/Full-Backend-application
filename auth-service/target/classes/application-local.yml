@@ -1,3 +1,21 @@
 spring:
   config:
-    import: optional:configserver:http://localhost:8888
+    import: "optional:configserver:http://localhost:8888"
+  datasource:
+    url: ${AUTH_DATABASE_URL:jdbc:h2:mem:auth;MODE=PostgreSQL;DB_CLOSE_DELAY=-1}
+    username: ${AUTH_DATABASE_USERNAME:sa}
+    password: ${AUTH_DATABASE_PASSWORD:}
+  jpa:
+    hibernate:
+      ddl-auto: validate
+  flyway:
+    enabled: true
+  security:
+    oauth2:
+      client:
+        registration:
+          google:
+            # Placeholder keeps local startup possible; OAuth requests require real environment values.
+            client-id: ${GOOGLE_CLIENT_ID:disabled}
+            client-secret: ${GOOGLE_CLIENT_SECRET:disabled}
+            scope: openid,profile,email

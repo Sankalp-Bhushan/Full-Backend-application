@@ -12,6 +12,7 @@ spring:
         cors-configurations:
           '[/**]':
             allowedOrigins: http://localhost:5173
+            allowCredentials: true
             allowedMethods: "*"
             allowedHeaders: "*"
       routes:
@@ -117,6 +118,9 @@ spring:
         - id: auth
           uri: http://localhost:8092
           predicates: [ "Path=/api/auth/**" ]
+        - id: auth-oauth2
+          uri: http://localhost:8092
+          predicates: [ "Path=/oauth2/**,/login/oauth2/**" ]
         - id: sms
           uri: lb://SMS-SERVICE
           predicates: [ "Path=/api/sms/**" ]

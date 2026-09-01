@@ -7,7 +7,7 @@ const openApiDocuments = new Map();
 const swaggerDocumentFor = (service, document) => {
   const assets = '/webjars/swagger-ui';
   const serializedDocument = JSON.stringify(document).replace(/</g, '\\u003c');
-  return `<!doctype html><html><head><meta charset="UTF-8"><link rel="stylesheet" href="${assets}/swagger-ui.css"><style>html,body,#swagger-ui{margin:0;min-height:100%}</style></head><body><div id="swagger-ui"></div><script src="${assets}/swagger-ui-bundle.js"></script><script src="${assets}/swagger-ui-standalone-preset.js"></script><script>const spec=${serializedDocument};spec.servers=[{url:window.parent.location.origin}];window.ui=SwaggerUIBundle({spec,dom_id:'#swagger-ui',deepLinking:true,docExpansion:'full',tryItOutEnabled:true,validatorUrl:null,requestInterceptor:request=>{try{const auth=JSON.parse(window.parent.localStorage.getItem('biteAuth')||'{}');request.headers=request.headers||{};if(auth.token)request.headers.Authorization='Bearer '+auth.token;}catch(_){}return request;},presets:[SwaggerUIBundle.presets.apis,SwaggerUIStandalonePreset],plugins:[SwaggerUIBundle.plugins.DownloadUrl],layout:'StandaloneLayout'});</script></body></html>`;
+  return `<!doctype html><html><head><meta charset="UTF-8"><link rel="stylesheet" href="${assets}/swagger-ui.css"><style>html,body,#swagger-ui{margin:0;min-height:100%}</style></head><body><div id="swagger-ui"></div><script src="${assets}/swagger-ui-bundle.js"></script><script src="${assets}/swagger-ui-standalone-preset.js"></script><script>const spec=${serializedDocument};spec.servers=[{url:window.parent.location.origin}];window.ui=SwaggerUIBundle({spec,dom_id:'#swagger-ui',deepLinking:true,docExpansion:'full',tryItOutEnabled:true,validatorUrl:null,requestInterceptor:request=>{try{const auth=JSON.parse(window.parent.sessionStorage.getItem('biteAuth')||'{}');request.headers=request.headers||{};if(auth.token)request.headers.Authorization='Bearer '+auth.token;}catch(_){}return request;},presets:[SwaggerUIBundle.presets.apis,SwaggerUIStandalonePreset],plugins:[SwaggerUIBundle.plugins.DownloadUrl],layout:'StandaloneLayout'});</script></body></html>`;
 };
 const singleOperationDocument = (document, path, method) => {
   const pathItem = document?.paths?.[path];
@@ -37,7 +37,7 @@ function openEndpoints(service, baseUrl = '') {
 
   (async () => {
     try {
-      const auth = JSON.parse(localStorage.getItem('biteAuth') || '{}');
+      const auth = JSON.parse(sessionStorage.getItem('biteAuth') || '{}');
       const response = await fetch(`http://localhost:8080/api/openapi/${serviceSlug(service)}`, { headers: { Accept: 'application/json', Authorization: `Bearer ${auth.token || ''}` } });
       if (!response.ok) throw new Error(`OpenAPI request failed (${response.status})`);
       const doc = await response.json();

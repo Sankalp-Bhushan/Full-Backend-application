@@ -33,6 +33,10 @@
       "value": ""
     },
     {
+      "key": "refreshToken",
+      "value": ""
+    },
+    {
       "key": "loginEmail",
       "value": "admin@example.com"
     },
@@ -46,6 +50,22 @@
     },
     {
       "key": "registrationPassword",
+      "value": ""
+    },
+    {
+      "key": "resetEmail",
+      "value": "postman.demo@example.com"
+    },
+    {
+      "key": "resetToken",
+      "value": ""
+    },
+    {
+      "key": "currentPassword",
+      "value": ""
+    },
+    {
+      "key": "newPassword",
       "value": ""
     },
     {
@@ -150,6 +170,160 @@
           }
         },
         {
+          "name": "Rotate refresh token and store new tokens",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const body = pm.response.json();",
+                  "pm.collectionVariables.set(\"accessToken\", body.accessToken);",
+                  "pm.test(\"accessToken was saved\", () => pm.expect(body.accessToken).to.exist);",
+                  "pm.collectionVariables.set(\"refreshToken\", body.refreshToken);",
+                  "pm.test(\"refreshToken was saved\", () => pm.expect(body.refreshToken).to.exist);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{gatewayUrl}}/api/auth/refresh",
+            "description": "OpenAPI operation POST /api/auth/refresh.\n\ncURL\n```bash\ncurl --request POST '{{gatewayUrl}}/api/auth/refresh' \\\n  --header 'Content-Type: application/json' \\\n  --data-raw '{\n  \"refreshToken\": \"{{refreshToken}}\"\n}'\n```",
+            "auth": {
+              "type": "noauth"
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"refreshToken\": \"{{refreshToken}}\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "Refresh using HttpOnly OAuth cookie",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": "{{gatewayUrl}}/api/auth/refresh-cookie",
+            "description": "OpenAPI operation POST /api/auth/refresh-cookie.\n\ncURL\n```bash\ncurl --request POST '{{gatewayUrl}}/api/auth/refresh-cookie'\n```",
+            "auth": {
+              "type": "noauth"
+            }
+          }
+        },
+        {
+          "name": "Request password-reset email",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{gatewayUrl}}/api/auth/password/reset/request",
+            "description": "OpenAPI operation POST /api/auth/password/reset/request.\n\ncURL\n```bash\ncurl --request POST '{{gatewayUrl}}/api/auth/password/reset/request' \\\n  --header 'Content-Type: application/json' \\\n  --data-raw '{\n  \"email\": \"{{resetEmail}}\"\n}'\n```",
+            "auth": {
+              "type": "noauth"
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"{{resetEmail}}\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "Confirm password reset",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{gatewayUrl}}/api/auth/password/reset/confirm",
+            "description": "OpenAPI operation POST /api/auth/password/reset/confirm.\n\ncURL\n```bash\ncurl --request POST '{{gatewayUrl}}/api/auth/password/reset/confirm' \\\n  --header 'Content-Type: application/json' \\\n  --data-raw '{\n  \"token\": \"{{resetToken}}\",\n  \"newPassword\": \"{{newPassword}}\"\n}'\n```",
+            "auth": {
+              "type": "noauth"
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"token\": \"{{resetToken}}\",\n  \"newPassword\": \"{{newPassword}}\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "Change current password",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{gatewayUrl}}/api/auth/password/change",
+            "description": "OpenAPI operation POST /api/auth/password/change.\n\ncURL\n```bash\ncurl --request POST '{{gatewayUrl}}/api/auth/password/change' \\\n  --header 'Authorization: Bearer {{accessToken}}' \\\n  --header 'Content-Type: application/json' \\\n  --data-raw '{\n  \"currentPassword\": \"{{currentPassword}}\",\n  \"newPassword\": \"{{newPassword}}\"\n}'\n```",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"currentPassword\": \"{{currentPassword}}\",\n  \"newPassword\": \"{{newPassword}}\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "Revoke refresh token",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{gatewayUrl}}/api/auth/logout",
+            "description": "OpenAPI operation POST /api/auth/logout.\n\ncURL\n```bash\ncurl --request POST '{{gatewayUrl}}/api/auth/logout' \\\n  --header 'Content-Type: application/json' \\\n  --data-raw '{\n  \"refreshToken\": \"{{refreshToken}}\"\n}'\n```",
+            "auth": {
+              "type": "noauth"
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"refreshToken\": \"{{refreshToken}}\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
           "name": "Login and store JWT",
           "event": [
             {
@@ -159,7 +333,9 @@
                 "exec": [
                   "const body = pm.response.json();",
                   "pm.collectionVariables.set(\"accessToken\", body.accessToken);",
-                  "pm.test(\"accessToken was saved\", () => pm.expect(body.accessToken).to.exist);"
+                  "pm.test(\"accessToken was saved\", () => pm.expect(body.accessToken).to.exist);",
+                  "pm.collectionVariables.set(\"refreshToken\", body.refreshToken);",
+                  "pm.test(\"refreshToken was saved\", () => pm.expect(body.refreshToken).to.exist);"
                 ]
               }
             }
@@ -186,6 +362,45 @@
                 }
               }
             }
+          }
+        },
+        {
+          "name": "RIDER authorization example",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{gatewayUrl}}/api/auth/rider/example",
+            "description": "OpenAPI operation GET /api/auth/rider/example.\n\ncURL\n```bash\ncurl --request GET '{{gatewayUrl}}/api/auth/rider/example' \\\n  --header 'Authorization: Bearer {{accessToken}}'\n```"
+          }
+        },
+        {
+          "name": "Get current authenticated user",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{gatewayUrl}}/api/auth/me",
+            "description": "OpenAPI operation GET /api/auth/me.\n\ncURL\n```bash\ncurl --request GET '{{gatewayUrl}}/api/auth/me' \\\n  --header 'Authorization: Bearer {{accessToken}}'\n```"
+          }
+        },
+        {
+          "name": "ADMIN authorization example",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{gatewayUrl}}/api/auth/admin/example",
+            "description": "OpenAPI operation GET /api/auth/admin/example.\n\ncURL\n```bash\ncurl --request GET '{{gatewayUrl}}/api/auth/admin/example' \\\n  --header 'Authorization: Bearer {{accessToken}}'\n```"
+          }
+        },
+        {
+          "name": "Start Google sign in",
+          "request": {
+            "method": "GET",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [],
+            "url": "{{gatewayUrl}}/oauth2/authorization/google",
+            "description": "Starts the browser-based Google OAuth2/OIDC authorization flow through the API Gateway. The Google client and redirect URI must be configured before use.\n\ncURL\n```bash\ncurl --request GET '{{gatewayUrl}}/oauth2/authorization/google'\n```"
           }
         }
       ]

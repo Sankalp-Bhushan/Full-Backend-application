@@ -10,7 +10,7 @@ async function openProviders() {
   modal.addEventListener('click', event => { if (event.target === modal || event.target.closest('header button')) modal.remove(); });
   document.body.append(modal);
   try {
-    const auth = JSON.parse(localStorage.getItem('biteAuth') || '{}');
+    const auth = JSON.parse(sessionStorage.getItem('biteAuth') || '{}');
     const response = await fetch('http://localhost:8080/eureka/apps', { headers: { Accept: 'application/json', Authorization: `Bearer ${auth.token || ''}` } });
     if (!response.ok) throw new Error(`Eureka request failed (${response.status})`);
     const payload = await response.json();

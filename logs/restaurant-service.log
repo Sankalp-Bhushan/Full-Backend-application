@@ -1,29 +1,4 @@
-[INFO] Scanning for projects...
-[INFO] 
-[INFO] ----------------< com.fooddelivery:restaurant-service >-----------------
-[INFO] Building restaurant-service 1.0.0
-[INFO]   from pom.xml
-[INFO] --------------------------------[ jar ]---------------------------------
-[INFO] 
-[INFO] >>> spring-boot:3.3.5:run (default-cli) > test-compile @ restaurant-service >>>
-[INFO] 
-[INFO] --- resources:3.4.0:resources (default-resources) @ restaurant-service ---
-[INFO] Copying 3 resources from src\main\resources to target\classes
-[INFO] 
-[INFO] --- compiler:3.13.0:compile (default-compile) @ restaurant-service ---
-[INFO] Nothing to compile - all classes are up to date.
-[INFO] 
-[INFO] --- resources:3.4.0:testResources (default-testResources) @ restaurant-service ---
-[INFO] skip non existing resourceDirectory C:\Full-Backend-application\restaurant-service\src\test\resources
-[INFO] 
-[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ restaurant-service ---
-[INFO] Nothing to compile - all classes are up to date.
-[INFO] 
-[INFO] <<< spring-boot:3.3.5:run (default-cli) < test-compile @ restaurant-service <<<
-[INFO] 
-[INFO] 
-[INFO] --- spring-boot:3.3.5:run (default-cli) @ restaurant-service ---
-[INFO] Attaching agents: []
+[11-08-2026 14:54:31.78] Starting restaurant-service with profile local 
 
   .   ____          _            __ _ _
  /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
@@ -34,205 +9,111 @@
 
  :: Spring Boot ::                (v3.3.5)
 
-2026-07-30T12:05:56.954+05:30  INFO 7860 --- [restaurant-service] [           main] c.f.restaurant.RestaurantApplication     : Starting RestaurantApplication using Java 21.0.11 with PID 7860 (C:\Full-Backend-application\restaurant-service\target\classes started by Sankalp Bhushan in C:\Full-Backend-application\restaurant-service)
-2026-07-30T12:05:56.955+05:30  INFO 7860 --- [restaurant-service] [           main] c.f.restaurant.RestaurantApplication     : The following 1 profile is active: "local"
-2026-07-30T12:05:56.988+05:30  INFO 7860 --- [restaurant-service] [           main] o.s.c.c.c.ConfigServerConfigDataLoader   : Fetching config from server at : http://localhost:8888
-2026-07-30T12:05:56.989+05:30  INFO 7860 --- [restaurant-service] [           main] o.s.c.c.c.ConfigServerConfigDataLoader   : Located environment: name=restaurant-service, profiles=[local], label=null, version=null, state=null
-2026-07-30T12:05:56.989+05:30  INFO 7860 --- [restaurant-service] [           main] o.s.c.c.c.ConfigServerConfigDataLoader   : Fetching config from server at : http://localhost:8888
-2026-07-30T12:05:56.989+05:30  INFO 7860 --- [restaurant-service] [           main] o.s.c.c.c.ConfigServerConfigDataLoader   : Located environment: name=restaurant-service, profiles=[default], label=null, version=null, state=null
-2026-07-30T12:05:57.962+05:30  INFO 7860 --- [restaurant-service] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
-2026-07-30T12:05:57.964+05:30  INFO 7860 --- [restaurant-service] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2026-07-30T12:05:58.100+05:30  INFO 7860 --- [restaurant-service] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 128 ms. Found 1 JPA repository interface.
-2026-07-30T12:05:58.500+05:30  INFO 7860 --- [restaurant-service] [           main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=538c5aae-7f03-3f0a-85f9-e9328804f2c7
-2026-07-30T12:05:58.920+05:30  WARN 7860 --- [restaurant-service] [           main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). The currently created BeanPostProcessor [lbRestClientPostProcessor] is declared through a non-static factory method on that class; consider declaring it as static instead.
-2026-07-30T12:05:58.927+05:30  WARN 7860 --- [restaurant-service] [           main] trationDelegate$BeanPostProcessorChecker : Bean 'deferringLoadBalancerInterceptor' of type [org.springframework.cloud.client.loadbalancer.DeferringLoadBalancerInterceptor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
-2026-07-30T12:05:59.392+05:30  INFO 7860 --- [restaurant-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8083 (http)
-2026-07-30T12:05:59.419+05:30  INFO 7860 --- [restaurant-service] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-2026-07-30T12:05:59.421+05:30  INFO 7860 --- [restaurant-service] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.31]
-2026-07-30T12:05:59.615+05:30  INFO 7860 --- [restaurant-service] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
-2026-07-30T12:05:59.617+05:30  INFO 7860 --- [restaurant-service] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2625 ms
-2026-07-30T12:06:00.110+05:30  INFO 7860 --- [restaurant-service] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
-2026-07-30T12:06:00.214+05:30  INFO 7860 --- [restaurant-service] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.3.Final
-2026-07-30T12:06:00.250+05:30  INFO 7860 --- [restaurant-service] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
-2026-07-30T12:06:00.904+05:30  INFO 7860 --- [restaurant-service] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
-2026-07-30T12:06:00.960+05:30  INFO 7860 --- [restaurant-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
-2026-07-30T12:06:01.305+05:30  INFO 7860 --- [restaurant-service] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:restaurant user=SA
-2026-07-30T12:06:01.309+05:30  INFO 7860 --- [restaurant-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
-2026-07-30T12:06:02.996+05:30  INFO 7860 --- [restaurant-service] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-07-30T12:06:03.037+05:30  INFO 7860 --- [restaurant-service] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
-2026-07-30T12:06:05.906+05:30  INFO 7860 --- [restaurant-service] [           main] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
-2026-07-30T12:06:06.225+05:30  WARN 7860 --- [restaurant-service] [           main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
-2026-07-30T12:06:06.292+05:30  INFO 7860 --- [restaurant-service] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
-2026-07-30T12:06:07.205+05:30  INFO 7860 --- [restaurant-service] [           main] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
-2026-07-30T12:06:07.769+05:30  INFO 7860 --- [restaurant-service] [           main] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
-2026-07-30T12:06:07.834+05:30  INFO 7860 --- [restaurant-service] [           main] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T12:06:07.878+05:30  INFO 7860 --- [restaurant-service] [           main] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
-2026-07-30T12:06:07.879+05:30  INFO 7860 --- [restaurant-service] [           main] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
-2026-07-30T12:06:07.879+05:30  INFO 7860 --- [restaurant-service] [           main] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
-2026-07-30T12:06:07.880+05:30  INFO 7860 --- [restaurant-service] [           main] com.netflix.discovery.DiscoveryClient    : Application is null : false
-2026-07-30T12:06:07.880+05:30  INFO 7860 --- [restaurant-service] [           main] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
-2026-07-30T12:06:07.881+05:30  INFO 7860 --- [restaurant-service] [           main] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
-2026-07-30T12:06:07.882+05:30  INFO 7860 --- [restaurant-service] [           main] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
-2026-07-30T12:06:10.881+05:30  INFO 7860 --- [restaurant-service] [           main] com.netflix.discovery.DiscoveryClient    : The response status is 200
-2026-07-30T12:06:10.886+05:30  INFO 7860 --- [restaurant-service] [           main] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
-2026-07-30T12:06:10.890+05:30  INFO 7860 --- [restaurant-service] [           main] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
-2026-07-30T12:06:10.893+05:30  INFO 7860 --- [restaurant-service] [           main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1785393370892 with initial instances count: 4
-2026-07-30T12:06:10.904+05:30  INFO 7860 --- [restaurant-service] [           main] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application RESTAURANT-SERVICE with eureka with status UP
-2026-07-30T12:06:10.908+05:30  INFO 7860 --- [restaurant-service] [           main] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1785393370907, current=UP, previous=STARTING]
-2026-07-30T12:06:10.916+05:30  INFO 7860 --- [restaurant-service] [foReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_RESTAURANT-SERVICE/DESKTOP-2B6J6VK:restaurant-service:8083: registering service...
-2026-07-30T12:06:11.039+05:30  INFO 7860 --- [restaurant-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8083 (http) with context path '/'
-2026-07-30T12:06:11.041+05:30  INFO 7860 --- [restaurant-service] [           main] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8083
-2026-07-30T12:06:11.068+05:30  INFO 7860 --- [restaurant-service] [foReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_RESTAURANT-SERVICE/DESKTOP-2B6J6VK:restaurant-service:8083 - registration status: 204
-2026-07-30T12:06:11.084+05:30  INFO 7860 --- [restaurant-service] [           main] c.f.restaurant.RestaurantApplication     : Started RestaurantApplication in 15.231 seconds (process running for 15.852)
-2026-07-30T12:11:07.893+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T12:14:22.872+05:30  INFO 7860 --- [restaurant-service] [nio-8083-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
-2026-07-30T12:14:22.873+05:30  INFO 7860 --- [restaurant-service] [nio-8083-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
-2026-07-30T12:14:22.874+05:30  INFO 7860 --- [restaurant-service] [nio-8083-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
-2026-07-30T12:16:07.903+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T12:21:07.914+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T12:26:07.928+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T12:31:07.944+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T12:36:07.958+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T12:41:07.971+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T12:46:07.981+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T12:51:07.985+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T12:56:07.998+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T13:01:08.003+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T13:06:08.007+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T13:11:08.010+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T13:16:08.013+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T13:21:08.022+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T13:26:08.028+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T13:31:08.036+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T13:36:08.044+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T13:41:08.048+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T13:46:08.052+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T13:51:08.057+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T13:56:08.073+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T14:01:08.079+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T14:06:08.093+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T14:11:08.099+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T14:16:08.107+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T14:21:08.122+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T14:26:08.126+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T14:31:08.144+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T14:36:08.149+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T14:41:08.153+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T14:46:08.169+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T14:51:08.179+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T14:56:08.185+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T15:01:08.200+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T15:06:08.214+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T15:11:08.226+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T15:16:08.231+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T15:21:08.245+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T15:26:08.250+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T15:31:08.256+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T15:36:08.272+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T15:41:08.285+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T15:46:08.289+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T15:51:08.299+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T15:56:08.316+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T16:01:08.334+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T16:06:08.349+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T16:11:08.364+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T16:16:08.370+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T16:21:08.385+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T16:26:08.388+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T16:31:08.399+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T16:36:08.414+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T16:41:08.419+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T16:46:08.428+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T16:51:08.438+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T16:56:08.444+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T17:01:08.456+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T17:06:08.463+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T17:11:08.468+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T17:16:08.478+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T17:21:08.485+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T17:26:08.499+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T17:31:08.510+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T17:36:08.514+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T17:41:08.527+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T17:45:34.309+05:30  INFO 7860 --- [restaurant-service] [io-8083-exec-10] o.springdoc.api.AbstractOpenApiResource  : Init duration for springdoc-openapi is: 189 ms
-2026-07-30T17:46:08.539+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T17:51:08.541+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T17:56:08.551+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T18:01:08.560+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T18:06:08.573+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T18:11:08.579+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T18:16:08.582+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T18:21:08.593+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T18:26:08.607+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T18:31:08.616+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T18:36:08.625+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T18:41:08.629+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T18:46:08.638+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T18:51:08.643+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T18:56:08.660+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T19:01:08.666+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T19:06:08.679+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T19:11:08.682+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T19:16:08.685+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T19:21:08.699+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T19:26:08.705+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T19:31:08.714+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T19:36:08.724+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T19:41:08.727+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T19:46:08.743+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T19:51:08.749+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T19:56:08.757+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T20:01:08.772+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T20:06:08.781+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T20:11:08.791+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T20:16:08.793+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T20:21:08.806+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T20:26:08.820+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T20:31:08.825+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T20:36:08.842+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T20:41:08.843+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T20:46:08.862+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T20:51:08.873+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T20:56:08.888+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T21:01:08.893+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T21:06:08.896+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T21:11:08.905+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T21:16:08.918+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T21:21:08.920+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T21:26:08.926+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T21:31:08.941+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T21:36:08.944+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T21:41:10.439+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T21:46:10.450+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T21:51:10.461+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T21:56:10.464+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T22:01:10.471+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T22:06:10.475+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T22:11:10.483+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T22:16:10.492+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T22:21:10.500+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T22:26:10.517+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T22:31:10.536+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T23:51:43.162+05:30  WARN 7860 --- [restaurant-service] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h18m8s418ms326µs100ns).
-2026-07-30T23:53:33.978+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T23:58:33.980+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-31T00:03:33.995+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-31T00:08:34.000+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-31T00:13:34.016+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-31T00:18:34.025+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-31T00:21:46.311+05:30  INFO 7860 --- [restaurant-service] [nio-8083-exec-3] o.springdoc.api.AbstractOpenApiResource  : Init duration for springdoc-openapi is: 208 ms
-2026-07-31T00:23:34.029+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-31T00:28:34.037+05:30  INFO 7860 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-[INFO] ------------------------------------------------------------------------
-[INFO] BUILD FAILURE
-[INFO] ------------------------------------------------------------------------
-[INFO] Total time:  12:24 h
-[INFO] Finished at: 2026-07-31T00:30:33+05:30
-[INFO] ------------------------------------------------------------------------
-[ERROR] Failed to execute goal org.springframework.boot:spring-boot-maven-plugin:3.3.5:run (default-cli) on project restaurant-service: Process terminated with exit code: -1 -> [Help 1]
+2026-08-11T14:54:58.669+05:30  INFO 3364 --- [restaurant-service] [           main] c.f.restaurant.RestaurantApplication     : Starting RestaurantApplication using Java 21.0.11 with PID 3364 (C:\Full-Backend-application\restaurant-service\target\classes started by Sankalp Bhushan in C:\Full-Backend-application\restaurant-service)
+2026-08-11T14:54:58.673+05:30  INFO 3364 --- [restaurant-service] [           main] c.f.restaurant.RestaurantApplication     : The following 1 profile is active: "local"
+2026-08-11T14:54:58.788+05:30  INFO 3364 --- [restaurant-service] [           main] o.s.c.c.c.ConfigServerConfigDataLoader   : Fetching config from server at : http://localhost:8888
+2026-08-11T14:54:58.788+05:30  INFO 3364 --- [restaurant-service] [           main] o.s.c.c.c.ConfigServerConfigDataLoader   : Located environment: name=restaurant-service, profiles=[local], label=null, version=null, state=null
+2026-08-11T14:54:58.788+05:30  INFO 3364 --- [restaurant-service] [           main] o.s.c.c.c.ConfigServerConfigDataLoader   : Fetching config from server at : http://localhost:8888
+2026-08-11T14:54:58.788+05:30  INFO 3364 --- [restaurant-service] [           main] o.s.c.c.c.ConfigServerConfigDataLoader   : Located environment: name=restaurant-service, profiles=[default], label=null, version=null, state=null
+2026-08-11T14:55:01.122+05:30  INFO 3364 --- [restaurant-service] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-08-11T14:55:01.128+05:30  INFO 3364 --- [restaurant-service] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-08-11T14:55:01.408+05:30  INFO 3364 --- [restaurant-service] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 262 ms. Found 1 JPA repository interface.
+2026-08-11T14:55:01.790+05:30  INFO 3364 --- [restaurant-service] [           main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=538c5aae-7f03-3f0a-85f9-e9328804f2c7
+2026-08-11T14:55:02.257+05:30  WARN 3364 --- [restaurant-service] [           main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). The currently created BeanPostProcessor [lbRestClientPostProcessor] is declared through a non-static factory method on that class; consider declaring it as static instead.
+2026-08-11T14:55:02.261+05:30  WARN 3364 --- [restaurant-service] [           main] trationDelegate$BeanPostProcessorChecker : Bean 'deferringLoadBalancerInterceptor' of type [org.springframework.cloud.client.loadbalancer.DeferringLoadBalancerInterceptor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-08-11T14:55:02.711+05:30  INFO 3364 --- [restaurant-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8083 (http)
+2026-08-11T14:55:02.732+05:30  INFO 3364 --- [restaurant-service] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-08-11T14:55:02.733+05:30  INFO 3364 --- [restaurant-service] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.31]
+2026-08-11T14:55:02.860+05:30  INFO 3364 --- [restaurant-service] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-08-11T14:55:02.861+05:30  INFO 3364 --- [restaurant-service] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 4068 ms
+2026-08-11T14:55:03.405+05:30  INFO 3364 --- [restaurant-service] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-08-11T14:55:03.494+05:30  INFO 3364 --- [restaurant-service] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.3.Final
+2026-08-11T14:55:03.558+05:30  INFO 3364 --- [restaurant-service] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-08-11T14:55:03.989+05:30  INFO 3364 --- [restaurant-service] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-08-11T14:55:04.034+05:30  INFO 3364 --- [restaurant-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-08-11T14:55:04.313+05:30  INFO 3364 --- [restaurant-service] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:restaurant user=SA
+2026-08-11T14:55:04.315+05:30  INFO 3364 --- [restaurant-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-08-11T14:55:05.400+05:30  INFO 3364 --- [restaurant-service] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-08-11T14:55:05.448+05:30  INFO 3364 --- [restaurant-service] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-08-11T14:55:07.887+05:30  INFO 3364 --- [restaurant-service] [           main] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2026-08-11T14:55:07.989+05:30  WARN 3364 --- [restaurant-service] [           main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-08-11T14:55:08.003+05:30  INFO 3364 --- [restaurant-service] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2026-08-11T14:55:08.121+05:30  INFO 3364 --- [restaurant-service] [           main] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2026-08-11T14:55:08.157+05:30  INFO 3364 --- [restaurant-service] [           main] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2026-08-11T14:55:08.164+05:30  INFO 3364 --- [restaurant-service] [           main] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-08-11T14:55:08.176+05:30  INFO 3364 --- [restaurant-service] [           main] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2026-08-11T14:55:08.176+05:30  INFO 3364 --- [restaurant-service] [           main] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2026-08-11T14:55:08.176+05:30  INFO 3364 --- [restaurant-service] [           main] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2026-08-11T14:55:08.176+05:30  INFO 3364 --- [restaurant-service] [           main] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2026-08-11T14:55:08.177+05:30  INFO 3364 --- [restaurant-service] [           main] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2026-08-11T14:55:08.177+05:30  INFO 3364 --- [restaurant-service] [           main] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2026-08-11T14:55:08.177+05:30  INFO 3364 --- [restaurant-service] [           main] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2026-08-11T14:55:08.565+05:30  INFO 3364 --- [restaurant-service] [           main] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2026-08-11T14:55:08.567+05:30  INFO 3364 --- [restaurant-service] [           main] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2026-08-11T14:55:08.569+05:30  INFO 3364 --- [restaurant-service] [           main] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2026-08-11T14:55:08.571+05:30  INFO 3364 --- [restaurant-service] [           main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1786440308571 with initial instances count: 2
+2026-08-11T14:55:08.579+05:30  INFO 3364 --- [restaurant-service] [           main] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application RESTAURANT-SERVICE with eureka with status UP
+2026-08-11T14:55:08.579+05:30  INFO 3364 --- [restaurant-service] [           main] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1786440308579, current=UP, previous=STARTING]
+2026-08-11T14:55:08.582+05:30  INFO 3364 --- [restaurant-service] [foReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_RESTAURANT-SERVICE/DESKTOP-2B6J6VK:restaurant-service:8083: registering service...
+2026-08-11T14:55:08.617+05:30  INFO 3364 --- [restaurant-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8083 (http) with context path '/'
+2026-08-11T14:55:08.618+05:30  INFO 3364 --- [restaurant-service] [           main] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8083
+2026-08-11T14:55:08.631+05:30  INFO 3364 --- [restaurant-service] [foReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_RESTAURANT-SERVICE/DESKTOP-2B6J6VK:restaurant-service:8083 - registration status: 204
+2026-08-11T14:55:08.639+05:30  INFO 3364 --- [restaurant-service] [           main] c.f.restaurant.RestaurantApplication     : Started RestaurantApplication in 12.476 seconds (process running for 14.118)
+2026-08-11T14:55:11.116+05:30  INFO 3364 --- [restaurant-service] [nio-8083-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-08-11T14:55:11.116+05:30  INFO 3364 --- [restaurant-service] [nio-8083-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-08-11T14:55:11.117+05:30  INFO 3364 --- [restaurant-service] [nio-8083-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-08-11T14:55:11.390+05:30  WARN 3364 --- [restaurant-service] [oundedElastic-1] o.s.b.a.d.r.RedisReactiveHealthIndicator : Redis health check failed
+
+org.springframework.data.redis.RedisConnectionFailureException: Unable to connect to Redis
+	at org.springframework.data.redis.connection.lettuce.LettuceConnectionFactory$ExceptionTranslatingConnectionProvider.translateException(LettuceConnectionFactory.java:1849) ~[spring-data-redis-3.3.5.jar:3.3.5]
+	at org.springframework.data.redis.connection.lettuce.LettuceConnectionFactory$ExceptionTranslatingConnectionProvider.getConnection(LettuceConnectionFactory.java:1780) ~[spring-data-redis-3.3.5.jar:3.3.5]
+	at org.springframework.data.redis.connection.lettuce.LettuceConnectionFactory$SharedConnection.getNativeConnection(LettuceConnectionFactory.java:1582) ~[spring-data-redis-3.3.5.jar:3.3.5]
+	at org.springframework.data.redis.connection.lettuce.LettuceConnectionFactory$SharedConnection.lambda$getConnection$0(LettuceConnectionFactory.java:1562) ~[spring-data-redis-3.3.5.jar:3.3.5]
+	at org.springframework.data.redis.connection.lettuce.LettuceConnectionFactory.doInLock(LettuceConnectionFactory.java:1523) ~[spring-data-redis-3.3.5.jar:3.3.5]
+	at org.springframework.data.redis.connection.lettuce.LettuceConnectionFactory$SharedConnection.getConnection(LettuceConnectionFactory.java:1559) ~[spring-data-redis-3.3.5.jar:3.3.5]
+	at org.springframework.data.redis.connection.lettuce.LettuceConnectionFactory.getSharedReactiveConnection(LettuceConnectionFactory.java:1270) ~[spring-data-redis-3.3.5.jar:3.3.5]
+	at org.springframework.data.redis.connection.lettuce.LettuceConnectionFactory.getReactiveConnection(LettuceConnectionFactory.java:1145) ~[spring-data-redis-3.3.5.jar:3.3.5]
+	at org.springframework.data.redis.connection.lettuce.LettuceConnectionFactory.getReactiveConnection(LettuceConnectionFactory.java:118) ~[spring-data-redis-3.3.5.jar:3.3.5]
+	at reactor.core.publisher.MonoSupplier.call(MonoSupplier.java:67) ~[reactor-core-3.6.11.jar:3.6.11]
+	at reactor.core.publisher.FluxSubscribeOnCallable$CallableSubscribeOnSubscription.run(FluxSubscribeOnCallable.java:228) ~[reactor-core-3.6.11.jar:3.6.11]
+	at reactor.core.scheduler.SchedulerTask.call(SchedulerTask.java:68) ~[reactor-core-3.6.11.jar:3.6.11]
+	at reactor.core.scheduler.SchedulerTask.call(SchedulerTask.java:28) ~[reactor-core-3.6.11.jar:3.6.11]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+Caused by: io.lettuce.core.RedisConnectionException: Unable to connect to localhost/<unresolved>:6379
+	at io.lettuce.core.RedisConnectionException.create(RedisConnectionException.java:78) ~[lettuce-core-6.3.2.RELEASE.jar:6.3.2.RELEASE/8941aea]
+	at io.lettuce.core.RedisConnectionException.create(RedisConnectionException.java:56) ~[lettuce-core-6.3.2.RELEASE.jar:6.3.2.RELEASE/8941aea]
+	at io.lettuce.core.AbstractRedisClient.getConnection(AbstractRedisClient.java:350) ~[lettuce-core-6.3.2.RELEASE.jar:6.3.2.RELEASE/8941aea]
+	at io.lettuce.core.RedisClient.connect(RedisClient.java:215) ~[lettuce-core-6.3.2.RELEASE.jar:6.3.2.RELEASE/8941aea]
+	at org.springframework.data.redis.connection.lettuce.StandaloneConnectionProvider.lambda$getConnection$1(StandaloneConnectionProvider.java:112) ~[spring-data-redis-3.3.5.jar:3.3.5]
+	at java.base/java.util.Optional.orElseGet(Optional.java:364) ~[na:na]
+	at org.springframework.data.redis.connection.lettuce.StandaloneConnectionProvider.getConnection(StandaloneConnectionProvider.java:112) ~[spring-data-redis-3.3.5.jar:3.3.5]
+	at org.springframework.data.redis.connection.lettuce.LettuceConnectionFactory$ExceptionTranslatingConnectionProvider.getConnection(LettuceConnectionFactory.java:1778) ~[spring-data-redis-3.3.5.jar:3.3.5]
+	... 16 common frames omitted
+Caused by: io.netty.channel.AbstractChannel$AnnotatedConnectException: Connection refused: getsockopt: localhost/127.0.0.1:6379
+Caused by: java.net.ConnectException: Connection refused: getsockopt
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method) ~[na:na]
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:690) ~[na:na]
+	at java.base/sun.nio.ch.SocketChannelImpl.finishConnect(SocketChannelImpl.java:973) ~[na:na]
+	at io.netty.channel.socket.nio.NioSocketChannel.doFinishConnect(NioSocketChannel.java:336) ~[netty-transport-4.1.114.Final.jar:4.1.114.Final]
+	at io.netty.channel.nio.AbstractNioChannel$AbstractNioUnsafe.finishConnect(AbstractNioChannel.java:339) ~[netty-transport-4.1.114.Final.jar:4.1.114.Final]
+	at io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:776) ~[netty-transport-4.1.114.Final.jar:4.1.114.Final]
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeysOptimized(NioEventLoop.java:724) ~[netty-transport-4.1.114.Final.jar:4.1.114.Final]
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:650) ~[netty-transport-4.1.114.Final.jar:4.1.114.Final]
+	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:562) ~[netty-transport-4.1.114.Final.jar:4.1.114.Final]
+	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997) ~[netty-common-4.1.114.Final.jar:4.1.114.Final]
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74) ~[netty-common-4.1.114.Final.jar:4.1.114.Final]
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30) ~[netty-common-4.1.114.Final.jar:4.1.114.Final]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+[ERROR] Failed to execute goal org.springframework.boot:spring-boot-maven-plugin:3.3.5:run (default-cli) on project restaurant-service: Process terminated with exit code: 1 -> [Help 1]
 [ERROR] 
 [ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
 [ERROR] Re-run Maven using the -X switch to enable full debug logging.
 [ERROR] 
 [ERROR] For more information about the errors and possible solutions, please read the following articles:
 [ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoExecutionException
+[11-08-2026 14:57:23.30] restaurant-service exited with code 1. 

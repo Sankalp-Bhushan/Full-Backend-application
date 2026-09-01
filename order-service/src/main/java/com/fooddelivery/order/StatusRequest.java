@@ -1,1 +1,6 @@
-package com.fooddelivery.order; import jakarta.validation.constraints.NotNull; public record StatusRequest(@NotNull OrderStatus status){}
+package com.fooddelivery.order;
+
+import jakarta.validation.constraints.NotNull;
+
+public record StatusRequest(@NotNull OrderStatus status) {
+}

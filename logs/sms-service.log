@@ -1,29 +1,4 @@
-[INFO] Scanning for projects...
-[INFO] 
-[INFO] --------------------< com.fooddelivery:sms-service >--------------------
-[INFO] Building sms-service 1.0.0
-[INFO]   from pom.xml
-[INFO] --------------------------------[ jar ]---------------------------------
-[INFO] 
-[INFO] >>> spring-boot:3.3.5:run (default-cli) > test-compile @ sms-service >>>
-[INFO] 
-[INFO] --- resources:3.4.0:resources (default-resources) @ sms-service ---
-[INFO] Copying 3 resources from src\main\resources to target\classes
-[INFO] 
-[INFO] --- compiler:3.13.0:compile (default-compile) @ sms-service ---
-[INFO] Nothing to compile - all classes are up to date.
-[INFO] 
-[INFO] --- resources:3.4.0:testResources (default-testResources) @ sms-service ---
-[INFO] skip non existing resourceDirectory C:\Full-Backend-application\sms-service\src\test\resources
-[INFO] 
-[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ sms-service ---
-[INFO] Nothing to compile - all classes are up to date.
-[INFO] 
-[INFO] <<< spring-boot:3.3.5:run (default-cli) < test-compile @ sms-service <<<
-[INFO] 
-[INFO] 
-[INFO] --- spring-boot:3.3.5:run (default-cli) @ sms-service ---
-[INFO] Attaching agents: []
+[11-08-2026 14:54:31.86] Starting sms-service with profile local 
 
   .   ____          _            __ _ _
  /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
@@ -34,209 +9,63 @@
 
  :: Spring Boot ::                (v3.3.5)
 
-2026-07-30T11:44:35.139+05:30  INFO 32128 --- [sms-service] [           main] com.fooddelivery.sms.SmsApplication      : Starting SmsApplication using Java 21.0.11 with PID 32128 (C:\Full-Backend-application\sms-service\target\classes started by Sankalp Bhushan in C:\Full-Backend-application\sms-service)
-2026-07-30T11:44:35.143+05:30  INFO 32128 --- [sms-service] [           main] com.fooddelivery.sms.SmsApplication      : The following 1 profile is active: "local"
-2026-07-30T11:44:35.206+05:30  INFO 32128 --- [sms-service] [           main] o.s.c.c.c.ConfigServerConfigDataLoader   : Fetching config from server at : http://localhost:8888
-2026-07-30T11:44:35.208+05:30  INFO 32128 --- [sms-service] [           main] o.s.c.c.c.ConfigServerConfigDataLoader   : Located environment: name=sms-service, profiles=[local], label=null, version=null, state=null
-2026-07-30T11:44:35.208+05:30  INFO 32128 --- [sms-service] [           main] o.s.c.c.c.ConfigServerConfigDataLoader   : Fetching config from server at : http://localhost:8888
-2026-07-30T11:44:35.209+05:30  INFO 32128 --- [sms-service] [           main] o.s.c.c.c.ConfigServerConfigDataLoader   : Located environment: name=sms-service, profiles=[default], label=null, version=null, state=null
-2026-07-30T11:44:36.410+05:30  INFO 32128 --- [sms-service] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2026-07-30T11:44:36.544+05:30  INFO 32128 --- [sms-service] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 125 ms. Found 1 JPA repository interface.
-2026-07-30T11:44:36.756+05:30  INFO 32128 --- [sms-service] [           main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=2360ec21-de8c-35fa-a085-d8a348f94654
-2026-07-30T11:44:37.100+05:30  WARN 32128 --- [sms-service] [           main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). The currently created BeanPostProcessor [lbRestClientPostProcessor] is declared through a non-static factory method on that class; consider declaring it as static instead.
-2026-07-30T11:44:37.104+05:30  WARN 32128 --- [sms-service] [           main] trationDelegate$BeanPostProcessorChecker : Bean 'deferringLoadBalancerInterceptor' of type [org.springframework.cloud.client.loadbalancer.DeferringLoadBalancerInterceptor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
-2026-07-30T11:44:37.426+05:30  INFO 32128 --- [sms-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8088 (http)
-2026-07-30T11:44:37.444+05:30  INFO 32128 --- [sms-service] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-2026-07-30T11:44:37.445+05:30  INFO 32128 --- [sms-service] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.31]
-2026-07-30T11:44:37.538+05:30  INFO 32128 --- [sms-service] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
-2026-07-30T11:44:37.539+05:30  INFO 32128 --- [sms-service] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2326 ms
-2026-07-30T11:44:37.888+05:30  INFO 32128 --- [sms-service] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
-2026-07-30T11:44:37.940+05:30  INFO 32128 --- [sms-service] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.3.Final
-2026-07-30T11:44:37.977+05:30  INFO 32128 --- [sms-service] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
-2026-07-30T11:44:38.255+05:30  INFO 32128 --- [sms-service] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
-2026-07-30T11:44:38.282+05:30  INFO 32128 --- [sms-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
-2026-07-30T11:44:38.486+05:30  INFO 32128 --- [sms-service] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:sms user=SA
-2026-07-30T11:44:38.489+05:30  INFO 32128 --- [sms-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
-2026-07-30T11:44:39.604+05:30  INFO 32128 --- [sms-service] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-07-30T11:44:39.646+05:30  INFO 32128 --- [sms-service] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
-2026-07-30T11:44:41.409+05:30  INFO 32128 --- [sms-service] [           main] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
-2026-07-30T11:44:41.481+05:30  WARN 32128 --- [sms-service] [           main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
-2026-07-30T11:44:41.503+05:30  INFO 32128 --- [sms-service] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
-2026-07-30T11:44:41.603+05:30  INFO 32128 --- [sms-service] [           main] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
-2026-07-30T11:44:41.632+05:30  INFO 32128 --- [sms-service] [           main] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
-2026-07-30T11:44:41.636+05:30  INFO 32128 --- [sms-service] [           main] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T11:44:41.648+05:30  INFO 32128 --- [sms-service] [           main] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
-2026-07-30T11:44:41.648+05:30  INFO 32128 --- [sms-service] [           main] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
-2026-07-30T11:44:41.649+05:30  INFO 32128 --- [sms-service] [           main] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
-2026-07-30T11:44:41.649+05:30  INFO 32128 --- [sms-service] [           main] com.netflix.discovery.DiscoveryClient    : Application is null : false
-2026-07-30T11:44:41.649+05:30  INFO 32128 --- [sms-service] [           main] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
-2026-07-30T11:44:41.649+05:30  INFO 32128 --- [sms-service] [           main] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
-2026-07-30T11:44:41.650+05:30  INFO 32128 --- [sms-service] [           main] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
-2026-07-30T11:44:41.998+05:30  INFO 32128 --- [sms-service] [           main] com.netflix.discovery.DiscoveryClient    : The response status is 200
-2026-07-30T11:44:42.002+05:30  INFO 32128 --- [sms-service] [           main] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
-2026-07-30T11:44:42.005+05:30  INFO 32128 --- [sms-service] [           main] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
-2026-07-30T11:44:42.009+05:30  INFO 32128 --- [sms-service] [           main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1785392082009 with initial instances count: 4
-2026-07-30T11:44:42.019+05:30  INFO 32128 --- [sms-service] [           main] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application SMS-SERVICE with eureka with status UP
-2026-07-30T11:44:42.020+05:30  INFO 32128 --- [sms-service] [           main] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1785392082020, current=UP, previous=STARTING]
-2026-07-30T11:44:42.023+05:30  INFO 32128 --- [sms-service] [foReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_SMS-SERVICE/DESKTOP-2B6J6VK:sms-service:8088: registering service...
-2026-07-30T11:44:42.062+05:30  INFO 32128 --- [sms-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8088 (http) with context path '/'
-2026-07-30T11:44:42.064+05:30  INFO 32128 --- [sms-service] [           main] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8088
-2026-07-30T11:44:42.086+05:30  INFO 32128 --- [sms-service] [foReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_SMS-SERVICE/DESKTOP-2B6J6VK:sms-service:8088 - registration status: 204
-2026-07-30T11:44:42.095+05:30  INFO 32128 --- [sms-service] [           main] com.fooddelivery.sms.SmsApplication      : Started SmsApplication in 8.25 seconds (process running for 8.935)
-2026-07-30T11:45:23.867+05:30  INFO 32128 --- [sms-service] [nio-8088-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
-2026-07-30T11:45:23.868+05:30  INFO 32128 --- [sms-service] [nio-8088-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
-2026-07-30T11:45:23.869+05:30  INFO 32128 --- [sms-service] [nio-8088-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
-2026-07-30T11:49:41.658+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T11:54:41.662+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T11:56:44.121+05:30  INFO 32128 --- [sms-service] [io-8088-exec-10] o.springdoc.api.AbstractOpenApiResource  : Init duration for springdoc-openapi is: 364 ms
-2026-07-30T11:59:41.671+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T12:04:41.675+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T12:09:41.678+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T12:14:41.693+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T12:19:41.708+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T12:24:41.725+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T12:29:41.734+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T12:34:41.744+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T12:39:41.761+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T12:44:41.764+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T12:49:41.767+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T12:54:41.781+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T12:59:41.790+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T13:04:41.801+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T13:09:41.811+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T13:14:41.820+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T13:19:41.834+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T13:24:41.847+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T13:29:41.853+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T13:34:41.858+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T13:39:41.865+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T13:44:41.880+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T13:49:41.885+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T13:54:41.889+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T13:59:41.896+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T14:04:41.900+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T14:09:41.907+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T14:14:41.916+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T14:19:41.926+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T14:24:41.943+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T14:29:41.954+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T14:34:41.956+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T14:39:41.968+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T14:44:41.974+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T14:49:41.984+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T14:54:41.992+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T14:59:42.010+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T15:04:42.024+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T15:09:42.033+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T15:14:42.051+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T15:19:42.056+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T15:24:42.067+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T15:29:42.078+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T15:34:42.094+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T15:39:42.099+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T15:44:42.118+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T15:49:42.137+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T15:54:42.155+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T15:59:42.167+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T16:04:42.183+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T16:09:42.194+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T16:14:42.198+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T16:19:42.212+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T16:24:42.218+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T16:29:42.230+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T16:34:42.234+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T16:39:42.252+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T16:44:42.268+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T16:49:42.274+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T16:54:42.288+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T16:59:42.297+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T17:04:42.309+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T17:09:42.315+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T17:14:42.323+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T17:19:42.330+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T17:24:42.333+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T17:29:42.350+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T17:34:42.354+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T17:39:42.369+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T17:44:42.375+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T17:49:42.382+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T17:54:42.398+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T17:59:42.412+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T18:04:42.421+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T18:09:42.433+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T18:14:42.447+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T18:19:42.465+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T18:24:42.475+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T18:29:42.486+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T18:34:42.491+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T18:39:42.505+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T18:44:42.513+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T18:49:42.520+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T18:54:42.532+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T18:59:42.549+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T19:04:42.559+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T19:09:42.576+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T19:14:42.592+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T19:19:42.601+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T19:24:42.613+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T19:29:42.622+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T19:34:42.638+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T19:39:42.653+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T19:44:42.661+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T19:49:42.671+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T19:54:42.680+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T19:59:42.689+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T20:04:42.702+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T20:09:42.717+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T20:14:42.726+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T20:19:42.742+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T20:24:42.747+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T20:29:42.763+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T20:34:42.770+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T20:39:42.782+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T20:44:42.793+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T20:49:42.809+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T20:54:42.823+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T20:59:42.826+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T21:04:42.842+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T21:09:42.855+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T21:14:42.871+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T21:19:42.879+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T21:24:42.900+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T21:29:42.905+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T21:34:42.912+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T21:39:42.920+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T21:44:42.929+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T21:49:42.940+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T21:54:42.956+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T21:59:42.994+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T22:04:43.004+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T22:09:43.018+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T22:14:43.024+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T22:19:43.027+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T22:24:43.045+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T22:29:43.053+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T22:38:13.425+05:30  WARN 32128 --- [sms-service] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=4m45s796ms125µs300ns).
-2026-07-30T23:51:51.068+05:30  WARN 32128 --- [sms-service] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h13m52s613ms37µs100ns).
-2026-07-30T23:52:06.498+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T23:57:06.503+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-31T00:02:06.520+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-31T00:07:06.524+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-31T00:12:06.532+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-31T00:17:06.541+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-31T00:21:46.348+05:30  INFO 32128 --- [sms-service] [nio-8088-exec-8] o.springdoc.api.AbstractOpenApiResource  : Init duration for springdoc-openapi is: 251 ms
-2026-07-31T00:22:06.545+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-31T00:27:06.551+05:30  INFO 32128 --- [sms-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-[INFO] ------------------------------------------------------------------------
-[INFO] BUILD FAILURE
-[INFO] ------------------------------------------------------------------------
-[INFO] Total time:  12:46 h
-[INFO] Finished at: 2026-07-31T00:30:33+05:30
-[INFO] ------------------------------------------------------------------------
-[ERROR] Failed to execute goal org.springframework.boot:spring-boot-maven-plugin:3.3.5:run (default-cli) on project sms-service: Process terminated with exit code: -1 -> [Help 1]
+2026-08-11T14:54:58.791+05:30  INFO 34356 --- [sms-service] [           main] com.fooddelivery.sms.SmsApplication      : Starting SmsApplication using Java 21.0.11 with PID 34356 (C:\Full-Backend-application\sms-service\target\classes started by Sankalp Bhushan in C:\Full-Backend-application\sms-service)
+2026-08-11T14:54:58.795+05:30  INFO 34356 --- [sms-service] [           main] com.fooddelivery.sms.SmsApplication      : The following 1 profile is active: "local"
+2026-08-11T14:54:58.921+05:30  INFO 34356 --- [sms-service] [           main] o.s.c.c.c.ConfigServerConfigDataLoader   : Fetching config from server at : http://localhost:8888
+2026-08-11T14:54:58.922+05:30  INFO 34356 --- [sms-service] [           main] o.s.c.c.c.ConfigServerConfigDataLoader   : Located environment: name=sms-service, profiles=[local], label=null, version=null, state=null
+2026-08-11T14:54:58.922+05:30  INFO 34356 --- [sms-service] [           main] o.s.c.c.c.ConfigServerConfigDataLoader   : Fetching config from server at : http://localhost:8888
+2026-08-11T14:54:58.922+05:30  INFO 34356 --- [sms-service] [           main] o.s.c.c.c.ConfigServerConfigDataLoader   : Located environment: name=sms-service, profiles=[default], label=null, version=null, state=null
+2026-08-11T14:55:01.030+05:30  INFO 34356 --- [sms-service] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-08-11T14:55:01.276+05:30  INFO 34356 --- [sms-service] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 234 ms. Found 1 JPA repository interface.
+2026-08-11T14:55:01.654+05:30  INFO 34356 --- [sms-service] [           main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=2360ec21-de8c-35fa-a085-d8a348f94654
+2026-08-11T14:55:02.113+05:30  WARN 34356 --- [sms-service] [           main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). The currently created BeanPostProcessor [lbRestClientPostProcessor] is declared through a non-static factory method on that class; consider declaring it as static instead.
+2026-08-11T14:55:02.119+05:30  WARN 34356 --- [sms-service] [           main] trationDelegate$BeanPostProcessorChecker : Bean 'deferringLoadBalancerInterceptor' of type [org.springframework.cloud.client.loadbalancer.DeferringLoadBalancerInterceptor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-08-11T14:55:02.588+05:30  INFO 34356 --- [sms-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8088 (http)
+2026-08-11T14:55:02.609+05:30  INFO 34356 --- [sms-service] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-08-11T14:55:02.609+05:30  INFO 34356 --- [sms-service] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.31]
+2026-08-11T14:55:02.744+05:30  INFO 34356 --- [sms-service] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-08-11T14:55:02.747+05:30  INFO 34356 --- [sms-service] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 3818 ms
+2026-08-11T14:55:03.310+05:30  INFO 34356 --- [sms-service] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-08-11T14:55:03.394+05:30  INFO 34356 --- [sms-service] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.3.Final
+2026-08-11T14:55:03.448+05:30  INFO 34356 --- [sms-service] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-08-11T14:55:03.858+05:30  INFO 34356 --- [sms-service] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-08-11T14:55:03.903+05:30  INFO 34356 --- [sms-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-08-11T14:55:04.197+05:30  INFO 34356 --- [sms-service] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:sms user=SA
+2026-08-11T14:55:04.199+05:30  INFO 34356 --- [sms-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-08-11T14:55:05.342+05:30  INFO 34356 --- [sms-service] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-08-11T14:55:05.392+05:30  INFO 34356 --- [sms-service] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-08-11T14:55:07.232+05:30  INFO 34356 --- [sms-service] [           main] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2026-08-11T14:55:07.328+05:30  WARN 34356 --- [sms-service] [           main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-08-11T14:55:07.341+05:30  INFO 34356 --- [sms-service] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2026-08-11T14:55:07.444+05:30  INFO 34356 --- [sms-service] [           main] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2026-08-11T14:55:07.475+05:30  INFO 34356 --- [sms-service] [           main] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2026-08-11T14:55:07.479+05:30  INFO 34356 --- [sms-service] [           main] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-08-11T14:55:07.489+05:30  INFO 34356 --- [sms-service] [           main] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2026-08-11T14:55:07.490+05:30  INFO 34356 --- [sms-service] [           main] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2026-08-11T14:55:07.490+05:30  INFO 34356 --- [sms-service] [           main] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2026-08-11T14:55:07.490+05:30  INFO 34356 --- [sms-service] [           main] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2026-08-11T14:55:07.490+05:30  INFO 34356 --- [sms-service] [           main] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2026-08-11T14:55:07.490+05:30  INFO 34356 --- [sms-service] [           main] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2026-08-11T14:55:07.490+05:30  INFO 34356 --- [sms-service] [           main] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2026-08-11T14:55:07.913+05:30  INFO 34356 --- [sms-service] [           main] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2026-08-11T14:55:07.917+05:30  INFO 34356 --- [sms-service] [           main] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2026-08-11T14:55:07.920+05:30  INFO 34356 --- [sms-service] [           main] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2026-08-11T14:55:07.923+05:30  INFO 34356 --- [sms-service] [           main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1786440307922 with initial instances count: 2
+2026-08-11T14:55:07.936+05:30  INFO 34356 --- [sms-service] [           main] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application SMS-SERVICE with eureka with status UP
+2026-08-11T14:55:07.937+05:30  INFO 34356 --- [sms-service] [           main] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1786440307937, current=UP, previous=STARTING]
+2026-08-11T14:55:07.940+05:30  INFO 34356 --- [sms-service] [foReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_SMS-SERVICE/DESKTOP-2B6J6VK:sms-service:8088: registering service...
+2026-08-11T14:55:07.977+05:30  INFO 34356 --- [sms-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8088 (http) with context path '/'
+2026-08-11T14:55:07.979+05:30  INFO 34356 --- [sms-service] [           main] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8088
+2026-08-11T14:55:08.000+05:30  INFO 34356 --- [sms-service] [foReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_SMS-SERVICE/DESKTOP-2B6J6VK:sms-service:8088 - registration status: 204
+2026-08-11T14:55:08.004+05:30  INFO 34356 --- [sms-service] [           main] com.fooddelivery.sms.SmsApplication      : Started SmsApplication in 11.772 seconds (process running for 13.329)
+2026-08-11T14:55:14.462+05:30  INFO 34356 --- [sms-service] [nio-8088-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-08-11T14:55:14.463+05:30  INFO 34356 --- [sms-service] [nio-8088-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-08-11T14:55:14.464+05:30  INFO 34356 --- [sms-service] [nio-8088-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+[ERROR] Failed to execute goal org.springframework.boot:spring-boot-maven-plugin:3.3.5:run (default-cli) on project sms-service: Process terminated with exit code: 1 -> [Help 1]
 [ERROR] 
 [ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
 [ERROR] Re-run Maven using the -X switch to enable full debug logging.
 [ERROR] 
 [ERROR] For more information about the errors and possible solutions, please read the following articles:
 [ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoExecutionException
+[11-08-2026 14:57:34.33] sms-service exited with code 1. 

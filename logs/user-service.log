@@ -1,29 +1,4 @@
-[INFO] Scanning for projects...
-[INFO] 
-[INFO] -------------------< com.fooddelivery:user-service >--------------------
-[INFO] Building user-service 1.0.0
-[INFO]   from pom.xml
-[INFO] --------------------------------[ jar ]---------------------------------
-[INFO] 
-[INFO] >>> spring-boot:3.3.5:run (default-cli) > test-compile @ user-service >>>
-[INFO] 
-[INFO] --- resources:3.4.0:resources (default-resources) @ user-service ---
-[INFO] Copying 3 resources from src\main\resources to target\classes
-[INFO] 
-[INFO] --- compiler:3.13.0:compile (default-compile) @ user-service ---
-[INFO] Nothing to compile - all classes are up to date.
-[INFO] 
-[INFO] --- resources:3.4.0:testResources (default-testResources) @ user-service ---
-[INFO] skip non existing resourceDirectory C:\Full-Backend-application\user-service\src\test\resources
-[INFO] 
-[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ user-service ---
-[INFO] Nothing to compile - all classes are up to date.
-[INFO] 
-[INFO] <<< spring-boot:3.3.5:run (default-cli) < test-compile @ user-service <<<
-[INFO] 
-[INFO] 
-[INFO] --- spring-boot:3.3.5:run (default-cli) @ user-service ---
-[INFO] Attaching agents: []
+[11-08-2026 14:54:31.71] Starting user-service with profile local 
 
   .   ____          _            __ _ _
  /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
@@ -34,156 +9,63 @@
 
  :: Spring Boot ::                (v3.3.5)
 
-2026-07-30T16:15:22.197+05:30  INFO 37092 --- [user-service] [           main] com.fooddelivery.user.UserApplication    : Starting UserApplication using Java 21.0.11 with PID 37092 (C:\Full-Backend-application\user-service\target\classes started by Sankalp Bhushan in C:\Full-Backend-application\user-service)
-2026-07-30T16:15:22.198+05:30  INFO 37092 --- [user-service] [           main] com.fooddelivery.user.UserApplication    : The following 1 profile is active: "local"
-2026-07-30T16:15:22.229+05:30  INFO 37092 --- [user-service] [           main] o.s.c.c.c.ConfigServerConfigDataLoader   : Fetching config from server at : http://localhost:8888
-2026-07-30T16:15:22.229+05:30  INFO 37092 --- [user-service] [           main] o.s.c.c.c.ConfigServerConfigDataLoader   : Located environment: name=user-service, profiles=[local], label=null, version=null, state=null
-2026-07-30T16:15:22.230+05:30  INFO 37092 --- [user-service] [           main] o.s.c.c.c.ConfigServerConfigDataLoader   : Fetching config from server at : http://localhost:8888
-2026-07-30T16:15:22.230+05:30  INFO 37092 --- [user-service] [           main] o.s.c.c.c.ConfigServerConfigDataLoader   : Located environment: name=user-service, profiles=[default], label=null, version=null, state=null
-2026-07-30T16:15:22.973+05:30  INFO 37092 --- [user-service] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2026-07-30T16:15:23.062+05:30  INFO 37092 --- [user-service] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 83 ms. Found 1 JPA repository interface.
-2026-07-30T16:15:23.202+05:30  INFO 37092 --- [user-service] [           main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=b10451f6-f1ab-3995-9e7e-d4bed1effb7f
-2026-07-30T16:15:23.401+05:30  WARN 37092 --- [user-service] [           main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). The currently created BeanPostProcessor [lbRestClientPostProcessor] is declared through a non-static factory method on that class; consider declaring it as static instead.
-2026-07-30T16:15:23.405+05:30  WARN 37092 --- [user-service] [           main] trationDelegate$BeanPostProcessorChecker : Bean 'deferringLoadBalancerInterceptor' of type [org.springframework.cloud.client.loadbalancer.DeferringLoadBalancerInterceptor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
-2026-07-30T16:15:23.644+05:30  INFO 37092 --- [user-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8082 (http)
-2026-07-30T16:15:23.656+05:30  INFO 37092 --- [user-service] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-2026-07-30T16:15:23.657+05:30  INFO 37092 --- [user-service] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.31]
-2026-07-30T16:15:23.727+05:30  INFO 37092 --- [user-service] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
-2026-07-30T16:15:23.729+05:30  INFO 37092 --- [user-service] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1497 ms
-2026-07-30T16:15:23.990+05:30  INFO 37092 --- [user-service] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
-2026-07-30T16:15:24.031+05:30  INFO 37092 --- [user-service] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.3.Final
-2026-07-30T16:15:24.060+05:30  INFO 37092 --- [user-service] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
-2026-07-30T16:15:24.292+05:30  INFO 37092 --- [user-service] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
-2026-07-30T16:15:24.316+05:30  INFO 37092 --- [user-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
-2026-07-30T16:15:24.469+05:30  INFO 37092 --- [user-service] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:user user=SA
-2026-07-30T16:15:24.472+05:30  INFO 37092 --- [user-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
-2026-07-30T16:15:25.125+05:30  INFO 37092 --- [user-service] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-07-30T16:15:25.151+05:30  INFO 37092 --- [user-service] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
-2026-07-30T16:15:26.129+05:30  INFO 37092 --- [user-service] [           main] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
-2026-07-30T16:15:26.170+05:30  WARN 37092 --- [user-service] [           main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
-2026-07-30T16:15:26.177+05:30  INFO 37092 --- [user-service] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
-2026-07-30T16:15:26.227+05:30  INFO 37092 --- [user-service] [           main] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
-2026-07-30T16:15:26.243+05:30  INFO 37092 --- [user-service] [           main] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
-2026-07-30T16:15:26.246+05:30  INFO 37092 --- [user-service] [           main] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T16:15:26.252+05:30  INFO 37092 --- [user-service] [           main] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
-2026-07-30T16:15:26.253+05:30  INFO 37092 --- [user-service] [           main] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
-2026-07-30T16:15:26.253+05:30  INFO 37092 --- [user-service] [           main] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
-2026-07-30T16:15:26.254+05:30  INFO 37092 --- [user-service] [           main] com.netflix.discovery.DiscoveryClient    : Application is null : false
-2026-07-30T16:15:26.254+05:30  INFO 37092 --- [user-service] [           main] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
-2026-07-30T16:15:26.254+05:30  INFO 37092 --- [user-service] [           main] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
-2026-07-30T16:15:26.254+05:30  INFO 37092 --- [user-service] [           main] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
-2026-07-30T16:15:26.479+05:30  INFO 37092 --- [user-service] [           main] com.netflix.discovery.DiscoveryClient    : The response status is 200
-2026-07-30T16:15:26.481+05:30  INFO 37092 --- [user-service] [           main] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
-2026-07-30T16:15:26.483+05:30  INFO 37092 --- [user-service] [           main] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
-2026-07-30T16:15:26.484+05:30  INFO 37092 --- [user-service] [           main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1785408326484 with initial instances count: 10
-2026-07-30T16:15:26.489+05:30  INFO 37092 --- [user-service] [           main] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application USER-SERVICE with eureka with status UP
-2026-07-30T16:15:26.489+05:30  INFO 37092 --- [user-service] [           main] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1785408326489, current=UP, previous=STARTING]
-2026-07-30T16:15:26.490+05:30  INFO 37092 --- [user-service] [foReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_USER-SERVICE/DESKTOP-2B6J6VK:user-service:8082: registering service...
-2026-07-30T16:15:26.510+05:30  INFO 37092 --- [user-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8082 (http) with context path '/'
-2026-07-30T16:15:26.511+05:30  INFO 37092 --- [user-service] [           main] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8082
-2026-07-30T16:15:26.524+05:30  INFO 37092 --- [user-service] [foReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_USER-SERVICE/DESKTOP-2B6J6VK:user-service:8082 - registration status: 204
-2026-07-30T16:15:26.526+05:30  INFO 37092 --- [user-service] [           main] com.fooddelivery.user.UserApplication    : Started UserApplication in 5.008 seconds (process running for 5.381)
-2026-07-30T16:15:35.799+05:30  INFO 37092 --- [user-service] [nio-8082-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
-2026-07-30T16:15:35.799+05:30  INFO 37092 --- [user-service] [nio-8082-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
-2026-07-30T16:15:35.801+05:30  INFO 37092 --- [user-service] [nio-8082-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
-2026-07-30T16:15:35.881+05:30  WARN 37092 --- [user-service] [nio-8082-exec-1] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [1] in public com.fooddelivery.user.UserResponse com.fooddelivery.user.UserController.create(java.lang.String,com.fooddelivery.user.CreateUserRequest) with 3 errors: [Field error in object 'createUserRequest' on field 'email': rejected value [null]; codes [NotBlank.createUserRequest.email,NotBlank.email,NotBlank.java.lang.String,NotBlank]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [createUserRequest.email,email]; arguments []; default message [email]]; default message [must not be blank]] [Field error in object 'createUserRequest' on field 'name': rejected value [null]; codes [NotBlank.createUserRequest.name,NotBlank.name,NotBlank.java.lang.String,NotBlank]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [createUserRequest.name,name]; arguments []; default message [name]]; default message [must not be blank]] [Field error in object 'createUserRequest' on field 'role': rejected value [null]; codes [NotBlank.createUserRequest.role,NotBlank.role,NotBlank.java.lang.String,NotBlank]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [createUserRequest.role,role]; arguments []; default message [role]]; default message [must not be blank]] ]
-2026-07-30T16:20:26.269+05:30  INFO 37092 --- [user-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T16:25:26.282+05:30  INFO 37092 --- [user-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T16:30:26.295+05:30  INFO 37092 --- [user-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T16:35:26.306+05:30  INFO 37092 --- [user-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T16:40:26.314+05:30  INFO 37092 --- [user-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T16:45:26.319+05:30  INFO 37092 --- [user-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T16:50:26.326+05:30  INFO 37092 --- [user-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T16:55:26.336+05:30  INFO 37092 --- [user-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T17:00:26.339+05:30  INFO 37092 --- [user-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T17:05:26.345+05:30  INFO 37092 --- [user-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T17:10:26.349+05:30  INFO 37092 --- [user-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T17:15:26.356+05:30  INFO 37092 --- [user-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T17:20:26.371+05:30  INFO 37092 --- [user-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T17:25:26.375+05:30  INFO 37092 --- [user-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T17:30:26.391+05:30  INFO 37092 --- [user-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T17:35:26.403+05:30  INFO 37092 --- [user-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T17:40:26.406+05:30  INFO 37092 --- [user-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T17:45:26.419+05:30  INFO 37092 --- [user-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T17:45:33.981+05:30  INFO 37092 --- [user-service] [nio-8082-exec-5] o.springdoc.api.AbstractOpenApiResource  : Init duration for springdoc-openapi is: 175 ms
-2026-07-30T17:50:26.434+05:30  INFO 37092 --- [user-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T17:55:26.439+05:30  INFO 37092 --- [user-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T18:00:26.448+05:30  INFO 37092 --- [user-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T18:05:26.465+05:30  INFO 37092 --- [user-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T18:10:26.475+05:30  INFO 37092 --- [user-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T18:15:26.487+05:30  INFO 37092 --- [user-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T18:20:26.492+05:30  INFO 37092 --- [user-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T18:25:26.502+05:30  INFO 37092 --- [user-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T18:30:26.518+05:30  INFO 37092 --- [user-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T18:35:26.532+05:30  INFO 37092 --- [user-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T18:40:26.537+05:30  INFO 37092 --- [user-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T18:45:26.553+05:30  INFO 37092 --- [user-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T18:50:26.564+05:30  INFO 37092 --- [user-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T18:55:26.569+05:30  INFO 37092 --- [user-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T19:00:26.586+05:30  INFO 37092 --- [user-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T19:05:26.596+05:30  INFO 37092 --- [user-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T19:10:26.610+05:30  INFO 37092 --- [user-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T19:15:26.624+05:30  INFO 37092 --- [user-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T19:20:26.634+05:30  INFO 37092 --- [user-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T19:25:26.650+05:30  INFO 37092 --- [user-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T19:30:26.662+05:30  INFO 37092 --- [user-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T19:35:26.672+05:30  INFO 37092 --- [user-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T19:40:26.676+05:30  INFO 37092 --- [user-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T19:45:26.691+05:30  INFO 37092 --- [user-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T19:50:26.697+05:30  INFO 37092 --- [user-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T19:55:26.706+05:30  INFO 37092 --- [user-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T20:00:26.712+05:30  INFO 37092 --- [user-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T20:05:26.728+05:30  INFO 37092 --- [user-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T20:10:26.742+05:30  INFO 37092 --- [user-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T20:15:26.746+05:30  INFO 37092 --- [user-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T20:20:26.753+05:30  INFO 37092 --- [user-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T20:25:26.766+05:30  INFO 37092 --- [user-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T20:30:26.782+05:30  INFO 37092 --- [user-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T20:35:26.794+05:30  INFO 37092 --- [user-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T20:40:26.810+05:30  INFO 37092 --- [user-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T20:45:26.823+05:30  INFO 37092 --- [user-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T20:50:26.829+05:30  INFO 37092 --- [user-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T20:55:26.844+05:30  INFO 37092 --- [user-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T21:00:26.859+05:30  INFO 37092 --- [user-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T21:05:26.873+05:30  INFO 37092 --- [user-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T21:10:26.889+05:30  INFO 37092 --- [user-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T21:15:26.895+05:30  INFO 37092 --- [user-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T21:20:26.903+05:30  INFO 37092 --- [user-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T21:25:26.907+05:30  INFO 37092 --- [user-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T21:30:26.908+05:30  INFO 37092 --- [user-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T21:35:26.921+05:30  INFO 37092 --- [user-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T21:40:26.934+05:30  INFO 37092 --- [user-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T21:45:26.936+05:30  INFO 37092 --- [user-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T21:50:26.946+05:30  INFO 37092 --- [user-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T21:55:26.956+05:30  INFO 37092 --- [user-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T22:00:26.966+05:30  INFO 37092 --- [user-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T22:05:26.972+05:30  INFO 37092 --- [user-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T22:10:26.987+05:30  INFO 37092 --- [user-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T22:15:26.995+05:30  INFO 37092 --- [user-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T22:20:27.011+05:30  INFO 37092 --- [user-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T22:25:27.018+05:30  INFO 37092 --- [user-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T22:30:27.032+05:30  INFO 37092 --- [user-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T22:57:25.903+05:30  WARN 37092 --- [user-service] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=23m47s394ms973µs500ns).
-2026-07-30T23:52:01.955+05:30  WARN 37092 --- [user-service] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=54m51s20ms13µs100ns).
-2026-07-30T23:52:50.475+05:30  INFO 37092 --- [user-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-30T23:57:50.479+05:30  INFO 37092 --- [user-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-31T00:02:50.485+05:30  INFO 37092 --- [user-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-31T00:07:50.495+05:30  INFO 37092 --- [user-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-31T00:12:50.505+05:30  INFO 37092 --- [user-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-31T00:17:50.512+05:30  INFO 37092 --- [user-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-31T00:21:46.345+05:30  INFO 37092 --- [user-service] [nio-8082-exec-4] o.springdoc.api.AbstractOpenApiResource  : Init duration for springdoc-openapi is: 245 ms
-2026-07-31T00:22:50.529+05:30  INFO 37092 --- [user-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-07-31T00:27:50.543+05:30  INFO 37092 --- [user-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-[INFO] ------------------------------------------------------------------------
-[INFO] BUILD FAILURE
-[INFO] ------------------------------------------------------------------------
-[INFO] Total time:  08:15 h
-[INFO] Finished at: 2026-07-31T00:30:33+05:30
-[INFO] ------------------------------------------------------------------------
-[ERROR] Failed to execute goal org.springframework.boot:spring-boot-maven-plugin:3.3.5:run (default-cli) on project user-service: Process terminated with exit code: -1 -> [Help 1]
+2026-08-11T14:54:59.252+05:30  INFO 21788 --- [user-service] [           main] com.fooddelivery.user.UserApplication    : Starting UserApplication using Java 21.0.11 with PID 21788 (C:\Full-Backend-application\user-service\target\classes started by Sankalp Bhushan in C:\Full-Backend-application\user-service)
+2026-08-11T14:54:59.256+05:30  INFO 21788 --- [user-service] [           main] com.fooddelivery.user.UserApplication    : The following 1 profile is active: "local"
+2026-08-11T14:54:59.370+05:30  INFO 21788 --- [user-service] [           main] o.s.c.c.c.ConfigServerConfigDataLoader   : Fetching config from server at : http://localhost:8888
+2026-08-11T14:54:59.371+05:30  INFO 21788 --- [user-service] [           main] o.s.c.c.c.ConfigServerConfigDataLoader   : Located environment: name=user-service, profiles=[local], label=null, version=null, state=null
+2026-08-11T14:54:59.371+05:30  INFO 21788 --- [user-service] [           main] o.s.c.c.c.ConfigServerConfigDataLoader   : Fetching config from server at : http://localhost:8888
+2026-08-11T14:54:59.371+05:30  INFO 21788 --- [user-service] [           main] o.s.c.c.c.ConfigServerConfigDataLoader   : Located environment: name=user-service, profiles=[default], label=null, version=null, state=null
+2026-08-11T14:55:01.410+05:30  INFO 21788 --- [user-service] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-08-11T14:55:01.637+05:30  INFO 21788 --- [user-service] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 214 ms. Found 1 JPA repository interface.
+2026-08-11T14:55:01.990+05:30  INFO 21788 --- [user-service] [           main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=b10451f6-f1ab-3995-9e7e-d4bed1effb7f
+2026-08-11T14:55:02.494+05:30  WARN 21788 --- [user-service] [           main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). The currently created BeanPostProcessor [lbRestClientPostProcessor] is declared through a non-static factory method on that class; consider declaring it as static instead.
+2026-08-11T14:55:02.499+05:30  WARN 21788 --- [user-service] [           main] trationDelegate$BeanPostProcessorChecker : Bean 'deferringLoadBalancerInterceptor' of type [org.springframework.cloud.client.loadbalancer.DeferringLoadBalancerInterceptor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-08-11T14:55:02.912+05:30  INFO 21788 --- [user-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8082 (http)
+2026-08-11T14:55:02.937+05:30  INFO 21788 --- [user-service] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-08-11T14:55:02.938+05:30  INFO 21788 --- [user-service] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.31]
+2026-08-11T14:55:03.098+05:30  INFO 21788 --- [user-service] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-08-11T14:55:03.100+05:30  INFO 21788 --- [user-service] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 3725 ms
+2026-08-11T14:55:03.637+05:30  INFO 21788 --- [user-service] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-08-11T14:55:03.720+05:30  INFO 21788 --- [user-service] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.3.Final
+2026-08-11T14:55:03.761+05:30  INFO 21788 --- [user-service] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-08-11T14:55:04.164+05:30  INFO 21788 --- [user-service] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-08-11T14:55:04.205+05:30  INFO 21788 --- [user-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-08-11T14:55:04.465+05:30  INFO 21788 --- [user-service] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:user user=SA
+2026-08-11T14:55:04.468+05:30  INFO 21788 --- [user-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-08-11T14:55:05.668+05:30  INFO 21788 --- [user-service] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-08-11T14:55:05.726+05:30  INFO 21788 --- [user-service] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-08-11T14:55:07.697+05:30  INFO 21788 --- [user-service] [           main] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2026-08-11T14:55:07.804+05:30  WARN 21788 --- [user-service] [           main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-08-11T14:55:07.824+05:30  INFO 21788 --- [user-service] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2026-08-11T14:55:07.930+05:30  INFO 21788 --- [user-service] [           main] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2026-08-11T14:55:07.974+05:30  INFO 21788 --- [user-service] [           main] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2026-08-11T14:55:07.982+05:30  INFO 21788 --- [user-service] [           main] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-08-11T14:55:07.996+05:30  INFO 21788 --- [user-service] [           main] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2026-08-11T14:55:07.997+05:30  INFO 21788 --- [user-service] [           main] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2026-08-11T14:55:07.997+05:30  INFO 21788 --- [user-service] [           main] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2026-08-11T14:55:07.997+05:30  INFO 21788 --- [user-service] [           main] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2026-08-11T14:55:07.997+05:30  INFO 21788 --- [user-service] [           main] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2026-08-11T14:55:07.998+05:30  INFO 21788 --- [user-service] [           main] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2026-08-11T14:55:07.998+05:30  INFO 21788 --- [user-service] [           main] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2026-08-11T14:55:08.413+05:30  INFO 21788 --- [user-service] [           main] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2026-08-11T14:55:08.415+05:30  INFO 21788 --- [user-service] [           main] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2026-08-11T14:55:08.417+05:30  INFO 21788 --- [user-service] [           main] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2026-08-11T14:55:08.419+05:30  INFO 21788 --- [user-service] [           main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1786440308418 with initial instances count: 2
+2026-08-11T14:55:08.427+05:30  INFO 21788 --- [user-service] [           main] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application USER-SERVICE with eureka with status UP
+2026-08-11T14:55:08.429+05:30  INFO 21788 --- [user-service] [           main] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1786440308428, current=UP, previous=STARTING]
+2026-08-11T14:55:08.430+05:30  INFO 21788 --- [user-service] [foReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_USER-SERVICE/DESKTOP-2B6J6VK:user-service:8082: registering service...
+2026-08-11T14:55:08.463+05:30  INFO 21788 --- [user-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8082 (http) with context path '/'
+2026-08-11T14:55:08.464+05:30  INFO 21788 --- [user-service] [           main] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8082
+2026-08-11T14:55:08.488+05:30  INFO 21788 --- [user-service] [foReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_USER-SERVICE/DESKTOP-2B6J6VK:user-service:8082 - registration status: 204
+2026-08-11T14:55:08.494+05:30  INFO 21788 --- [user-service] [           main] com.fooddelivery.user.UserApplication    : Started UserApplication in 11.897 seconds (process running for 13.428)
+2026-08-11T14:55:10.669+05:30  INFO 21788 --- [user-service] [nio-8082-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-08-11T14:55:10.669+05:30  INFO 21788 --- [user-service] [nio-8082-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-08-11T14:55:10.670+05:30  INFO 21788 --- [user-service] [nio-8082-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+[ERROR] Failed to execute goal org.springframework.boot:spring-boot-maven-plugin:3.3.5:run (default-cli) on project user-service: Process terminated with exit code: 1 -> [Help 1]
 [ERROR] 
 [ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
 [ERROR] Re-run Maven using the -X switch to enable full debug logging.
 [ERROR] 
 [ERROR] For more information about the errors and possible solutions, please read the following articles:
 [ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoExecutionException
+[11-08-2026 14:57:21.46] user-service exited with code 1. 

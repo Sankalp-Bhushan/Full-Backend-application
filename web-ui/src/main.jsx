@@ -205,12 +205,13 @@ function BottomNav({ page, setPage, cartCount }) {
     </nav>
   );
 }
-function Login({ onLogin, toast }) {
+function Login({ onLogin, onSignup, onForgot, toast }) {
   const [email, setEmail] = useState("customer@example.com"),
     [password, setPassword] = useState("password123"),
     [loading, setLoading] = useState(false),
     [error, setError] = useState(""),
-    [showPassword, setShowPassword] = useState(false);
+    [showPassword, setShowPassword] = useState(false),
+    [remember, setRemember] = useState(true);
   async function submit(e) {
     e.preventDefault();
     if (!email.includes("@") || password.length < 6)
@@ -228,6 +229,7 @@ function Login({ onLogin, toast }) {
       onLogin({
         ...data,
         email: email.trim().toLowerCase(),
+        remember,
       });
       toast("Welcome back — let’s find something delicious.");
     } catch (e) {
@@ -357,12 +359,14 @@ function Login({ onLogin, toast }) {
                   <input
                     className="h-4 w-4 accent-[#FF5A5F]"
                     type="checkbox"
-                    defaultChecked
+                    checked={remember}
+                    onChange={(e) => setRemember(e.target.checked)}
                   />{" "}
-                  Remember me
+                  Remember me in this browser tab
                 </label>
                 <button
                   type="button"
+                  onClick={onForgot}
                   className="font-bold text-tomato-600 hover:text-tomato-700"
                 >
                   Forgot password?
@@ -396,6 +400,7 @@ function Login({ onLogin, toast }) {
             <div className="grid grid-cols-2 gap-3">
               <button
                 type="button"
+                onClick={() => window.location.assign(`${gateway}/oauth2/authorization/google`)}
                 className="btn gap-2 border border-stone-200 bg-white text-stone-700 hover:border-stone-300 hover:bg-stone-50"
               >
                 <span className="font-black text-[#4285F4]">G</span> Google
@@ -411,6 +416,7 @@ function Login({ onLogin, toast }) {
               New to Bite?{" "}
               <button
                 type="button"
+                onClick={onSignup}
                 className="font-bold text-tomato-600 hover:text-tomato-700"
               >
                 Create an account
@@ -427,6 +433,22 @@ function Login({ onLogin, toast }) {
     </main>
   );
 }
+function AuthForm({ title, children, onBack }) {
+  return <main className="grid min-h-screen place-items-center bg-[#f8f7f5] p-5"><section className="w-full max-w-md rounded-3xl bg-white p-7 shadow-float"><button onClick={onBack} className="text-sm font-bold text-tomato-600">← Back to sign in</button><h1 className="mt-5 text-3xl font-black text-slate-900">{title}</h1>{children}</section></main>;
+}
+
+function Signup({ onBack, toast }) {
+  const [email,setEmail]=useState(""), [password,setPassword]=useState(""), [confirm,setConfirm]=useState(""), [loading,setLoading]=useState(false), [error,setError]=useState(""), [success,setSuccess]=useState("");
+  const submit=async e=>{e.preventDefault(); if(password.length<8) return setError("Use at least 8 characters."); if(password!==confirm) return setError("Passwords do not match."); setLoading(true);setError("");try { const r=await fetch(`${gateway}/api/auth/register`,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({email,password})}); const d=await r.json().catch(()=>({})); if(!r.ok) throw Error(d.message||"Unable to create account"); setSuccess("Your account has been created. Redirecting to sign in…"); toast("Account created successfully."); window.setTimeout(onBack, 1200); } catch(e){setError(e.message)} finally {setLoading(false)}};
+  return <AuthForm title="Create your Bite account" onBack={onBack}><form onSubmit={submit} className="mt-6 space-y-4"><input required className="input" type="email" placeholder="Email address" value={email} onChange={e=>setEmail(e.target.value)}/><input required className="input" type="password" minLength="8" placeholder="Password (8+ characters)" value={password} onChange={e=>setPassword(e.target.value)}/><input required className="input" type="password" minLength="8" placeholder="Confirm password" value={confirm} onChange={e=>setConfirm(e.target.value)}/>{error&&<p role="alert" className="text-sm text-red-600">{error}</p>}{success&&<p className="text-sm text-emerald-700">{success}</p>}<Button className="w-full py-3" disabled={loading}>{loading?"Creating account…":"Create account"}</Button></form></AuthForm>;
+}
+
+function ForgotPassword({ onBack }) {
+  const [email,setEmail]=useState(""), [loading,setLoading]=useState(false), [message,setMessage]=useState(""), [error,setError]=useState("");
+  const submit=async e=>{e.preventDefault();setLoading(true);setMessage("");setError("");try {const r=await fetch(`${gateway}/api/auth/password/reset/request`,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({email})});const d=await r.json().catch(()=>({}));if(!r.ok) throw Error(d.message||"Unable to send reset instructions");setMessage("Password reset instructions have been sent to your email.");} catch(e){setError(e.message)} finally {setLoading(false)}};
+  return <AuthForm title="Reset your password" onBack={onBack}><p className="mt-2 text-sm text-stone-500">Enter your registered email to receive reset instructions.</p><form onSubmit={submit} className="mt-6 space-y-4"><input required className="input" type="email" placeholder="Email address" value={email} onChange={e=>setEmail(e.target.value)}/>{message&&<p className="text-sm text-emerald-700">{message}</p>}{error&&<p role="alert" className="text-sm font-medium text-red-600">{error}</p>}<Button className="w-full py-3" disabled={loading}>{loading?"Sending…":"Send reset instructions"}</Button></form></AuthForm>;
+}
+
 function RestaurantCard({ restaurant, onOpen, favorite, toggleFavorite }) {
   return (
     <article className="group relative overflow-hidden rounded-3xl bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-float">
@@ -1447,7 +1469,7 @@ function Empty({ title, text, action, button }) {
 }
 function App() {
   const [auth, setAuth] = useState(() =>
-      JSON.parse(localStorage.getItem("biteAuth") || "null"),
+      JSON.parse(sessionStorage.getItem("biteAuth") || "null"),
     ),
     [page, setPage] = useState("home"),
     [restaurant, setRestaurant] = useState(restaurants[0]),
@@ -1455,6 +1477,25 @@ function App() {
     [favorites, setFavorites] = useState([]),
     [toast, setToast] = useState(""),
     [order, setOrder] = useState({ id: "FD-10248" });
+  const [authScreen, setAuthScreen] = useState("login");
+  const [authLoading, setAuthLoading] = useState(Boolean(auth));
+  useEffect(() => {
+    if (!auth?.token) { setAuthLoading(false); return; }
+    const controller = new AbortController();
+    fetch(`${gateway}/api/auth/me`, { headers: { Authorization: `Bearer ${auth.token}` }, signal: controller.signal })
+      .then(async response => {
+        if (!response.ok) throw new Error("Session expired");
+        const user = await response.json();
+        const restored = { ...auth, email: user.email, role: user.role, userId: user.userId };
+        sessionStorage.setItem("biteAuth", JSON.stringify(restored));
+        setAuth(restored);
+      })
+      .catch(error => {
+        if (error.name !== "AbortError") { sessionStorage.removeItem("biteAuth"); setAuth(null); }
+      })
+      .finally(() => setAuthLoading(false));
+    return () => controller.abort();
+  }, []);
   const tell = (x) => {
     setToast(x);
     setTimeout(() => setToast(""), 2600);
@@ -1502,11 +1543,14 @@ function App() {
         : "Added to favourites",
     );
   };
+  if (authLoading) return <main className="grid min-h-screen place-items-center bg-[#f8f7f5]"><p className="font-bold text-stone-500">Restoring your session…</p></main>;
   if (!auth)
     return (
       <>
-        <Login
+        {authScreen === "signup" ? <Signup onBack={() => setAuthScreen("login")} toast={tell} /> : authScreen === "forgot" ? <ForgotPassword onBack={() => setAuthScreen("login")} /> : <Login
           toast={tell}
+          onSignup={() => setAuthScreen("signup")}
+          onForgot={() => setAuthScreen("forgot")}
           onLogin={(data) => {
             const a = {
               token: data.accessToken,
@@ -1514,10 +1558,11 @@ function App() {
               email: data.email,
               name: data.name,
             };
-            localStorage.setItem("biteAuth", JSON.stringify(a));
+            if (data.remember) sessionStorage.setItem("biteAuth", JSON.stringify(a));
+            else sessionStorage.removeItem("biteAuth");
             setAuth(a);
           }}
-        />
+        />}
         <Toast message={toast} />
       </>
     );
@@ -1593,7 +1638,7 @@ function App() {
           favorites={favorites}
           setPage={setPage}
           logout={() => {
-            localStorage.removeItem("biteAuth");
+            sessionStorage.removeItem("biteAuth");
             setAuth(null);
           }}
         />
@@ -1620,7 +1665,4 @@ function App() {
     </main>
   );
 }
-Profile.defaultProps = {
-  admin: JSON.parse(localStorage.getItem("biteAuth") || "{}"),
-};
 createRoot(document.getElementById("root")).render(<App />);

@@ -17,19 +17,74 @@ set "MAVEN_COMMAND=%MAVEN_HOME%\bin\mvn.cmd"
 set "LOG_DIRECTORY=%PROJECT_ROOT%logs"
 set "SCRIPT_FILE=%~f0"
 
+rem ==========================================================================================================================
+rem Email generation (forgot/reset password)
+rem
+rem Gmail requires 2-Step Verification and a 16-character Google App Password.
+rem Uncomment the credential lines and replace the example values for local use.
+rem Do not commit real passwords or secrets to source control.
+rem ============================================================================
+if not defined MAIL_HOST set "MAIL_HOST=smtp.gmail.com"
+if not defined MAIL_PORT set "MAIL_PORT=587"
+if not defined MAIL_SMTP_AUTH set "MAIL_SMTP_AUTH=true"
+if not defined MAIL_STARTTLS set "MAIL_STARTTLS=true"
+rem set "MAIL_USERNAME=your-email@gmail.com"
+rem set "MAIL_PASSWORD=your-16-character-google-app-password"
+rem set "APP_MAIL_FROM=your-email@gmail.com"
+if not defined APP_FRONTEND_URL set "APP_FRONTEND_URL=http://localhost:5173"
+
+rem ============================================================================
+rem Google sign in (OAuth2 / OpenID Connect)
+rem
+rem Create a Google OAuth client of type "Web application" and configure:
+rem   Authorized JavaScript origin: http://localhost:5173
+rem   Authorized redirect URI:      http://localhost:8080/login/oauth2/code/google
+rem Uncomment the lines below and replace the example values for local use.
+rem Do not commit real OAuth credentials to source control.
+rem ============================================================================
+rem set "GOOGLE_CLIENT_ID=your-client-id.apps.googleusercontent.com"
+rem set "GOOGLE_CLIENT_SECRET=your-google-client-secret"
+
+rem ============================================================================
+REM define password values when running the application from powershell
+REM $env:MAIL_USERNAME='your-email@gmail.com'
+REM $env:MAIL_PASSWORD='your-google-app-password'
+REM $env:APP_MAIL_FROM='your-email@gmail.com'
+
+REM $env:GOOGLE_CLIENT_ID='your-client-id.apps.googleusercontent.com'
+REM $env:GOOGLE_CLIENT_SECRET='your-google-client-secret'
+
+REM .\start-all.cmd
+
+rem ==========================================================================================================================
+
 rem Internal worker modes are launched in separate minimized windows.
 if /I "%~1"=="--backend" goto run_backend
 if /I "%~1"=="--ui" goto run_ui
 
+if not exist "%LOG_DIRECTORY%" mkdir "%LOG_DIRECTORY%"
+set "LAUNCHER_LOG=%LOG_DIRECTORY%\launcher.log"
+> "%LAUNCHER_LOG%" echo [%date% %time%] Food Delivery Platform launcher started.
+>> "%LAUNCHER_LOG%" echo Command: %~nx0 %*
+
 call :validate_prerequisites
-if errorlevel 1 exit /b 1
+if errorlevel 1 (
+    >> "%LAUNCHER_LOG%" echo [%date% %time%] Prerequisite validation failed.
+    exit /b 1
+)
+>> "%LAUNCHER_LOG%" echo [%date% %time%] Prerequisite validation passed.
 
 call :validate_ports
-if errorlevel 1 exit /b 1
+if errorlevel 1 (
+    >> "%LAUNCHER_LOG%" echo [%date% %time%] Port validation failed.
+    exit /b 1
+)
+>> "%LAUNCHER_LOG%" echo [%date% %time%] Port validation passed.
 
 if /I "%~1"=="--check" (
     echo.
     echo Validation successful. The project is ready to start.
+    >> "%LAUNCHER_LOG%" echo [%date% %time%] Check completed successfully; no services were started.
     exit /b 0
 )
 
@@ -40,7 +95,11 @@ echo.
 
 rem Install the parent POM and shared library needed by independently run modules.
 call :prepare_shared_modules
-if errorlevel 1 exit /b 1
+if errorlevel 1 (
+    >> "%LAUNCHER_LOG%" echo [%date% %time%] Shared Maven module preparation failed.
+    exit /b 1
+)
+>> "%LAUNCHER_LOG%" echo [%date% %time%] Shared Maven modules are ready.
 
 rem Infrastructure services must be ready before dependent services start.
 call :start_backend "Config Service" "config-service" "native,local"
@@ -94,9 +153,38 @@ echo Web UI:         http://localhost:5173
 echo API Gateway:    http://localhost:8080
 echo Eureka:         http://localhost:8761
 echo Config Service: http://localhost:8888
+echo Auth Service:   http://localhost:8092
+echo User Service:   http://localhost:8082
+echo Restaurant:     http://localhost:8083
+echo Menu Service:   http://localhost:8084
+echo Order Service:  http://localhost:8085
+echo Delivery:       http://localhost:8086
+echo Notification:   http://localhost:8087
+echo SMS Service:    http://localhost:8088
+echo Gateway Swagger: http://localhost:8080/swagger-ui.html
 echo Logs:           %LOG_DIRECTORY%
 echo ============================================================
 echo.
+>> "%LAUNCHER_LOG%" echo [%date% %time%] All applications are live.
+>> "%LAUNCHER_LOG%" echo ============================================================
+>> "%LAUNCHER_LOG%" echo Application endpoints
+>> "%LAUNCHER_LOG%" echo ============================================================
+>> "%LAUNCHER_LOG%" echo Web UI:          http://localhost:5173
+>> "%LAUNCHER_LOG%" echo API Gateway:     http://localhost:8080
+>> "%LAUNCHER_LOG%" echo Gateway Swagger: http://localhost:8080/swagger-ui.html
+>> "%LAUNCHER_LOG%" echo Eureka:          http://localhost:8761
+>> "%LAUNCHER_LOG%" echo Config Service:  http://localhost:8888
+>> "%LAUNCHER_LOG%" echo Auth Service:    http://localhost:8092
+>> "%LAUNCHER_LOG%" echo Auth Swagger:    http://localhost:8092/swagger-ui/index.html
+>> "%LAUNCHER_LOG%" echo User Service:    http://localhost:8082
+>> "%LAUNCHER_LOG%" echo Restaurant:      http://localhost:8083
+>> "%LAUNCHER_LOG%" echo Menu Service:    http://localhost:8084
+>> "%LAUNCHER_LOG%" echo Order Service:   http://localhost:8085
+>> "%LAUNCHER_LOG%" echo Delivery:        http://localhost:8086
+>> "%LAUNCHER_LOG%" echo Notification:    http://localhost:8087
+>> "%LAUNCHER_LOG%" echo SMS Service:     http://localhost:8088
+>> "%LAUNCHER_LOG%" echo Logs directory:  %LOG_DIRECTORY%
+>> "%LAUNCHER_LOG%" echo ============================================================
 exit /b 0
 
 
@@ -135,6 +223,11 @@ if not exist "%LOG_DIRECTORY%" mkdir "%LOG_DIRECTORY%"
 echo Java: %JAVA_HOME%
 echo Maven: %MAVEN_HOME%
 echo Node and npm: available
+
+if not defined MAIL_USERNAME echo WARNING: MAIL_USERNAME is not configured; reset emails will not be sent.
+if not defined MAIL_PASSWORD echo WARNING: MAIL_PASSWORD is not configured; reset emails will not be sent.
+if not defined GOOGLE_CLIENT_ID echo WARNING: GOOGLE_CLIENT_ID is not configured; Google sign in will not work.
+if not defined GOOGLE_CLIENT_SECRET echo WARNING: GOOGLE_CLIENT_SECRET is not configured; Google sign in will not work.
 exit /b 0
 
 
@@ -161,6 +254,7 @@ exit /b 0
 
 :start_backend
 echo Starting %~1...
+>> "%LAUNCHER_LOG%" echo [%date% %time%] Launching %~1 ^(%~2, profile %~3^).
 start "%~1" /min "%ComSpec%" /d /c ""%SCRIPT_FILE%" --backend "%~2" "%~3""
 exit /b 0
 
@@ -199,16 +293,25 @@ powershell.exe -NoProfile -Command "$deadline = (Get-Date).AddSeconds(%TIMEOUT_S
 if errorlevel 1 (
     echo ERROR: %APPLICATION_NAME% did not become ready within %TIMEOUT_SECONDS% seconds.
     echo Review its log in "%LOG_DIRECTORY%".
+    >> "%LAUNCHER_LOG%" echo [%date% %time%] %APPLICATION_NAME% readiness check failed on port %APPLICATION_PORT%.
     exit /b 1
 )
 
 echo %APPLICATION_NAME% is ready.
+>> "%LAUNCHER_LOG%" echo [%date% %time%] %APPLICATION_NAME% is ready on port %APPLICATION_PORT%.
 exit /b 0
 
 
 :run_backend
 set "MODULE_NAME=%~2"
 set "ACTIVE_PROFILE_LIST=%~3"
+
+if not defined MODULE_NAME (
+    if not exist "%LOG_DIRECTORY%" mkdir "%LOG_DIRECTORY%"
+    >> "%LOG_DIRECTORY%\launcher.log" echo [%date% %time%] ERROR: Backend worker started without a module name.
+    exit /b 2
+)
+
 set "MODULE_LOG=%LOG_DIRECTORY%\%MODULE_NAME%.log"
 
 if not exist "%LOG_DIRECTORY%" mkdir "%LOG_DIRECTORY%"

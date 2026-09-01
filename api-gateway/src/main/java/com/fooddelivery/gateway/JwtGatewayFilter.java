@@ -1,7 +1,10 @@
 package com.fooddelivery.gateway;
 
-import com.fooddelivery.common.JwtSupport;
 import io.jsonwebtoken.Claims;
+import io.jsonwebtoken.Jwts;
+import io.jsonwebtoken.security.Keys;
+import javax.crypto.SecretKey;
+import java.util.Base64;
 import org.springframework.cloud.gateway.filter.GatewayFilterChain;
 import org.springframework.cloud.gateway.filter.GlobalFilter;
 import org.springframework.core.Ordered;
@@ -14,6 +17,14 @@ import reactor.core.publisher.Mono;
 
 @Component
 public class JwtGatewayFilter implements GlobalFilter, Ordered {
+    private final SecretKey key;
+    private final String issuer;
+
+    public JwtGatewayFilter() {
+        String secret = System.getenv().getOrDefault("APP_JWT_SECRET", "Zm9vZC1kZWxpdmVyeS1sb2NhbC1kZXZlbG9wbWVudC1qd3Qtc2VjcmV0LWtleS0yMDI2");
+        this.key = Keys.hmacShaKeyFor(Base64.getDecoder().decode(secret));
+        this.issuer = System.getenv().getOrDefault("APP_JWT_ISSUER", "food-delivery-auth");
+    }
 
     @Override
     public Mono<Void> filter(ServerWebExchange exchange, GatewayFilterChain chain) {
@@ -34,7 +45,7 @@ public class JwtGatewayFilter implements GlobalFilter, Ordered {
             return unauthorized(exchange);
         }
         try {
-            Claims claims = JwtSupport.parse(authorization.substring(7));
+            Claims claims = Jwts.parser().verifyWith(key).requireIssuer(issuer).build().parseSignedClaims(authorization.substring(7)).getPayload();
             ServerWebExchange authenticated = exchange.mutate().request(request -> request.headers(headers -> {
                 headers.set("X-Authenticated-User", claims.getSubject());
                 headers.set("X-Authenticated-Role", claims.get("role", String.class));
@@ -46,7 +57,7 @@ public class JwtGatewayFilter implements GlobalFilter, Ordered {
     }
 
     private boolean isPublic(String path) {
-        return path.startsWith("/api/auth/") || path.startsWith("/api/openapi/") || path.startsWith("/api/swagger/") || path.startsWith("/actuator/");
+        return path.startsWith("/api/auth/") || path.startsWith("/oauth2/") || path.startsWith("/login/oauth2/") || path.startsWith("/api/openapi/") || path.startsWith("/api/swagger/") || path.startsWith("/actuator/");
     }
 
     private Mono<Void> unauthorized(ServerWebExchange exchange) {

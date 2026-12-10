@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Application URLs</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0b1120;
+      --panel: #121c2e;
+      --panel-hover: #192740;
+      --border: #293852;
+      --text: #edf3ff;
+      --muted: #9fb0ca;
+      --accent: #70a5ff;
+      --green: #69d5ad;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      padding: 36px 20px 48px;
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      background: radial-gradient(ellipse at top, #182744 0%, var(--bg) 58%);
+      color: var(--text);
+    }
+    main { max-width: 1080px; margin: 0 auto; }
+    header { margin-bottom: 28px; }
+    .eyebrow {
+      color: var(--green); font-size: .78rem; font-weight: 700;
+      letter-spacing: .14em; text-transform: uppercase;
+    }
+    h1 { margin: 8px 0; font-size: clamp(2rem, 5vw, 3rem); letter-spacing: -.04em; }
+    .subtitle { color: var(--muted); margin: 0; }
+    .notice {
+      margin: 20px 0 28px; padding: 13px 16px; border: 1px solid var(--border);
+      border-radius: 12px; background: #101a2b; color: var(--muted); font-size: .92rem;
+    }
+    h2 { margin: 30px 0 14px; font-size: 1.1rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(235px, 1fr)); gap: 14px; }
+    .card {
+      display: flex; flex-direction: column; gap: 10px; min-height: 142px;
+      padding: 18px; border: 1px solid var(--border); border-radius: 15px;
+      background: var(--panel); transition: background .15s, transform .15s, border-color .15s;
+    }
+    .card:hover { background: var(--panel-hover); border-color: #47618a; transform: translateY(-2px); }
+    .card-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+    .name { font-weight: 700; font-size: 1.02rem; }
+    .port { color: var(--muted); font: .8rem ui-monospace, SFMono-Regular, Consolas, monospace; }
+    .url { color: var(--muted); font: .8rem ui-monospace, SFMono-Regular, Consolas, monospace; overflow-wrap: anywhere; }
+    .actions { display: flex; gap: 9px; margin-top: auto; flex-wrap: wrap; }
+    a {
+      display: inline-flex; align-items: center; justify-content: center;
+      padding: 8px 11px; border-radius: 9px; text-decoration: none;
+      font-size: .85rem; font-weight: 650; border: 1px solid #38537c;
+      color: var(--text); background: #1b2b45;
+    }
+    a.primary { background: var(--accent); border-color: var(--accent); color: #081326; }
+    a.disabled { opacity: .42; pointer-events: none; }
+    footer { margin-top: 34px; color: var(--muted); font-size: .82rem; }
+    @media (max-width: 480px) { body { padding: 24px 14px 36px; } }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="eyebrow">Local development dashboard</div>
+    <h1>Application URLs</h1>
+    <p class="subtitle">Quick links to the web UI, gateway, and microservices.</p>
+  </header>
+
+  <div class="notice">
+    Make sure the relevant application is running before opening it. Swagger links use the common
+    Spring Boot path <code>/swagger-ui/index.html</code>; if a service uses a different context path
+    or does not include springdoc-openapi, update that link accordingly.
+  </div>
+
+  <h2>Frontend &amp; platform</h2>
+  <section class="grid">
+    <article class="card">
+      <div class="card-top"><span class="name">Web UI</span><span class="port">:5173</span></div>
+      <div class="url">http://localhost:5173</div>
+      <div class="actions"><a class="primary" href="http://localhost:5173" target="_blank" rel="noopener">Open UI ↗</a></div>
+    </article>
+    <article class="card">
+      <div class="card-top"><span class="name">API Gateway</span><span class="port">:8080</span></div>
+      <div class="url">http://localhost:8080</div>
+      <div class="actions">
+        <a class="primary" href="http://localhost:8080" target="_blank" rel="noopener">Open Gateway ↗</a>
+        <a href="http://localhost:8080/swagger-ui/index.html" target="_blank" rel="noopener">Swagger ↗</a>
+      </div>
+    </article>
+    <article class="card">
+      <div class="card-top"><span class="name">Eureka Dashboard</span><span class="port">:8761</span></div>
+      <div class="url">http://localhost:8761</div>
+      <div class="actions"><a class="primary" href="http://localhost:8761" target="_blank" rel="noopener">Open Eureka ↗</a></div>
+    </article>
+    <article class="card">
+      <div class="card-top"><span class="name">Config Service</span><span class="port">:8888</span></div>
+      <div class="url">http://localhost:8888</div>
+      <div class="actions"><a class="primary" href="http://localhost:8888" target="_blank" rel="noopener">Open Config ↗</a></div>
+    </article>
+  </section>
+
+  <h2>Microservices</h2>
+  <section class="grid">
+    <article class="card">
+      <div class="card-top"><span class="name">Auth Service</span><span class="port">:8092</span></div>
+      <div class="url">http://localhost:8092</div>
+      <div class="actions">
+        <a class="primary" href="http://localhost:8092" target="_blank" rel="noopener">Open Service ↗</a>
+        <a href="http://localhost:8092/swagger-ui/index.html" target="_blank" rel="noopener">Swagger ↗</a>
+      </div>
+    </article>
+    <article class="card">
+      <div class="card-top"><span class="name">User Service</span><span class="port">:8082</span></div>
+      <div class="url">http://localhost:8082</div>
+      <div class="actions">
+        <a class="primary" href="http://localhost:8082" target="_blank" rel="noopener">Open Service ↗</a>
+        <a href="http://localhost:8082/swagger-ui/index.html" target="_blank" rel="noopener">Swagger ↗</a>
+      </div>
+    </article>
+    <article class="card">
+      <div class="card-top"><span class="name">Restaurant Service</span><span class="port">:8083</span></div>
+      <div class="url">http://localhost:8083</div>
+      <div class="actions">
+        <a class="primary" href="http://localhost:8083" target="_blank" rel="noopener">Open Service ↗</a>
+        <a href="http://localhost:8083/swagger-ui/index.html" target="_blank" rel="noopener">Swagger ↗</a>
+      </div>
+    </article>
+    <article class="card">
+      <div class="card-top"><span class="name">Menu Service</span><span class="port">:8084</span></div>
+      <div class="url">http://localhost:8084</div>
+      <div class="actions">
+        <a class="primary" href="http://localhost:8084" target="_blank" rel="noopener">Open Service ↗</a>
+        <a href="http://localhost:8084/swagger-ui/index.html" target="_blank" rel="noopener">Swagger ↗</a>
+      </div>
+    </article>
+    <article class="card">
+      <div class="card-top"><span class="name">Order Service</span><span class="port">:8085</span></div>
+      <div class="url">http://localhost:8085</div>
+      <div class="actions">
+        <a class="primary" href="http://localhost:8085" target="_blank" rel="noopener">Open Service ↗</a>
+        <a href="http://localhost:8085/swagger-ui/index.html" target="_blank" rel="noopener">Swagger ↗</a>
+      </div>
+    </article>
+    <article class="card">
+      <div class="card-top"><span class="name">Delivery Service</span><span class="port">:8086</span></div>
+      <div class="url">http://localhost:8086</div>
+      <div class="actions">
+        <a class="primary" href="http://localhost:8086" target="_blank" rel="noopener">Open Service ↗</a>
+        <a href="http://localhost:8086/swagger-ui/index.html" target="_blank" rel="noopener">Swagger ↗</a>
+      </div>
+    </article>
+    <article class="card">
+      <div class="card-top"><span class="name">Notification Service</span><span class="port">:8087</span></div>
+      <div class="url">http://localhost:8087</div>
+      <div class="actions">
+        <a class="primary" href="http://localhost:8087" target="_blank" rel="noopener">Open Service ↗</a>
+        <a href="http://localhost:8087/swagger-ui/index.html" target="_blank" rel="noopener">Swagger ↗</a>
+      </div>
+    </article>
+    <article class="card">
+      <div class="card-top"><span class="name">SMS Service</span><span class="port">:8088</span></div>
+      <div class="url">http://localhost:8088</div>
+      <div class="actions">
+        <a class="primary" href="http://localhost:8088" target="_blank" rel="noopener">Open Service ↗</a>
+        <a href="http://localhost:8088/swagger-ui/index.html" target="_blank" rel="noopener">Swagger ↗</a>
+      </div>
+    </article>
+  </section>
+
+  <footer>
+    Tip: If Swagger is not found, try <code>/swagger-ui.html</code> or check whether that service has
+    the Springdoc OpenAPI dependency and its Swagger UI enabled.
+  </footer>
+</main>
+</body>
+</html>

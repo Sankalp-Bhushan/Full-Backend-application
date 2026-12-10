@@ -1,4 +1,4 @@
-[11-08-2026 14:54:31.79] Starting menu-service with profile local 
+[29-10-2026  9:42:54.53] Starting menu-service with profile local 
 
   .   ____          _            __ _ _
  /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
@@ -9,63 +9,57 @@
 
  :: Spring Boot ::                (v3.3.5)
 
-2026-08-11T14:54:58.251+05:30  INFO 24620 --- [menu-service] [           main] com.fooddelivery.menu.MenuApplication    : Starting MenuApplication using Java 21.0.11 with PID 24620 (C:\Full-Backend-application\menu-service\target\classes started by Sankalp Bhushan in C:\Full-Backend-application\menu-service)
-2026-08-11T14:54:58.254+05:30  INFO 24620 --- [menu-service] [           main] com.fooddelivery.menu.MenuApplication    : The following 1 profile is active: "local"
-2026-08-11T14:54:58.365+05:30  INFO 24620 --- [menu-service] [           main] o.s.c.c.c.ConfigServerConfigDataLoader   : Fetching config from server at : http://localhost:8888
-2026-08-11T14:54:58.365+05:30  INFO 24620 --- [menu-service] [           main] o.s.c.c.c.ConfigServerConfigDataLoader   : Located environment: name=menu-service, profiles=[local], label=null, version=null, state=null
-2026-08-11T14:54:58.366+05:30  INFO 24620 --- [menu-service] [           main] o.s.c.c.c.ConfigServerConfigDataLoader   : Fetching config from server at : http://localhost:8888
-2026-08-11T14:54:58.366+05:30  INFO 24620 --- [menu-service] [           main] o.s.c.c.c.ConfigServerConfigDataLoader   : Located environment: name=menu-service, profiles=[default], label=null, version=null, state=null
-2026-08-11T14:55:00.668+05:30  INFO 24620 --- [menu-service] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2026-08-11T14:55:00.946+05:30  INFO 24620 --- [menu-service] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 265 ms. Found 1 JPA repository interface.
-2026-08-11T14:55:01.385+05:30  INFO 24620 --- [menu-service] [           main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=a30bdcde-f303-352a-9f16-9d734943891c
-2026-08-11T14:55:01.882+05:30  WARN 24620 --- [menu-service] [           main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). The currently created BeanPostProcessor [lbRestClientPostProcessor] is declared through a non-static factory method on that class; consider declaring it as static instead.
-2026-08-11T14:55:01.887+05:30  WARN 24620 --- [menu-service] [           main] trationDelegate$BeanPostProcessorChecker : Bean 'deferringLoadBalancerInterceptor' of type [org.springframework.cloud.client.loadbalancer.DeferringLoadBalancerInterceptor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
-2026-08-11T14:55:02.320+05:30  INFO 24620 --- [menu-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8084 (http)
-2026-08-11T14:55:02.343+05:30  INFO 24620 --- [menu-service] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-2026-08-11T14:55:02.343+05:30  INFO 24620 --- [menu-service] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.31]
-2026-08-11T14:55:02.488+05:30  INFO 24620 --- [menu-service] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
-2026-08-11T14:55:02.490+05:30  INFO 24620 --- [menu-service] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 4119 ms
-2026-08-11T14:55:03.007+05:30  INFO 24620 --- [menu-service] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
-2026-08-11T14:55:03.101+05:30  INFO 24620 --- [menu-service] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.3.Final
-2026-08-11T14:55:03.157+05:30  INFO 24620 --- [menu-service] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
-2026-08-11T14:55:03.635+05:30  INFO 24620 --- [menu-service] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
-2026-08-11T14:55:03.685+05:30  INFO 24620 --- [menu-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
-2026-08-11T14:55:03.974+05:30  INFO 24620 --- [menu-service] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:menu user=SA
-2026-08-11T14:55:03.976+05:30  INFO 24620 --- [menu-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
-2026-08-11T14:55:05.173+05:30  INFO 24620 --- [menu-service] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-08-11T14:55:05.223+05:30  INFO 24620 --- [menu-service] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
-2026-08-11T14:55:07.152+05:30  INFO 24620 --- [menu-service] [           main] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
-2026-08-11T14:55:07.237+05:30  WARN 24620 --- [menu-service] [           main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
-2026-08-11T14:55:07.252+05:30  INFO 24620 --- [menu-service] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
-2026-08-11T14:55:07.354+05:30  INFO 24620 --- [menu-service] [           main] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
-2026-08-11T14:55:07.390+05:30  INFO 24620 --- [menu-service] [           main] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
-2026-08-11T14:55:07.395+05:30  INFO 24620 --- [menu-service] [           main] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-08-11T14:55:07.409+05:30  INFO 24620 --- [menu-service] [           main] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
-2026-08-11T14:55:07.410+05:30  INFO 24620 --- [menu-service] [           main] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
-2026-08-11T14:55:07.410+05:30  INFO 24620 --- [menu-service] [           main] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
-2026-08-11T14:55:07.410+05:30  INFO 24620 --- [menu-service] [           main] com.netflix.discovery.DiscoveryClient    : Application is null : false
-2026-08-11T14:55:07.410+05:30  INFO 24620 --- [menu-service] [           main] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
-2026-08-11T14:55:07.410+05:30  INFO 24620 --- [menu-service] [           main] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
-2026-08-11T14:55:07.410+05:30  INFO 24620 --- [menu-service] [           main] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
-2026-08-11T14:55:07.810+05:30  INFO 24620 --- [menu-service] [           main] com.netflix.discovery.DiscoveryClient    : The response status is 200
-2026-08-11T14:55:07.812+05:30  INFO 24620 --- [menu-service] [           main] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
-2026-08-11T14:55:07.814+05:30  INFO 24620 --- [menu-service] [           main] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
-2026-08-11T14:55:07.816+05:30  INFO 24620 --- [menu-service] [           main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1786440307816 with initial instances count: 2
-2026-08-11T14:55:07.824+05:30  INFO 24620 --- [menu-service] [           main] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application MENU-SERVICE with eureka with status UP
-2026-08-11T14:55:07.825+05:30  INFO 24620 --- [menu-service] [           main] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1786440307825, current=UP, previous=STARTING]
-2026-08-11T14:55:07.827+05:30  INFO 24620 --- [menu-service] [foReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_MENU-SERVICE/DESKTOP-2B6J6VK:menu-service:8084: registering service...
-2026-08-11T14:55:07.861+05:30  INFO 24620 --- [menu-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8084 (http) with context path '/'
-2026-08-11T14:55:07.863+05:30  INFO 24620 --- [menu-service] [           main] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8084
-2026-08-11T14:55:07.887+05:30  INFO 24620 --- [menu-service] [foReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_MENU-SERVICE/DESKTOP-2B6J6VK:menu-service:8084 - registration status: 204
-2026-08-11T14:55:07.894+05:30  INFO 24620 --- [menu-service] [           main] com.fooddelivery.menu.MenuApplication    : Started MenuApplication in 12.165 seconds (process running for 13.822)
-2026-08-11T14:55:12.013+05:30  INFO 24620 --- [menu-service] [nio-8084-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
-2026-08-11T14:55:12.013+05:30  INFO 24620 --- [menu-service] [nio-8084-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
-2026-08-11T14:55:12.015+05:30  INFO 24620 --- [menu-service] [nio-8084-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
-[ERROR] Failed to execute goal org.springframework.boot:spring-boot-maven-plugin:3.3.5:run (default-cli) on project menu-service: Process terminated with exit code: 1 -> [Help 1]
-[ERROR] 
-[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
-[ERROR] Re-run Maven using the -X switch to enable full debug logging.
-[ERROR] 
-[ERROR] For more information about the errors and possible solutions, please read the following articles:
-[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoExecutionException
-[11-08-2026 14:57:25.68] menu-service exited with code 1. 
+2026-10-29T09:43:26.332+05:30  INFO 21156 --- [menu-service] [           main] com.fooddelivery.menu.MenuApplication    : Starting MenuApplication using Java 21.0.11 with PID 21156 (C:\Full-Backend-application\menu-service\target\classes started by Asus in C:\Full-Backend-application\menu-service)
+2026-10-29T09:43:26.336+05:30  INFO 21156 --- [menu-service] [           main] com.fooddelivery.menu.MenuApplication    : The following 1 profile is active: "local"
+2026-10-29T09:43:26.424+05:30  INFO 21156 --- [menu-service] [           main] o.s.c.c.c.ConfigServerConfigDataLoader   : Fetching config from server at : http://localhost:8888
+2026-10-29T09:43:26.424+05:30  INFO 21156 --- [menu-service] [           main] o.s.c.c.c.ConfigServerConfigDataLoader   : Located environment: name=menu-service, profiles=[local], label=null, version=null, state=null
+2026-10-29T09:43:26.424+05:30  INFO 21156 --- [menu-service] [           main] o.s.c.c.c.ConfigServerConfigDataLoader   : Fetching config from server at : http://localhost:8888
+2026-10-29T09:43:26.424+05:30  INFO 21156 --- [menu-service] [           main] o.s.c.c.c.ConfigServerConfigDataLoader   : Located environment: name=menu-service, profiles=[default], label=null, version=null, state=null
+2026-10-29T09:43:29.414+05:30  INFO 21156 --- [menu-service] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-10-29T09:43:29.820+05:30  INFO 21156 --- [menu-service] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 388 ms. Found 1 JPA repository interface.
+2026-10-29T09:43:30.474+05:30  INFO 21156 --- [menu-service] [           main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=a30bdcde-f303-352a-9f16-9d734943891c
+2026-10-29T09:43:31.208+05:30  WARN 21156 --- [menu-service] [           main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). The currently created BeanPostProcessor [lbRestClientPostProcessor] is declared through a non-static factory method on that class; consider declaring it as static instead.
+2026-10-29T09:43:31.214+05:30  WARN 21156 --- [menu-service] [           main] trationDelegate$BeanPostProcessorChecker : Bean 'deferringLoadBalancerInterceptor' of type [org.springframework.cloud.client.loadbalancer.DeferringLoadBalancerInterceptor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-10-29T09:43:31.953+05:30  INFO 21156 --- [menu-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8084 (http)
+2026-10-29T09:43:31.981+05:30  INFO 21156 --- [menu-service] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-10-29T09:43:31.982+05:30  INFO 21156 --- [menu-service] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.31]
+2026-10-29T09:43:32.236+05:30  INFO 21156 --- [menu-service] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-10-29T09:43:32.238+05:30  INFO 21156 --- [menu-service] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 5810 ms
+2026-10-29T09:43:33.082+05:30  INFO 21156 --- [menu-service] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-10-29T09:43:33.217+05:30  INFO 21156 --- [menu-service] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.3.Final
+2026-10-29T09:43:33.301+05:30  INFO 21156 --- [menu-service] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-10-29T09:43:34.109+05:30  INFO 21156 --- [menu-service] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-10-29T09:43:34.224+05:30  INFO 21156 --- [menu-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-10-29T09:43:35.166+05:30  INFO 21156 --- [menu-service] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:menu user=SA
+2026-10-29T09:43:35.169+05:30  INFO 21156 --- [menu-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-10-29T09:43:37.671+05:30  INFO 21156 --- [menu-service] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-10-29T09:43:37.771+05:30  INFO 21156 --- [menu-service] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-10-29T09:43:42.045+05:30  INFO 21156 --- [menu-service] [           main] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2026-10-29T09:43:42.290+05:30  WARN 21156 --- [menu-service] [           main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-10-29T09:43:42.321+05:30  INFO 21156 --- [menu-service] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2026-10-29T09:43:42.507+05:30  INFO 21156 --- [menu-service] [           main] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2026-10-29T09:43:42.563+05:30  INFO 21156 --- [menu-service] [           main] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2026-10-29T09:43:42.570+05:30  INFO 21156 --- [menu-service] [           main] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-10-29T09:43:42.591+05:30  INFO 21156 --- [menu-service] [           main] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2026-10-29T09:43:42.596+05:30  INFO 21156 --- [menu-service] [           main] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2026-10-29T09:43:42.596+05:30  INFO 21156 --- [menu-service] [           main] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2026-10-29T09:43:42.597+05:30  INFO 21156 --- [menu-service] [           main] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2026-10-29T09:43:42.597+05:30  INFO 21156 --- [menu-service] [           main] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2026-10-29T09:43:42.597+05:30  INFO 21156 --- [menu-service] [           main] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2026-10-29T09:43:42.597+05:30  INFO 21156 --- [menu-service] [           main] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2026-10-29T09:43:43.305+05:30  INFO 21156 --- [menu-service] [           main] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2026-10-29T09:43:43.308+05:30  INFO 21156 --- [menu-service] [           main] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2026-10-29T09:43:43.312+05:30  INFO 21156 --- [menu-service] [           main] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2026-10-29T09:43:43.314+05:30  INFO 21156 --- [menu-service] [           main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1793247223314 with initial instances count: 2
+2026-10-29T09:43:43.331+05:30  INFO 21156 --- [menu-service] [           main] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application MENU-SERVICE with eureka with status UP
+2026-10-29T09:43:43.331+05:30  INFO 21156 --- [menu-service] [           main] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1793247223331, current=UP, previous=STARTING]
+2026-10-29T09:43:43.334+05:30  INFO 21156 --- [menu-service] [foReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_MENU-SERVICE/DESKTOP-A2CM01C:menu-service:8084: registering service...
+2026-10-29T09:43:43.364+05:30  INFO 21156 --- [menu-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8084 (http) with context path '/'
+2026-10-29T09:43:43.365+05:30  INFO 21156 --- [menu-service] [           main] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8084
+2026-10-29T09:43:43.409+05:30  INFO 21156 --- [menu-service] [foReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_MENU-SERVICE/DESKTOP-A2CM01C:menu-service:8084 - registration status: 204
+2026-10-29T09:43:43.426+05:30  INFO 21156 --- [menu-service] [           main] com.fooddelivery.menu.MenuApplication    : Started MenuApplication in 21.66 seconds (process running for 24.065)
+2026-10-29T09:43:49.633+05:30  INFO 21156 --- [menu-service] [nio-8084-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-10-29T09:43:49.633+05:30  INFO 21156 --- [menu-service] [nio-8084-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-10-29T09:43:49.635+05:30  INFO 21156 --- [menu-service] [nio-8084-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-10-29T09:48:42.606+05:30  INFO 21156 --- [menu-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+^C

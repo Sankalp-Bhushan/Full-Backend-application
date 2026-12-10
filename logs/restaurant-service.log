@@ -1,4 +1,4 @@
-[11-08-2026 14:54:31.78] Starting restaurant-service with profile local 
+[29-10-2026  9:42:54.50] Starting restaurant-service with profile local 
 
   .   ____          _            __ _ _
  /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
@@ -9,60 +9,60 @@
 
  :: Spring Boot ::                (v3.3.5)
 
-2026-08-11T14:54:58.669+05:30  INFO 3364 --- [restaurant-service] [           main] c.f.restaurant.RestaurantApplication     : Starting RestaurantApplication using Java 21.0.11 with PID 3364 (C:\Full-Backend-application\restaurant-service\target\classes started by Sankalp Bhushan in C:\Full-Backend-application\restaurant-service)
-2026-08-11T14:54:58.673+05:30  INFO 3364 --- [restaurant-service] [           main] c.f.restaurant.RestaurantApplication     : The following 1 profile is active: "local"
-2026-08-11T14:54:58.788+05:30  INFO 3364 --- [restaurant-service] [           main] o.s.c.c.c.ConfigServerConfigDataLoader   : Fetching config from server at : http://localhost:8888
-2026-08-11T14:54:58.788+05:30  INFO 3364 --- [restaurant-service] [           main] o.s.c.c.c.ConfigServerConfigDataLoader   : Located environment: name=restaurant-service, profiles=[local], label=null, version=null, state=null
-2026-08-11T14:54:58.788+05:30  INFO 3364 --- [restaurant-service] [           main] o.s.c.c.c.ConfigServerConfigDataLoader   : Fetching config from server at : http://localhost:8888
-2026-08-11T14:54:58.788+05:30  INFO 3364 --- [restaurant-service] [           main] o.s.c.c.c.ConfigServerConfigDataLoader   : Located environment: name=restaurant-service, profiles=[default], label=null, version=null, state=null
-2026-08-11T14:55:01.122+05:30  INFO 3364 --- [restaurant-service] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
-2026-08-11T14:55:01.128+05:30  INFO 3364 --- [restaurant-service] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2026-08-11T14:55:01.408+05:30  INFO 3364 --- [restaurant-service] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 262 ms. Found 1 JPA repository interface.
-2026-08-11T14:55:01.790+05:30  INFO 3364 --- [restaurant-service] [           main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=538c5aae-7f03-3f0a-85f9-e9328804f2c7
-2026-08-11T14:55:02.257+05:30  WARN 3364 --- [restaurant-service] [           main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). The currently created BeanPostProcessor [lbRestClientPostProcessor] is declared through a non-static factory method on that class; consider declaring it as static instead.
-2026-08-11T14:55:02.261+05:30  WARN 3364 --- [restaurant-service] [           main] trationDelegate$BeanPostProcessorChecker : Bean 'deferringLoadBalancerInterceptor' of type [org.springframework.cloud.client.loadbalancer.DeferringLoadBalancerInterceptor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
-2026-08-11T14:55:02.711+05:30  INFO 3364 --- [restaurant-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8083 (http)
-2026-08-11T14:55:02.732+05:30  INFO 3364 --- [restaurant-service] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-2026-08-11T14:55:02.733+05:30  INFO 3364 --- [restaurant-service] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.31]
-2026-08-11T14:55:02.860+05:30  INFO 3364 --- [restaurant-service] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
-2026-08-11T14:55:02.861+05:30  INFO 3364 --- [restaurant-service] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 4068 ms
-2026-08-11T14:55:03.405+05:30  INFO 3364 --- [restaurant-service] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
-2026-08-11T14:55:03.494+05:30  INFO 3364 --- [restaurant-service] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.3.Final
-2026-08-11T14:55:03.558+05:30  INFO 3364 --- [restaurant-service] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
-2026-08-11T14:55:03.989+05:30  INFO 3364 --- [restaurant-service] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
-2026-08-11T14:55:04.034+05:30  INFO 3364 --- [restaurant-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
-2026-08-11T14:55:04.313+05:30  INFO 3364 --- [restaurant-service] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:restaurant user=SA
-2026-08-11T14:55:04.315+05:30  INFO 3364 --- [restaurant-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
-2026-08-11T14:55:05.400+05:30  INFO 3364 --- [restaurant-service] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-08-11T14:55:05.448+05:30  INFO 3364 --- [restaurant-service] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
-2026-08-11T14:55:07.887+05:30  INFO 3364 --- [restaurant-service] [           main] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
-2026-08-11T14:55:07.989+05:30  WARN 3364 --- [restaurant-service] [           main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
-2026-08-11T14:55:08.003+05:30  INFO 3364 --- [restaurant-service] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
-2026-08-11T14:55:08.121+05:30  INFO 3364 --- [restaurant-service] [           main] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
-2026-08-11T14:55:08.157+05:30  INFO 3364 --- [restaurant-service] [           main] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
-2026-08-11T14:55:08.164+05:30  INFO 3364 --- [restaurant-service] [           main] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-08-11T14:55:08.176+05:30  INFO 3364 --- [restaurant-service] [           main] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
-2026-08-11T14:55:08.176+05:30  INFO 3364 --- [restaurant-service] [           main] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
-2026-08-11T14:55:08.176+05:30  INFO 3364 --- [restaurant-service] [           main] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
-2026-08-11T14:55:08.176+05:30  INFO 3364 --- [restaurant-service] [           main] com.netflix.discovery.DiscoveryClient    : Application is null : false
-2026-08-11T14:55:08.177+05:30  INFO 3364 --- [restaurant-service] [           main] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
-2026-08-11T14:55:08.177+05:30  INFO 3364 --- [restaurant-service] [           main] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
-2026-08-11T14:55:08.177+05:30  INFO 3364 --- [restaurant-service] [           main] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
-2026-08-11T14:55:08.565+05:30  INFO 3364 --- [restaurant-service] [           main] com.netflix.discovery.DiscoveryClient    : The response status is 200
-2026-08-11T14:55:08.567+05:30  INFO 3364 --- [restaurant-service] [           main] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
-2026-08-11T14:55:08.569+05:30  INFO 3364 --- [restaurant-service] [           main] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
-2026-08-11T14:55:08.571+05:30  INFO 3364 --- [restaurant-service] [           main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1786440308571 with initial instances count: 2
-2026-08-11T14:55:08.579+05:30  INFO 3364 --- [restaurant-service] [           main] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application RESTAURANT-SERVICE with eureka with status UP
-2026-08-11T14:55:08.579+05:30  INFO 3364 --- [restaurant-service] [           main] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1786440308579, current=UP, previous=STARTING]
-2026-08-11T14:55:08.582+05:30  INFO 3364 --- [restaurant-service] [foReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_RESTAURANT-SERVICE/DESKTOP-2B6J6VK:restaurant-service:8083: registering service...
-2026-08-11T14:55:08.617+05:30  INFO 3364 --- [restaurant-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8083 (http) with context path '/'
-2026-08-11T14:55:08.618+05:30  INFO 3364 --- [restaurant-service] [           main] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8083
-2026-08-11T14:55:08.631+05:30  INFO 3364 --- [restaurant-service] [foReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_RESTAURANT-SERVICE/DESKTOP-2B6J6VK:restaurant-service:8083 - registration status: 204
-2026-08-11T14:55:08.639+05:30  INFO 3364 --- [restaurant-service] [           main] c.f.restaurant.RestaurantApplication     : Started RestaurantApplication in 12.476 seconds (process running for 14.118)
-2026-08-11T14:55:11.116+05:30  INFO 3364 --- [restaurant-service] [nio-8083-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
-2026-08-11T14:55:11.116+05:30  INFO 3364 --- [restaurant-service] [nio-8083-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
-2026-08-11T14:55:11.117+05:30  INFO 3364 --- [restaurant-service] [nio-8083-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
-2026-08-11T14:55:11.390+05:30  WARN 3364 --- [restaurant-service] [oundedElastic-1] o.s.b.a.d.r.RedisReactiveHealthIndicator : Redis health check failed
+2026-10-29T09:43:25.527+05:30  INFO 15328 --- [restaurant-service] [           main] c.f.restaurant.RestaurantApplication     : Starting RestaurantApplication using Java 21.0.11 with PID 15328 (C:\Full-Backend-application\restaurant-service\target\classes started by Asus in C:\Full-Backend-application\restaurant-service)
+2026-10-29T09:43:25.531+05:30  INFO 15328 --- [restaurant-service] [           main] c.f.restaurant.RestaurantApplication     : The following 1 profile is active: "local"
+2026-10-29T09:43:25.606+05:30  INFO 15328 --- [restaurant-service] [           main] o.s.c.c.c.ConfigServerConfigDataLoader   : Fetching config from server at : http://localhost:8888
+2026-10-29T09:43:25.606+05:30  INFO 15328 --- [restaurant-service] [           main] o.s.c.c.c.ConfigServerConfigDataLoader   : Located environment: name=restaurant-service, profiles=[local], label=null, version=null, state=null
+2026-10-29T09:43:25.606+05:30  INFO 15328 --- [restaurant-service] [           main] o.s.c.c.c.ConfigServerConfigDataLoader   : Fetching config from server at : http://localhost:8888
+2026-10-29T09:43:25.606+05:30  INFO 15328 --- [restaurant-service] [           main] o.s.c.c.c.ConfigServerConfigDataLoader   : Located environment: name=restaurant-service, profiles=[default], label=null, version=null, state=null
+2026-10-29T09:43:28.939+05:30  INFO 15328 --- [restaurant-service] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-10-29T09:43:28.943+05:30  INFO 15328 --- [restaurant-service] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-10-29T09:43:29.339+05:30  INFO 15328 --- [restaurant-service] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 381 ms. Found 1 JPA repository interface.
+2026-10-29T09:43:30.139+05:30  INFO 15328 --- [restaurant-service] [           main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=538c5aae-7f03-3f0a-85f9-e9328804f2c7
+2026-10-29T09:43:30.870+05:30  WARN 15328 --- [restaurant-service] [           main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). The currently created BeanPostProcessor [lbRestClientPostProcessor] is declared through a non-static factory method on that class; consider declaring it as static instead.
+2026-10-29T09:43:30.880+05:30  WARN 15328 --- [restaurant-service] [           main] trationDelegate$BeanPostProcessorChecker : Bean 'deferringLoadBalancerInterceptor' of type [org.springframework.cloud.client.loadbalancer.DeferringLoadBalancerInterceptor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-10-29T09:43:31.565+05:30  INFO 15328 --- [restaurant-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8083 (http)
+2026-10-29T09:43:31.593+05:30  INFO 15328 --- [restaurant-service] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-10-29T09:43:31.593+05:30  INFO 15328 --- [restaurant-service] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.31]
+2026-10-29T09:43:31.783+05:30  INFO 15328 --- [restaurant-service] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-10-29T09:43:31.785+05:30  INFO 15328 --- [restaurant-service] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 6173 ms
+2026-10-29T09:43:32.653+05:30  INFO 15328 --- [restaurant-service] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-10-29T09:43:32.800+05:30  INFO 15328 --- [restaurant-service] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.3.Final
+2026-10-29T09:43:32.880+05:30  INFO 15328 --- [restaurant-service] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-10-29T09:43:33.704+05:30  INFO 15328 --- [restaurant-service] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-10-29T09:43:33.773+05:30  INFO 15328 --- [restaurant-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-10-29T09:43:34.364+05:30  INFO 15328 --- [restaurant-service] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:restaurant user=SA
+2026-10-29T09:43:34.423+05:30  INFO 15328 --- [restaurant-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-10-29T09:43:37.462+05:30  INFO 15328 --- [restaurant-service] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-10-29T09:43:37.547+05:30  INFO 15328 --- [restaurant-service] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-10-29T09:43:42.457+05:30  INFO 15328 --- [restaurant-service] [           main] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2026-10-29T09:43:42.625+05:30  WARN 15328 --- [restaurant-service] [           main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-10-29T09:43:42.649+05:30  INFO 15328 --- [restaurant-service] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2026-10-29T09:43:42.893+05:30  INFO 15328 --- [restaurant-service] [           main] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2026-10-29T09:43:42.938+05:30  INFO 15328 --- [restaurant-service] [           main] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2026-10-29T09:43:42.946+05:30  INFO 15328 --- [restaurant-service] [           main] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-10-29T09:43:42.990+05:30  INFO 15328 --- [restaurant-service] [           main] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2026-10-29T09:43:42.990+05:30  INFO 15328 --- [restaurant-service] [           main] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2026-10-29T09:43:42.990+05:30  INFO 15328 --- [restaurant-service] [           main] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2026-10-29T09:43:42.991+05:30  INFO 15328 --- [restaurant-service] [           main] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2026-10-29T09:43:42.991+05:30  INFO 15328 --- [restaurant-service] [           main] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2026-10-29T09:43:42.991+05:30  INFO 15328 --- [restaurant-service] [           main] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2026-10-29T09:43:42.991+05:30  INFO 15328 --- [restaurant-service] [           main] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2026-10-29T09:43:43.602+05:30  INFO 15328 --- [restaurant-service] [           main] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2026-10-29T09:43:43.604+05:30  INFO 15328 --- [restaurant-service] [           main] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2026-10-29T09:43:43.609+05:30  INFO 15328 --- [restaurant-service] [           main] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2026-10-29T09:43:43.611+05:30  INFO 15328 --- [restaurant-service] [           main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1793247223611 with initial instances count: 2
+2026-10-29T09:43:43.624+05:30  INFO 15328 --- [restaurant-service] [           main] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application RESTAURANT-SERVICE with eureka with status UP
+2026-10-29T09:43:43.624+05:30  INFO 15328 --- [restaurant-service] [           main] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1793247223624, current=UP, previous=STARTING]
+2026-10-29T09:43:43.626+05:30  INFO 15328 --- [restaurant-service] [foReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_RESTAURANT-SERVICE/DESKTOP-A2CM01C:restaurant-service:8083: registering service...
+2026-10-29T09:43:43.658+05:30  INFO 15328 --- [restaurant-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8083 (http) with context path '/'
+2026-10-29T09:43:43.660+05:30  INFO 15328 --- [restaurant-service] [           main] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8083
+2026-10-29T09:43:43.695+05:30  INFO 15328 --- [restaurant-service] [foReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_RESTAURANT-SERVICE/DESKTOP-A2CM01C:restaurant-service:8083 - registration status: 204
+2026-10-29T09:43:43.702+05:30  INFO 15328 --- [restaurant-service] [           main] c.f.restaurant.RestaurantApplication     : Started RestaurantApplication in 22.094 seconds (process running for 24.455)
+2026-10-29T09:43:47.676+05:30  INFO 15328 --- [restaurant-service] [nio-8083-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-10-29T09:43:47.676+05:30  INFO 15328 --- [restaurant-service] [nio-8083-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-10-29T09:43:47.679+05:30  INFO 15328 --- [restaurant-service] [nio-8083-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 3 ms
+2026-10-29T09:43:48.214+05:30  WARN 15328 --- [restaurant-service] [oundedElastic-1] o.s.b.a.d.r.RedisReactiveHealthIndicator : Redis health check failed
 
 org.springframework.data.redis.RedisConnectionFailureException: Unable to connect to Redis
 	at org.springframework.data.redis.connection.lettuce.LettuceConnectionFactory$ExceptionTranslatingConnectionProvider.translateException(LettuceConnectionFactory.java:1849) ~[spring-data-redis-3.3.5.jar:3.3.5]
@@ -109,11 +109,5 @@ Caused by: java.net.ConnectException: Connection refused: getsockopt
 	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30) ~[netty-common-4.1.114.Final.jar:4.1.114.Final]
 	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
 
-[ERROR] Failed to execute goal org.springframework.boot:spring-boot-maven-plugin:3.3.5:run (default-cli) on project restaurant-service: Process terminated with exit code: 1 -> [Help 1]
-[ERROR] 
-[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
-[ERROR] Re-run Maven using the -X switch to enable full debug logging.
-[ERROR] 
-[ERROR] For more information about the errors and possible solutions, please read the following articles:
-[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoExecutionException
-[11-08-2026 14:57:23.30] restaurant-service exited with code 1. 
+2026-10-29T09:48:43.002+05:30  INFO 15328 --- [restaurant-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+^C

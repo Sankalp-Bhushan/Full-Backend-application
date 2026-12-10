@@ -1,32 +1,32 @@
-[11-08-2026 14:54:06.29] Food Delivery Platform launcher started.
+[29-10-2026  9:42:20.83] Food Delivery Platform launcher started.
 Command: start-all.cmd 
-[11-08-2026 14:54:06.43] Prerequisite validation passed.
-[11-08-2026 14:54:06.88] Port validation passed.
-[11-08-2026 14:54:10.67] Shared Maven modules are ready.
-[11-08-2026 14:54:10.68] Launching Config Service (config-service, profile native,local).
-[11-08-2026 14:54:17.28] Config Service is ready on port 8888.
-[11-08-2026 14:54:17.28] Launching Discovery Service (discovery-service, profile local).
-[11-08-2026 14:54:23.87] Discovery Service is ready on port 8761.
-[11-08-2026 14:54:23.88] Launching API Gateway (api-gateway, profile local).
-[11-08-2026 14:54:31.49] API Gateway is ready on port 8080.
-[11-08-2026 14:54:31.50] Launching Auth Service (auth-service, profile local).
-[11-08-2026 14:54:31.51] Launching User Service (user-service, profile local).
-[11-08-2026 14:54:31.53] Launching Restaurant Service (restaurant-service, profile local).
-[11-08-2026 14:54:31.54] Launching Menu Service (menu-service, profile local).
-[11-08-2026 14:54:31.55] Launching Order Service (order-service, profile local).
-[11-08-2026 14:54:31.57] Launching Delivery Service (delivery-service, profile local).
-[11-08-2026 14:54:31.58] Launching Notification Service (notification-service, profile local).
-[11-08-2026 14:54:31.60] Launching SMS Service (sms-service, profile local).
-[11-08-2026 14:55:10.29] Auth Service is ready on port 8092.
-[11-08-2026 14:55:10.75] User Service is ready on port 8082.
-[11-08-2026 14:55:11.43] Restaurant Service is ready on port 8083.
-[11-08-2026 14:55:12.13] Menu Service is ready on port 8084.
-[11-08-2026 14:55:12.82] Order Service is ready on port 8085.
-[11-08-2026 14:55:13.46] Delivery Service is ready on port 8086.
-[11-08-2026 14:55:14.01] Notification Service is ready on port 8087.
-[11-08-2026 14:55:14.56] SMS Service is ready on port 8088.
-[11-08-2026 14:55:17.96] Web UI is ready on port 5173.
-[11-08-2026 14:55:17.98] All applications are live.
+[29-10-2026  9:42:21.04] Prerequisite validation passed.
+[29-10-2026  9:42:21.43] Port validation passed.
+[29-10-2026  9:42:26.29] Shared Maven modules are ready.
+[29-10-2026  9:42:26.29] Launching Config Service (config-service, profile native,local).
+[29-10-2026  9:42:35.29] Config Service is ready on port 8888.
+[29-10-2026  9:42:35.29] Launching Discovery Service (discovery-service, profile local).
+[29-10-2026  9:42:44.18] Discovery Service is ready on port 8761.
+[29-10-2026  9:42:44.18] Launching API Gateway (api-gateway, profile local).
+[29-10-2026  9:42:54.27] API Gateway is ready on port 8080.
+[29-10-2026  9:42:54.27] Launching Auth Service (auth-service, profile local).
+[29-10-2026  9:42:54.29] Launching User Service (user-service, profile local).
+[29-10-2026  9:42:54.31] Launching Restaurant Service (restaurant-service, profile local).
+[29-10-2026  9:42:54.33] Launching Menu Service (menu-service, profile local).
+[29-10-2026  9:42:54.35] Launching Order Service (order-service, profile local).
+[29-10-2026  9:42:54.38] Launching Delivery Service (delivery-service, profile local).
+[29-10-2026  9:42:54.41] Launching Notification Service (notification-service, profile local).
+[29-10-2026  9:42:54.46] Launching SMS Service (sms-service, profile local).
+[29-10-2026  9:43:44.30] Auth Service is ready on port 8092.
+[29-10-2026  9:43:46.31] User Service is ready on port 8082.
+[29-10-2026  9:43:48.30] Restaurant Service is ready on port 8083.
+[29-10-2026  9:43:49.77] Menu Service is ready on port 8084.
+[29-10-2026  9:43:51.19] Order Service is ready on port 8085.
+[29-10-2026  9:43:52.54] Delivery Service is ready on port 8086.
+[29-10-2026  9:43:53.94] Notification Service is ready on port 8087.
+[29-10-2026  9:43:55.32] SMS Service is ready on port 8088.
+[29-10-2026  9:44:12.48] Web UI is ready on port 5173.
+[29-10-2026  9:44:12.49] All applications are live.
 ============================================================
 Application endpoints
 ============================================================

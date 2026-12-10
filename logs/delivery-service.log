@@ -1,4 +1,4 @@
-[11-08-2026 14:54:31.85] Starting delivery-service with profile local 
+[29-10-2026  9:42:54.67] Starting delivery-service with profile local 
 
   .   ____          _            __ _ _
  /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
@@ -9,63 +9,57 @@
 
  :: Spring Boot ::                (v3.3.5)
 
-2026-08-11T14:54:58.644+05:30  INFO 29704 --- [delivery-service] [           main] c.f.delivery.DeliveryApplication         : Starting DeliveryApplication using Java 21.0.11 with PID 29704 (C:\Full-Backend-application\delivery-service\target\classes started by Sankalp Bhushan in C:\Full-Backend-application\delivery-service)
-2026-08-11T14:54:58.648+05:30  INFO 29704 --- [delivery-service] [           main] c.f.delivery.DeliveryApplication         : The following 1 profile is active: "local"
-2026-08-11T14:54:58.755+05:30  INFO 29704 --- [delivery-service] [           main] o.s.c.c.c.ConfigServerConfigDataLoader   : Fetching config from server at : http://localhost:8888
-2026-08-11T14:54:58.755+05:30  INFO 29704 --- [delivery-service] [           main] o.s.c.c.c.ConfigServerConfigDataLoader   : Located environment: name=delivery-service, profiles=[local], label=null, version=null, state=null
-2026-08-11T14:54:58.756+05:30  INFO 29704 --- [delivery-service] [           main] o.s.c.c.c.ConfigServerConfigDataLoader   : Fetching config from server at : http://localhost:8888
-2026-08-11T14:54:58.756+05:30  INFO 29704 --- [delivery-service] [           main] o.s.c.c.c.ConfigServerConfigDataLoader   : Located environment: name=delivery-service, profiles=[default], label=null, version=null, state=null
-2026-08-11T14:55:00.975+05:30  INFO 29704 --- [delivery-service] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2026-08-11T14:55:01.227+05:30  INFO 29704 --- [delivery-service] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 240 ms. Found 1 JPA repository interface.
-2026-08-11T14:55:01.634+05:30  INFO 29704 --- [delivery-service] [           main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=57db1085-3873-36f5-88a8-dfe47d0cf0d1
-2026-08-11T14:55:02.096+05:30  WARN 29704 --- [delivery-service] [           main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). The currently created BeanPostProcessor [lbRestClientPostProcessor] is declared through a non-static factory method on that class; consider declaring it as static instead.
-2026-08-11T14:55:02.100+05:30  WARN 29704 --- [delivery-service] [           main] trationDelegate$BeanPostProcessorChecker : Bean 'deferringLoadBalancerInterceptor' of type [org.springframework.cloud.client.loadbalancer.DeferringLoadBalancerInterceptor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
-2026-08-11T14:55:02.564+05:30  INFO 29704 --- [delivery-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8086 (http)
-2026-08-11T14:55:02.580+05:30  INFO 29704 --- [delivery-service] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-2026-08-11T14:55:02.581+05:30  INFO 29704 --- [delivery-service] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.31]
-2026-08-11T14:55:02.711+05:30  INFO 29704 --- [delivery-service] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
-2026-08-11T14:55:02.712+05:30  INFO 29704 --- [delivery-service] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 3951 ms
-2026-08-11T14:55:03.258+05:30  INFO 29704 --- [delivery-service] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
-2026-08-11T14:55:03.353+05:30  INFO 29704 --- [delivery-service] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.3.Final
-2026-08-11T14:55:03.408+05:30  INFO 29704 --- [delivery-service] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
-2026-08-11T14:55:03.867+05:30  INFO 29704 --- [delivery-service] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
-2026-08-11T14:55:03.916+05:30  INFO 29704 --- [delivery-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
-2026-08-11T14:55:04.181+05:30  INFO 29704 --- [delivery-service] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:delivery user=SA
-2026-08-11T14:55:04.183+05:30  INFO 29704 --- [delivery-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
-2026-08-11T14:55:05.402+05:30  INFO 29704 --- [delivery-service] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-08-11T14:55:05.455+05:30  INFO 29704 --- [delivery-service] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
-2026-08-11T14:55:07.356+05:30  INFO 29704 --- [delivery-service] [           main] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
-2026-08-11T14:55:07.447+05:30  WARN 29704 --- [delivery-service] [           main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
-2026-08-11T14:55:07.462+05:30  INFO 29704 --- [delivery-service] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
-2026-08-11T14:55:07.578+05:30  INFO 29704 --- [delivery-service] [           main] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
-2026-08-11T14:55:07.619+05:30  INFO 29704 --- [delivery-service] [           main] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
-2026-08-11T14:55:07.625+05:30  INFO 29704 --- [delivery-service] [           main] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-08-11T14:55:07.636+05:30  INFO 29704 --- [delivery-service] [           main] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
-2026-08-11T14:55:07.636+05:30  INFO 29704 --- [delivery-service] [           main] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
-2026-08-11T14:55:07.636+05:30  INFO 29704 --- [delivery-service] [           main] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
-2026-08-11T14:55:07.636+05:30  INFO 29704 --- [delivery-service] [           main] com.netflix.discovery.DiscoveryClient    : Application is null : false
-2026-08-11T14:55:07.636+05:30  INFO 29704 --- [delivery-service] [           main] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
-2026-08-11T14:55:07.636+05:30  INFO 29704 --- [delivery-service] [           main] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
-2026-08-11T14:55:07.636+05:30  INFO 29704 --- [delivery-service] [           main] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
-2026-08-11T14:55:08.055+05:30  INFO 29704 --- [delivery-service] [           main] com.netflix.discovery.DiscoveryClient    : The response status is 200
-2026-08-11T14:55:08.057+05:30  INFO 29704 --- [delivery-service] [           main] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
-2026-08-11T14:55:08.060+05:30  INFO 29704 --- [delivery-service] [           main] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
-2026-08-11T14:55:08.062+05:30  INFO 29704 --- [delivery-service] [           main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1786440308062 with initial instances count: 2
-2026-08-11T14:55:08.072+05:30  INFO 29704 --- [delivery-service] [           main] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application DELIVERY-SERVICE with eureka with status UP
-2026-08-11T14:55:08.073+05:30  INFO 29704 --- [delivery-service] [           main] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1786440308073, current=UP, previous=STARTING]
-2026-08-11T14:55:08.075+05:30  INFO 29704 --- [delivery-service] [foReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_DELIVERY-SERVICE/DESKTOP-2B6J6VK:delivery-service:8086: registering service...
-2026-08-11T14:55:08.109+05:30  INFO 29704 --- [delivery-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8086 (http) with context path '/'
-2026-08-11T14:55:08.111+05:30  INFO 29704 --- [delivery-service] [           main] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8086
-2026-08-11T14:55:08.135+05:30  INFO 29704 --- [delivery-service] [foReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_DELIVERY-SERVICE/DESKTOP-2B6J6VK:delivery-service:8086 - registration status: 204
-2026-08-11T14:55:08.138+05:30  INFO 29704 --- [delivery-service] [           main] c.f.delivery.DeliveryApplication         : Started DeliveryApplication in 12.156 seconds (process running for 13.791)
-2026-08-11T14:55:13.355+05:30  INFO 29704 --- [delivery-service] [nio-8086-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
-2026-08-11T14:55:13.355+05:30  INFO 29704 --- [delivery-service] [nio-8086-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
-2026-08-11T14:55:13.357+05:30  INFO 29704 --- [delivery-service] [nio-8086-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
-[ERROR] Failed to execute goal org.springframework.boot:spring-boot-maven-plugin:3.3.5:run (default-cli) on project delivery-service: Process terminated with exit code: 1 -> [Help 1]
-[ERROR] 
-[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
-[ERROR] Re-run Maven using the -X switch to enable full debug logging.
-[ERROR] 
-[ERROR] For more information about the errors and possible solutions, please read the following articles:
-[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoExecutionException
-[11-08-2026 14:57:30.06] delivery-service exited with code 1. 
+2026-10-29T09:43:22.763+05:30  INFO 1308 --- [delivery-service] [           main] c.f.delivery.DeliveryApplication         : Starting DeliveryApplication using Java 21.0.11 with PID 1308 (C:\Full-Backend-application\delivery-service\target\classes started by Asus in C:\Full-Backend-application\delivery-service)
+2026-10-29T09:43:22.773+05:30  INFO 1308 --- [delivery-service] [           main] c.f.delivery.DeliveryApplication         : The following 1 profile is active: "local"
+2026-10-29T09:43:22.891+05:30  INFO 1308 --- [delivery-service] [           main] o.s.c.c.c.ConfigServerConfigDataLoader   : Fetching config from server at : http://localhost:8888
+2026-10-29T09:43:22.891+05:30  INFO 1308 --- [delivery-service] [           main] o.s.c.c.c.ConfigServerConfigDataLoader   : Located environment: name=delivery-service, profiles=[local], label=null, version=null, state=null
+2026-10-29T09:43:22.891+05:30  INFO 1308 --- [delivery-service] [           main] o.s.c.c.c.ConfigServerConfigDataLoader   : Fetching config from server at : http://localhost:8888
+2026-10-29T09:43:22.891+05:30  INFO 1308 --- [delivery-service] [           main] o.s.c.c.c.ConfigServerConfigDataLoader   : Located environment: name=delivery-service, profiles=[default], label=null, version=null, state=null
+2026-10-29T09:43:26.757+05:30  INFO 1308 --- [delivery-service] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-10-29T09:43:27.125+05:30  INFO 1308 --- [delivery-service] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 354 ms. Found 1 JPA repository interface.
+2026-10-29T09:43:27.737+05:30  INFO 1308 --- [delivery-service] [           main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=57db1085-3873-36f5-88a8-dfe47d0cf0d1
+2026-10-29T09:43:28.492+05:30  WARN 1308 --- [delivery-service] [           main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). The currently created BeanPostProcessor [lbRestClientPostProcessor] is declared through a non-static factory method on that class; consider declaring it as static instead.
+2026-10-29T09:43:28.500+05:30  WARN 1308 --- [delivery-service] [           main] trationDelegate$BeanPostProcessorChecker : Bean 'deferringLoadBalancerInterceptor' of type [org.springframework.cloud.client.loadbalancer.DeferringLoadBalancerInterceptor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-10-29T09:43:29.428+05:30  INFO 1308 --- [delivery-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8086 (http)
+2026-10-29T09:43:29.454+05:30  INFO 1308 --- [delivery-service] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-10-29T09:43:29.456+05:30  INFO 1308 --- [delivery-service] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.31]
+2026-10-29T09:43:29.729+05:30  INFO 1308 --- [delivery-service] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-10-29T09:43:29.731+05:30  INFO 1308 --- [delivery-service] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 6836 ms
+2026-10-29T09:43:31.661+05:30  INFO 1308 --- [delivery-service] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-10-29T09:43:31.808+05:30  INFO 1308 --- [delivery-service] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.3.Final
+2026-10-29T09:43:31.889+05:30  INFO 1308 --- [delivery-service] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-10-29T09:43:32.606+05:30  INFO 1308 --- [delivery-service] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-10-29T09:43:32.674+05:30  INFO 1308 --- [delivery-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-10-29T09:43:33.218+05:30  INFO 1308 --- [delivery-service] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:delivery user=SA
+2026-10-29T09:43:33.229+05:30  INFO 1308 --- [delivery-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-10-29T09:43:36.133+05:30  INFO 1308 --- [delivery-service] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-10-29T09:43:36.286+05:30  INFO 1308 --- [delivery-service] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-10-29T09:43:40.175+05:30  INFO 1308 --- [delivery-service] [           main] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2026-10-29T09:43:40.336+05:30  WARN 1308 --- [delivery-service] [           main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-10-29T09:43:40.359+05:30  INFO 1308 --- [delivery-service] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2026-10-29T09:43:40.575+05:30  INFO 1308 --- [delivery-service] [           main] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2026-10-29T09:43:40.637+05:30  INFO 1308 --- [delivery-service] [           main] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2026-10-29T09:43:40.657+05:30  INFO 1308 --- [delivery-service] [           main] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-10-29T09:43:40.686+05:30  INFO 1308 --- [delivery-service] [           main] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2026-10-29T09:43:40.687+05:30  INFO 1308 --- [delivery-service] [           main] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2026-10-29T09:43:40.687+05:30  INFO 1308 --- [delivery-service] [           main] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2026-10-29T09:43:40.687+05:30  INFO 1308 --- [delivery-service] [           main] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2026-10-29T09:43:40.687+05:30  INFO 1308 --- [delivery-service] [           main] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2026-10-29T09:43:40.687+05:30  INFO 1308 --- [delivery-service] [           main] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2026-10-29T09:43:40.687+05:30  INFO 1308 --- [delivery-service] [           main] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2026-10-29T09:43:41.359+05:30  INFO 1308 --- [delivery-service] [           main] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2026-10-29T09:43:41.367+05:30  INFO 1308 --- [delivery-service] [           main] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2026-10-29T09:43:41.392+05:30  INFO 1308 --- [delivery-service] [           main] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2026-10-29T09:43:41.399+05:30  INFO 1308 --- [delivery-service] [           main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1793247221399 with initial instances count: 2
+2026-10-29T09:43:41.446+05:30  INFO 1308 --- [delivery-service] [           main] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application DELIVERY-SERVICE with eureka with status UP
+2026-10-29T09:43:41.448+05:30  INFO 1308 --- [delivery-service] [           main] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1793247221447, current=UP, previous=STARTING]
+2026-10-29T09:43:41.451+05:30  INFO 1308 --- [delivery-service] [foReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_DELIVERY-SERVICE/DESKTOP-A2CM01C:delivery-service:8086: registering service...
+2026-10-29T09:43:41.529+05:30  INFO 1308 --- [delivery-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8086 (http) with context path '/'
+2026-10-29T09:43:41.530+05:30  INFO 1308 --- [delivery-service] [           main] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8086
+2026-10-29T09:43:41.560+05:30  INFO 1308 --- [delivery-service] [foReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_DELIVERY-SERVICE/DESKTOP-A2CM01C:delivery-service:8086 - registration status: 204
+2026-10-29T09:43:41.764+05:30  INFO 1308 --- [delivery-service] [           main] c.f.delivery.DeliveryApplication         : Started DeliveryApplication in 23.22 seconds (process running for 26.886)
+2026-10-29T09:43:52.438+05:30  INFO 1308 --- [delivery-service] [nio-8086-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-10-29T09:43:52.438+05:30  INFO 1308 --- [delivery-service] [nio-8086-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-10-29T09:43:52.440+05:30  INFO 1308 --- [delivery-service] [nio-8086-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-10-29T09:48:40.691+05:30  INFO 1308 --- [delivery-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+^C

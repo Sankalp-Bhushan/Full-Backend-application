@@ -1,10 +1,9 @@
-package com.fooddelivery.auth;
+package com.fooddelivery.auth.service;
 
 import com.fooddelivery.auth.api.*;
 import com.fooddelivery.auth.config.JwtProperties;
 import com.fooddelivery.auth.entities.*;
 import com.fooddelivery.auth.security.*;
-import com.fooddelivery.auth.service.AuthService;
 import com.fooddelivery.auth.service.EmailDeliveryService;
 
 import org.junit.jupiter.api.Test;

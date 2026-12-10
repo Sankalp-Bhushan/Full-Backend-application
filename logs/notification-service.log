@@ -1,4 +1,4 @@
-[11-08-2026 14:54:31.85] Starting notification-service with profile local 
+[29-10-2026  9:42:54.88] Starting notification-service with profile local 
 
   .   ____          _            __ _ _
  /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
@@ -9,63 +9,56 @@
 
  :: Spring Boot ::                (v3.3.5)
 
-2026-08-11T14:54:58.524+05:30  INFO 29864 --- [notification-service] [           main] c.f.n.NotificationApplication            : Starting NotificationApplication using Java 21.0.11 with PID 29864 (C:\Full-Backend-application\notification-service\target\classes started by Sankalp Bhushan in C:\Full-Backend-application\notification-service)
-2026-08-11T14:54:58.528+05:30  INFO 29864 --- [notification-service] [           main] c.f.n.NotificationApplication            : The following 1 profile is active: "local"
-2026-08-11T14:54:58.628+05:30  INFO 29864 --- [notification-service] [           main] o.s.c.c.c.ConfigServerConfigDataLoader   : Fetching config from server at : http://localhost:8888
-2026-08-11T14:54:58.629+05:30  INFO 29864 --- [notification-service] [           main] o.s.c.c.c.ConfigServerConfigDataLoader   : Located environment: name=notification-service, profiles=[local], label=null, version=null, state=null
-2026-08-11T14:54:58.629+05:30  INFO 29864 --- [notification-service] [           main] o.s.c.c.c.ConfigServerConfigDataLoader   : Fetching config from server at : http://localhost:8888
-2026-08-11T14:54:58.629+05:30  INFO 29864 --- [notification-service] [           main] o.s.c.c.c.ConfigServerConfigDataLoader   : Located environment: name=notification-service, profiles=[default], label=null, version=null, state=null
-2026-08-11T14:55:00.896+05:30  INFO 29864 --- [notification-service] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2026-08-11T14:55:01.155+05:30  INFO 29864 --- [notification-service] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 245 ms. Found 1 JPA repository interface.
-2026-08-11T14:55:01.562+05:30  INFO 29864 --- [notification-service] [           main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=18a59272-1918-34fd-bad2-3da4ed67bd2e
-2026-08-11T14:55:02.022+05:30  WARN 29864 --- [notification-service] [           main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). The currently created BeanPostProcessor [lbRestClientPostProcessor] is declared through a non-static factory method on that class; consider declaring it as static instead.
-2026-08-11T14:55:02.026+05:30  WARN 29864 --- [notification-service] [           main] trationDelegate$BeanPostProcessorChecker : Bean 'deferringLoadBalancerInterceptor' of type [org.springframework.cloud.client.loadbalancer.DeferringLoadBalancerInterceptor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
-2026-08-11T14:55:02.467+05:30  INFO 29864 --- [notification-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8087 (http)
-2026-08-11T14:55:02.488+05:30  INFO 29864 --- [notification-service] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-2026-08-11T14:55:02.488+05:30  INFO 29864 --- [notification-service] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.31]
-2026-08-11T14:55:02.607+05:30  INFO 29864 --- [notification-service] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
-2026-08-11T14:55:02.609+05:30  INFO 29864 --- [notification-service] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 3972 ms
-2026-08-11T14:55:03.157+05:30  INFO 29864 --- [notification-service] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
-2026-08-11T14:55:03.240+05:30  INFO 29864 --- [notification-service] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.3.Final
-2026-08-11T14:55:03.287+05:30  INFO 29864 --- [notification-service] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
-2026-08-11T14:55:03.713+05:30  INFO 29864 --- [notification-service] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
-2026-08-11T14:55:03.761+05:30  INFO 29864 --- [notification-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
-2026-08-11T14:55:04.046+05:30  INFO 29864 --- [notification-service] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:notifications user=SA
-2026-08-11T14:55:04.049+05:30  INFO 29864 --- [notification-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
-2026-08-11T14:55:05.261+05:30  INFO 29864 --- [notification-service] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-08-11T14:55:05.303+05:30  INFO 29864 --- [notification-service] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
-2026-08-11T14:55:07.190+05:30  INFO 29864 --- [notification-service] [           main] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
-2026-08-11T14:55:07.284+05:30  WARN 29864 --- [notification-service] [           main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
-2026-08-11T14:55:07.303+05:30  INFO 29864 --- [notification-service] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
-2026-08-11T14:55:07.403+05:30  INFO 29864 --- [notification-service] [           main] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
-2026-08-11T14:55:07.434+05:30  INFO 29864 --- [notification-service] [           main] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
-2026-08-11T14:55:07.439+05:30  INFO 29864 --- [notification-service] [           main] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-08-11T14:55:07.448+05:30  INFO 29864 --- [notification-service] [           main] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
-2026-08-11T14:55:07.448+05:30  INFO 29864 --- [notification-service] [           main] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
-2026-08-11T14:55:07.448+05:30  INFO 29864 --- [notification-service] [           main] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
-2026-08-11T14:55:07.448+05:30  INFO 29864 --- [notification-service] [           main] com.netflix.discovery.DiscoveryClient    : Application is null : false
-2026-08-11T14:55:07.448+05:30  INFO 29864 --- [notification-service] [           main] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
-2026-08-11T14:55:07.448+05:30  INFO 29864 --- [notification-service] [           main] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
-2026-08-11T14:55:07.448+05:30  INFO 29864 --- [notification-service] [           main] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
-2026-08-11T14:55:07.863+05:30  INFO 29864 --- [notification-service] [           main] com.netflix.discovery.DiscoveryClient    : The response status is 200
-2026-08-11T14:55:07.865+05:30  INFO 29864 --- [notification-service] [           main] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
-2026-08-11T14:55:07.868+05:30  INFO 29864 --- [notification-service] [           main] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
-2026-08-11T14:55:07.870+05:30  INFO 29864 --- [notification-service] [           main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1786440307869 with initial instances count: 2
-2026-08-11T14:55:07.882+05:30  INFO 29864 --- [notification-service] [           main] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application NOTIFICATION-SERVICE with eureka with status UP
-2026-08-11T14:55:07.883+05:30  INFO 29864 --- [notification-service] [           main] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1786440307883, current=UP, previous=STARTING]
-2026-08-11T14:55:07.885+05:30  INFO 29864 --- [notification-service] [foReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_NOTIFICATION-SERVICE/DESKTOP-2B6J6VK:notification-service:8087: registering service...
-2026-08-11T14:55:07.916+05:30  INFO 29864 --- [notification-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8087 (http) with context path '/'
-2026-08-11T14:55:07.917+05:30  INFO 29864 --- [notification-service] [           main] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8087
-2026-08-11T14:55:07.944+05:30  INFO 29864 --- [notification-service] [           main] c.f.n.NotificationApplication            : Started NotificationApplication in 12.044 seconds (process running for 13.788)
-2026-08-11T14:55:07.950+05:30  INFO 29864 --- [notification-service] [foReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_NOTIFICATION-SERVICE/DESKTOP-2B6J6VK:notification-service:8087 - registration status: 204
-2026-08-11T14:55:13.928+05:30  INFO 29864 --- [notification-service] [nio-8087-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
-2026-08-11T14:55:13.928+05:30  INFO 29864 --- [notification-service] [nio-8087-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
-2026-08-11T14:55:13.929+05:30  INFO 29864 --- [notification-service] [nio-8087-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
-[ERROR] Failed to execute goal org.springframework.boot:spring-boot-maven-plugin:3.3.5:run (default-cli) on project notification-service: Process terminated with exit code: 1 -> [Help 1]
-[ERROR] 
-[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
-[ERROR] Re-run Maven using the -X switch to enable full debug logging.
-[ERROR] 
-[ERROR] For more information about the errors and possible solutions, please read the following articles:
-[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoExecutionException
-[11-08-2026 14:57:32.10] notification-service exited with code 1. 
+2026-10-29T09:43:23.749+05:30  INFO 9680 --- [notification-service] [           main] c.f.n.NotificationApplication            : Starting NotificationApplication using Java 21.0.11 with PID 9680 (C:\Full-Backend-application\notification-service\target\classes started by Asus in C:\Full-Backend-application\notification-service)
+2026-10-29T09:43:23.755+05:30  INFO 9680 --- [notification-service] [           main] c.f.n.NotificationApplication            : The following 1 profile is active: "local"
+2026-10-29T09:43:23.890+05:30  INFO 9680 --- [notification-service] [           main] o.s.c.c.c.ConfigServerConfigDataLoader   : Fetching config from server at : http://localhost:8888
+2026-10-29T09:43:23.890+05:30  INFO 9680 --- [notification-service] [           main] o.s.c.c.c.ConfigServerConfigDataLoader   : Located environment: name=notification-service, profiles=[local], label=null, version=null, state=null
+2026-10-29T09:43:23.890+05:30  INFO 9680 --- [notification-service] [           main] o.s.c.c.c.ConfigServerConfigDataLoader   : Fetching config from server at : http://localhost:8888
+2026-10-29T09:43:23.890+05:30  INFO 9680 --- [notification-service] [           main] o.s.c.c.c.ConfigServerConfigDataLoader   : Located environment: name=notification-service, profiles=[default], label=null, version=null, state=null
+2026-10-29T09:43:27.451+05:30  INFO 9680 --- [notification-service] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-10-29T09:43:27.836+05:30  INFO 9680 --- [notification-service] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 352 ms. Found 1 JPA repository interface.
+2026-10-29T09:43:28.476+05:30  INFO 9680 --- [notification-service] [           main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=18a59272-1918-34fd-bad2-3da4ed67bd2e
+2026-10-29T09:43:29.412+05:30  WARN 9680 --- [notification-service] [           main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). The currently created BeanPostProcessor [lbRestClientPostProcessor] is declared through a non-static factory method on that class; consider declaring it as static instead.
+2026-10-29T09:43:29.426+05:30  WARN 9680 --- [notification-service] [           main] trationDelegate$BeanPostProcessorChecker : Bean 'deferringLoadBalancerInterceptor' of type [org.springframework.cloud.client.loadbalancer.DeferringLoadBalancerInterceptor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-10-29T09:43:30.400+05:30  INFO 9680 --- [notification-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8087 (http)
+2026-10-29T09:43:30.428+05:30  INFO 9680 --- [notification-service] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-10-29T09:43:30.429+05:30  INFO 9680 --- [notification-service] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.31]
+2026-10-29T09:43:30.599+05:30  INFO 9680 --- [notification-service] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-10-29T09:43:30.601+05:30  INFO 9680 --- [notification-service] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 6706 ms
+2026-10-29T09:43:31.839+05:30  INFO 9680 --- [notification-service] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-10-29T09:43:31.972+05:30  INFO 9680 --- [notification-service] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.3.Final
+2026-10-29T09:43:32.047+05:30  INFO 9680 --- [notification-service] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-10-29T09:43:32.752+05:30  INFO 9680 --- [notification-service] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-10-29T09:43:32.856+05:30  INFO 9680 --- [notification-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-10-29T09:43:33.376+05:30  INFO 9680 --- [notification-service] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:notifications user=SA
+2026-10-29T09:43:33.406+05:30  INFO 9680 --- [notification-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-10-29T09:43:36.466+05:30  INFO 9680 --- [notification-service] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-10-29T09:43:36.568+05:30  INFO 9680 --- [notification-service] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-10-29T09:43:40.298+05:30  INFO 9680 --- [notification-service] [           main] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2026-10-29T09:43:40.495+05:30  WARN 9680 --- [notification-service] [           main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-10-29T09:43:40.520+05:30  INFO 9680 --- [notification-service] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2026-10-29T09:43:40.722+05:30  INFO 9680 --- [notification-service] [           main] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2026-10-29T09:43:40.786+05:30  INFO 9680 --- [notification-service] [           main] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2026-10-29T09:43:40.825+05:30  INFO 9680 --- [notification-service] [           main] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-10-29T09:43:40.845+05:30  INFO 9680 --- [notification-service] [           main] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2026-10-29T09:43:40.845+05:30  INFO 9680 --- [notification-service] [           main] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2026-10-29T09:43:40.845+05:30  INFO 9680 --- [notification-service] [           main] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2026-10-29T09:43:40.845+05:30  INFO 9680 --- [notification-service] [           main] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2026-10-29T09:43:40.846+05:30  INFO 9680 --- [notification-service] [           main] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2026-10-29T09:43:40.846+05:30  INFO 9680 --- [notification-service] [           main] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2026-10-29T09:43:40.846+05:30  INFO 9680 --- [notification-service] [           main] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2026-10-29T09:43:41.839+05:30  INFO 9680 --- [notification-service] [           main] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2026-10-29T09:43:41.843+05:30  INFO 9680 --- [notification-service] [           main] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2026-10-29T09:43:41.846+05:30  INFO 9680 --- [notification-service] [           main] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2026-10-29T09:43:41.849+05:30  INFO 9680 --- [notification-service] [           main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1793247221849 with initial instances count: 2
+2026-10-29T09:43:41.864+05:30  INFO 9680 --- [notification-service] [           main] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application NOTIFICATION-SERVICE with eureka with status UP
+2026-10-29T09:43:41.865+05:30  INFO 9680 --- [notification-service] [           main] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1793247221865, current=UP, previous=STARTING]
+2026-10-29T09:43:41.868+05:30  INFO 9680 --- [notification-service] [foReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_NOTIFICATION-SERVICE/DESKTOP-A2CM01C:notification-service:8087: registering service...
+2026-10-29T09:43:41.909+05:30  INFO 9680 --- [notification-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8087 (http) with context path '/'
+2026-10-29T09:43:41.911+05:30  INFO 9680 --- [notification-service] [           main] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8087
+2026-10-29T09:43:41.996+05:30  INFO 9680 --- [notification-service] [foReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_NOTIFICATION-SERVICE/DESKTOP-A2CM01C:notification-service:8087 - registration status: 204
+2026-10-29T09:43:42.020+05:30  INFO 9680 --- [notification-service] [           main] c.f.n.NotificationApplication            : Started NotificationApplication in 22.735 seconds (process running for 25.31)
+2026-10-29T09:43:53.836+05:30  INFO 9680 --- [notification-service] [nio-8087-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-10-29T09:43:53.837+05:30  INFO 9680 --- [notification-service] [nio-8087-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-10-29T09:43:53.840+05:30  INFO 9680 --- [notification-service] [nio-8087-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-10-29T09:48:40.858+05:30  INFO 9680 --- [notification-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration

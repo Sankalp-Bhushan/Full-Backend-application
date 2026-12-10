@@ -1,4 +1,4 @@
-[11-08-2026 14:54:17.41] Starting discovery-service with profile local 
+[29-10-2026  9:42:35.38] Starting discovery-service with profile local 
 Standard Commons Logging discovery in action with spring-jcl: please remove commons-logging.jar from classpath in order to avoid potential conflicts
 
   .   ____          _            __ _ _
@@ -10,79 +10,120 @@ Standard Commons Logging discovery in action with spring-jcl: please remove comm
 
  :: Spring Boot ::                (v3.3.5)
 
-2026-08-11T14:54:21.310+05:30  INFO 18572 --- [discovery-service] [           main] c.f.discovery.DiscoveryApplication       : Starting DiscoveryApplication using Java 21.0.11 with PID 18572 (C:\Full-Backend-application\discovery-service\target\classes started by Sankalp Bhushan in C:\Full-Backend-application\discovery-service)
-2026-08-11T14:54:21.314+05:30  INFO 18572 --- [discovery-service] [           main] c.f.discovery.DiscoveryApplication       : The following 1 profile is active: "local"
-2026-08-11T14:54:22.045+05:30  INFO 18572 --- [discovery-service] [           main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=2c0f854c-6595-3bf7-a42f-cb69981f9679
-2026-08-11T14:54:22.087+05:30  WARN 18572 --- [discovery-service] [           main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). The currently created BeanPostProcessor [lbRestClientPostProcessor] is declared through a non-static factory method on that class; consider declaring it as static instead.
-2026-08-11T14:54:22.090+05:30  WARN 18572 --- [discovery-service] [           main] trationDelegate$BeanPostProcessorChecker : Bean 'deferringLoadBalancerInterceptor' of type [org.springframework.cloud.client.loadbalancer.DeferringLoadBalancerInterceptor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
-2026-08-11T14:54:22.268+05:30  INFO 18572 --- [discovery-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8761 (http)
-2026-08-11T14:54:22.279+05:30  INFO 18572 --- [discovery-service] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-2026-08-11T14:54:22.280+05:30  INFO 18572 --- [discovery-service] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.31]
-2026-08-11T14:54:22.346+05:30  INFO 18572 --- [discovery-service] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
-2026-08-11T14:54:22.346+05:30  INFO 18572 --- [discovery-service] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 999 ms
+2026-10-29T09:42:40.789+05:30  INFO 4528 --- [discovery-service] [           main] c.f.discovery.DiscoveryApplication       : Starting DiscoveryApplication using Java 21.0.11 with PID 4528 (C:\Full-Backend-application\discovery-service\target\classes started by Asus in C:\Full-Backend-application\discovery-service)
+2026-10-29T09:42:40.789+05:30  INFO 4528 --- [discovery-service] [           main] c.f.discovery.DiscoveryApplication       : The following 1 profile is active: "local"
+2026-10-29T09:42:41.669+05:30  INFO 4528 --- [discovery-service] [           main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=2c0f854c-6595-3bf7-a42f-cb69981f9679
+2026-10-29T09:42:41.701+05:30  WARN 4528 --- [discovery-service] [           main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). The currently created BeanPostProcessor [lbRestClientPostProcessor] is declared through a non-static factory method on that class; consider declaring it as static instead.
+2026-10-29T09:42:41.717+05:30  WARN 4528 --- [discovery-service] [           main] trationDelegate$BeanPostProcessorChecker : Bean 'deferringLoadBalancerInterceptor' of type [org.springframework.cloud.client.loadbalancer.DeferringLoadBalancerInterceptor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-10-29T09:42:41.908+05:30  INFO 4528 --- [discovery-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8761 (http)
+2026-10-29T09:42:41.924+05:30  INFO 4528 --- [discovery-service] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-10-29T09:42:41.924+05:30  INFO 4528 --- [discovery-service] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.31]
+2026-10-29T09:42:41.987+05:30  INFO 4528 --- [discovery-service] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-10-29T09:42:41.987+05:30  INFO 4528 --- [discovery-service] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1134 ms
 Standard Commons Logging discovery in action with spring-jcl: please remove commons-logging.jar from classpath in order to avoid potential conflicts
-2026-08-11T14:54:22.882+05:30  INFO 18572 --- [discovery-service] [           main] c.n.d.provider.DiscoveryJerseyProvider   : Using JSON encoding codec LegacyJacksonJson
-2026-08-11T14:54:22.883+05:30  INFO 18572 --- [discovery-service] [           main] c.n.d.provider.DiscoveryJerseyProvider   : Using JSON decoding codec LegacyJacksonJson
-2026-08-11T14:54:23.009+05:30  INFO 18572 --- [discovery-service] [           main] c.n.d.provider.DiscoveryJerseyProvider   : Using XML encoding codec XStreamXml
-2026-08-11T14:54:23.009+05:30  INFO 18572 --- [discovery-service] [           main] c.n.d.provider.DiscoveryJerseyProvider   : Using XML decoding codec XStreamXml
-2026-08-11T14:54:23.468+05:30  WARN 18572 --- [discovery-service] [           main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
-2026-08-11T14:54:23.480+05:30  INFO 18572 --- [discovery-service] [           main] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
-2026-08-11T14:54:23.491+05:30  INFO 18572 --- [discovery-service] [           main] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
-2026-08-11T14:54:23.492+05:30  INFO 18572 --- [discovery-service] [           main] com.netflix.discovery.DiscoveryClient    : Client configured to neither register nor query for data.
-2026-08-11T14:54:23.495+05:30  INFO 18572 --- [discovery-service] [           main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1786440263493 with initial instances count: 0
-2026-08-11T14:54:23.518+05:30  INFO 18572 --- [discovery-service] [           main] c.n.eureka.DefaultEurekaServerContext    : Initializing ...
-2026-08-11T14:54:23.519+05:30  INFO 18572 --- [discovery-service] [           main] c.n.eureka.cluster.PeerEurekaNodes       : Adding new peer nodes [http://localhost:8761/eureka/]
-2026-08-11T14:54:23.585+05:30  INFO 18572 --- [discovery-service] [           main] c.n.d.provider.DiscoveryJerseyProvider   : Using JSON encoding codec LegacyJacksonJson
-2026-08-11T14:54:23.585+05:30  INFO 18572 --- [discovery-service] [           main] c.n.d.provider.DiscoveryJerseyProvider   : Using JSON decoding codec LegacyJacksonJson
-2026-08-11T14:54:23.585+05:30  INFO 18572 --- [discovery-service] [           main] c.n.d.provider.DiscoveryJerseyProvider   : Using XML encoding codec XStreamXml
-2026-08-11T14:54:23.585+05:30  INFO 18572 --- [discovery-service] [           main] c.n.d.provider.DiscoveryJerseyProvider   : Using XML decoding codec XStreamXml
-2026-08-11T14:54:23.611+05:30  INFO 18572 --- [discovery-service] [           main] c.n.eureka.cluster.PeerEurekaNodes       : Replica node URL:  http://localhost:8761/eureka/
-2026-08-11T14:54:23.617+05:30  INFO 18572 --- [discovery-service] [           main] c.n.e.registry.AbstractInstanceRegistry  : Finished initializing remote region registries. All known remote regions: []
-2026-08-11T14:54:23.617+05:30  INFO 18572 --- [discovery-service] [           main] c.n.eureka.DefaultEurekaServerContext    : Initialized
-2026-08-11T14:54:23.626+05:30  INFO 18572 --- [discovery-service] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
-2026-08-11T14:54:23.657+05:30  INFO 18572 --- [discovery-service] [           main] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application DISCOVERY-SERVICE with eureka with status UP
-2026-08-11T14:54:23.665+05:30  INFO 18572 --- [discovery-service] [       Thread-9] o.s.c.n.e.server.EurekaServerBootstrap   : isAws returned false
-2026-08-11T14:54:23.665+05:30  INFO 18572 --- [discovery-service] [       Thread-9] o.s.c.n.e.server.EurekaServerBootstrap   : Initialized server context
-2026-08-11T14:54:23.665+05:30  INFO 18572 --- [discovery-service] [       Thread-9] c.n.e.r.PeerAwareInstanceRegistryImpl    : Got 1 instances from neighboring DS node
-2026-08-11T14:54:23.665+05:30  INFO 18572 --- [discovery-service] [       Thread-9] c.n.e.r.PeerAwareInstanceRegistryImpl    : Renew threshold is: 1
-2026-08-11T14:54:23.665+05:30  INFO 18572 --- [discovery-service] [       Thread-9] c.n.e.r.PeerAwareInstanceRegistryImpl    : Changing status to UP
-2026-08-11T14:54:23.668+05:30  INFO 18572 --- [discovery-service] [       Thread-9] e.s.EurekaServerInitializerConfiguration : Started Eureka Server
-2026-08-11T14:54:23.680+05:30  INFO 18572 --- [discovery-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8761 (http) with context path '/'
-2026-08-11T14:54:23.681+05:30  INFO 18572 --- [discovery-service] [           main] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8761
-2026-08-11T14:54:23.692+05:30  INFO 18572 --- [discovery-service] [           main] c.f.discovery.DiscoveryApplication       : Started DiscoveryApplication in 2.685 seconds (process running for 2.987)
-2026-08-11T14:54:23.768+05:30  INFO 18572 --- [discovery-service] [nio-8761-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
-2026-08-11T14:54:23.768+05:30  INFO 18572 --- [discovery-service] [nio-8761-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
-2026-08-11T14:54:23.769+05:30  INFO 18572 --- [discovery-service] [nio-8761-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
-2026-08-11T14:54:30.902+05:30  INFO 18572 --- [discovery-service] [nio-8761-exec-3] c.n.e.registry.AbstractInstanceRegistry  : Registered instance API-GATEWAY/DESKTOP-2B6J6VK:api-gateway:8080 with status UP (replication=false)
-2026-08-11T14:54:31.485+05:30  INFO 18572 --- [discovery-service] [nio-8761-exec-5] c.n.e.registry.AbstractInstanceRegistry  : Registered instance API-GATEWAY/DESKTOP-2B6J6VK:api-gateway:8080 with status UP (replication=true)
-2026-08-11T14:54:47.189+05:30  WARN 18572 --- [discovery-service] [nio-8761-exec-7] c.n.e.registry.AbstractInstanceRegistry  : DS: Registry: lease doesn't exist, registering resource: CONFIG-SERVICE - DESKTOP-2B6J6VK:config-service:8888
-2026-08-11T14:54:47.189+05:30  WARN 18572 --- [discovery-service] [nio-8761-exec-7] c.n.eureka.resources.InstanceResource    : Not Found (Renew): CONFIG-SERVICE - DESKTOP-2B6J6VK:config-service:8888
-2026-08-11T14:54:47.236+05:30  INFO 18572 --- [discovery-service] [nio-8761-exec-8] c.n.e.registry.AbstractInstanceRegistry  : Registered instance CONFIG-SERVICE/DESKTOP-2B6J6VK:config-service:8888 with status UP (replication=false)
-2026-08-11T14:54:47.296+05:30  INFO 18572 --- [discovery-service] [nio-8761-exec-9] c.n.e.registry.AbstractInstanceRegistry  : Registered instance CONFIG-SERVICE/DESKTOP-2B6J6VK:config-service:8888 with status UP (replication=false)
-2026-08-11T14:54:47.849+05:30  INFO 18572 --- [discovery-service] [io-8761-exec-10] c.n.e.registry.AbstractInstanceRegistry  : Registered instance CONFIG-SERVICE/DESKTOP-2B6J6VK:config-service:8888 with status UP (replication=true)
-2026-08-11T14:55:07.884+05:30  INFO 18572 --- [discovery-service] [nio-8761-exec-7] c.n.e.registry.AbstractInstanceRegistry  : Registered instance MENU-SERVICE/DESKTOP-2B6J6VK:menu-service:8084 with status UP (replication=false)
-2026-08-11T14:55:07.947+05:30  INFO 18572 --- [discovery-service] [nio-8761-exec-9] c.n.e.registry.AbstractInstanceRegistry  : Registered instance NOTIFICATION-SERVICE/DESKTOP-2B6J6VK:notification-service:8087 with status UP (replication=false)
-2026-08-11T14:55:07.998+05:30  INFO 18572 --- [discovery-service] [io-8761-exec-10] c.n.e.registry.AbstractInstanceRegistry  : Registered instance SMS-SERVICE/DESKTOP-2B6J6VK:sms-service:8088 with status UP (replication=false)
-2026-08-11T14:55:08.133+05:30  INFO 18572 --- [discovery-service] [nio-8761-exec-2] c.n.e.registry.AbstractInstanceRegistry  : Registered instance DELIVERY-SERVICE/DESKTOP-2B6J6VK:delivery-service:8086 with status UP (replication=false)
-2026-08-11T14:55:08.394+05:30  INFO 18572 --- [discovery-service] [nio-8761-exec-3] c.n.e.registry.AbstractInstanceRegistry  : Registered instance MENU-SERVICE/DESKTOP-2B6J6VK:menu-service:8084 with status UP (replication=true)
-2026-08-11T14:55:08.395+05:30  INFO 18572 --- [discovery-service] [nio-8761-exec-3] c.n.e.registry.AbstractInstanceRegistry  : Registered instance NOTIFICATION-SERVICE/DESKTOP-2B6J6VK:notification-service:8087 with status UP (replication=true)
-2026-08-11T14:55:08.396+05:30  INFO 18572 --- [discovery-service] [nio-8761-exec-3] c.n.e.registry.AbstractInstanceRegistry  : Registered instance SMS-SERVICE/DESKTOP-2B6J6VK:sms-service:8088 with status UP (replication=true)
-2026-08-11T14:55:08.396+05:30  INFO 18572 --- [discovery-service] [nio-8761-exec-3] c.n.e.registry.AbstractInstanceRegistry  : Registered instance DELIVERY-SERVICE/DESKTOP-2B6J6VK:delivery-service:8086 with status UP (replication=true)
-2026-08-11T14:55:08.486+05:30  INFO 18572 --- [discovery-service] [nio-8761-exec-6] c.n.e.registry.AbstractInstanceRegistry  : Registered instance USER-SERVICE/DESKTOP-2B6J6VK:user-service:8082 with status UP (replication=false)
-2026-08-11T14:55:08.551+05:30  INFO 18572 --- [discovery-service] [nio-8761-exec-7] c.n.e.registry.AbstractInstanceRegistry  : Registered instance ORDER-SERVICE/DESKTOP-2B6J6VK:order-service:8085 with status UP (replication=false)
-2026-08-11T14:55:08.629+05:30  INFO 18572 --- [discovery-service] [nio-8761-exec-9] c.n.e.registry.AbstractInstanceRegistry  : Registered instance RESTAURANT-SERVICE/DESKTOP-2B6J6VK:restaurant-service:8083 with status UP (replication=false)
-2026-08-11T14:55:08.997+05:30  INFO 18572 --- [discovery-service] [io-8761-exec-10] c.n.e.registry.AbstractInstanceRegistry  : Registered instance USER-SERVICE/DESKTOP-2B6J6VK:user-service:8082 with status UP (replication=true)
-2026-08-11T14:55:08.998+05:30  INFO 18572 --- [discovery-service] [io-8761-exec-10] c.n.e.registry.AbstractInstanceRegistry  : Registered instance ORDER-SERVICE/DESKTOP-2B6J6VK:order-service:8085 with status UP (replication=true)
-2026-08-11T14:55:08.998+05:30  INFO 18572 --- [discovery-service] [io-8761-exec-10] c.n.e.registry.AbstractInstanceRegistry  : Registered instance RESTAURANT-SERVICE/DESKTOP-2B6J6VK:restaurant-service:8083 with status UP (replication=true)
-2026-08-11T14:55:09.765+05:30  INFO 18572 --- [discovery-service] [nio-8761-exec-2] c.n.e.registry.AbstractInstanceRegistry  : Registered instance AUTH-SERVICE/DESKTOP-2B6J6VK:auth-service:8092 with status UP (replication=false)
-2026-08-11T14:55:10.273+05:30  INFO 18572 --- [discovery-service] [nio-8761-exec-4] c.n.e.registry.AbstractInstanceRegistry  : Registered instance AUTH-SERVICE/DESKTOP-2B6J6VK:auth-service:8092 with status UP (replication=true)
-2026-08-11T14:55:23.667+05:30  INFO 18572 --- [discovery-service] [a-EvictionTimer] c.n.e.registry.AbstractInstanceRegistry  : Running the evict task with compensationTime 0ms
-2026-08-11T14:56:23.668+05:30  INFO 18572 --- [discovery-service] [a-EvictionTimer] c.n.e.registry.AbstractInstanceRegistry  : Running the evict task with compensationTime 0ms
-[ERROR] Failed to execute goal org.springframework.boot:spring-boot-maven-plugin:3.3.5:run (default-cli) on project discovery-service: Process terminated with exit code: 1 -> [Help 1]
-[ERROR] 
-[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
-[ERROR] Re-run Maven using the -X switch to enable full debug logging.
-[ERROR] 
-[ERROR] For more information about the errors and possible solutions, please read the following articles:
-[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoExecutionException
-[11-08-2026 14:57:12.41] discovery-service exited with code 1. 
+2026-10-29T09:42:42.701+05:30  INFO 4528 --- [discovery-service] [           main] c.n.d.provider.DiscoveryJerseyProvider   : Using JSON encoding codec LegacyJacksonJson
+2026-10-29T09:42:42.701+05:30  INFO 4528 --- [discovery-service] [           main] c.n.d.provider.DiscoveryJerseyProvider   : Using JSON decoding codec LegacyJacksonJson
+2026-10-29T09:42:42.877+05:30  INFO 4528 --- [discovery-service] [           main] c.n.d.provider.DiscoveryJerseyProvider   : Using XML encoding codec XStreamXml
+2026-10-29T09:42:42.877+05:30  INFO 4528 --- [discovery-service] [           main] c.n.d.provider.DiscoveryJerseyProvider   : Using XML decoding codec XStreamXml
+2026-10-29T09:42:43.527+05:30  WARN 4528 --- [discovery-service] [           main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-10-29T09:42:43.543+05:30  INFO 4528 --- [discovery-service] [           main] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2026-10-29T09:42:43.559+05:30  INFO 4528 --- [discovery-service] [           main] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2026-10-29T09:42:43.559+05:30  INFO 4528 --- [discovery-service] [           main] com.netflix.discovery.DiscoveryClient    : Client configured to neither register nor query for data.
+2026-10-29T09:42:43.561+05:30  INFO 4528 --- [discovery-service] [           main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1793247163561 with initial instances count: 0
+2026-10-29T09:42:43.590+05:30  INFO 4528 --- [discovery-service] [           main] c.n.eureka.DefaultEurekaServerContext    : Initializing ...
+2026-10-29T09:42:43.590+05:30  INFO 4528 --- [discovery-service] [           main] c.n.eureka.cluster.PeerEurekaNodes       : Adding new peer nodes [http://localhost:8761/eureka/]
+2026-10-29T09:42:43.685+05:30  INFO 4528 --- [discovery-service] [           main] c.n.d.provider.DiscoveryJerseyProvider   : Using JSON encoding codec LegacyJacksonJson
+2026-10-29T09:42:43.685+05:30  INFO 4528 --- [discovery-service] [           main] c.n.d.provider.DiscoveryJerseyProvider   : Using JSON decoding codec LegacyJacksonJson
+2026-10-29T09:42:43.685+05:30  INFO 4528 --- [discovery-service] [           main] c.n.d.provider.DiscoveryJerseyProvider   : Using XML encoding codec XStreamXml
+2026-10-29T09:42:43.685+05:30  INFO 4528 --- [discovery-service] [           main] c.n.d.provider.DiscoveryJerseyProvider   : Using XML decoding codec XStreamXml
+2026-10-29T09:42:43.717+05:30  INFO 4528 --- [discovery-service] [           main] c.n.eureka.cluster.PeerEurekaNodes       : Replica node URL:  http://localhost:8761/eureka/
+2026-10-29T09:42:43.731+05:30  INFO 4528 --- [discovery-service] [           main] c.n.e.registry.AbstractInstanceRegistry  : Finished initializing remote region registries. All known remote regions: []
+2026-10-29T09:42:43.731+05:30  INFO 4528 --- [discovery-service] [           main] c.n.eureka.DefaultEurekaServerContext    : Initialized
+2026-10-29T09:42:43.740+05:30  INFO 4528 --- [discovery-service] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2026-10-29T09:42:43.775+05:30  INFO 4528 --- [discovery-service] [           main] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application DISCOVERY-SERVICE with eureka with status UP
+2026-10-29T09:42:43.784+05:30  INFO 4528 --- [discovery-service] [       Thread-9] o.s.c.n.e.server.EurekaServerBootstrap   : isAws returned false
+2026-10-29T09:42:43.785+05:30  INFO 4528 --- [discovery-service] [       Thread-9] o.s.c.n.e.server.EurekaServerBootstrap   : Initialized server context
+2026-10-29T09:42:43.785+05:30  INFO 4528 --- [discovery-service] [       Thread-9] c.n.e.r.PeerAwareInstanceRegistryImpl    : Got 1 instances from neighboring DS node
+2026-10-29T09:42:43.785+05:30  INFO 4528 --- [discovery-service] [       Thread-9] c.n.e.r.PeerAwareInstanceRegistryImpl    : Renew threshold is: 1
+2026-10-29T09:42:43.785+05:30  INFO 4528 --- [discovery-service] [       Thread-9] c.n.e.r.PeerAwareInstanceRegistryImpl    : Changing status to UP
+2026-10-29T09:42:43.788+05:30  INFO 4528 --- [discovery-service] [       Thread-9] e.s.EurekaServerInitializerConfiguration : Started Eureka Server
+2026-10-29T09:42:43.798+05:30  INFO 4528 --- [discovery-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8761 (http) with context path '/'
+2026-10-29T09:42:43.799+05:30  INFO 4528 --- [discovery-service] [           main] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8761
+2026-10-29T09:42:43.817+05:30  INFO 4528 --- [discovery-service] [           main] c.f.discovery.DiscoveryApplication       : Started DiscoveryApplication in 3.472 seconds (process running for 3.849)
+2026-10-29T09:42:44.027+05:30  INFO 4528 --- [discovery-service] [nio-8761-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-10-29T09:42:44.028+05:30  INFO 4528 --- [discovery-service] [nio-8761-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-10-29T09:42:44.029+05:30  INFO 4528 --- [discovery-service] [nio-8761-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-10-29T09:42:53.231+05:30  INFO 4528 --- [discovery-service] [nio-8761-exec-5] c.n.e.registry.AbstractInstanceRegistry  : Registered instance API-GATEWAY/DESKTOP-A2CM01C:api-gateway:8080 with status UP (replication=false)
+2026-10-29T09:42:53.855+05:30  INFO 4528 --- [discovery-service] [nio-8761-exec-4] c.n.e.registry.AbstractInstanceRegistry  : Registered instance API-GATEWAY/DESKTOP-A2CM01C:api-gateway:8080 with status UP (replication=true)
+2026-10-29T09:43:05.364+05:30  INFO 4528 --- [discovery-service] [nio-8761-exec-6] c.n.e.registry.AbstractInstanceRegistry  : Registered instance CONFIG-SERVICE/DESKTOP-A2CM01C:config-service:8888 with status UP (replication=false)
+2026-10-29T09:43:06.187+05:30 ERROR 4528 --- [discovery-service] [et_localhost-12] c.n.e.cluster.ReplicationTaskProcessor   : It seems to be a socket read timeout exception, it will retry later. if it continues to happen and some eureka node occupied all the cpu time, you should set property 'eureka.server.peer-node-read-timeout-ms' to a bigger value
+
+jakarta.ws.rs.ProcessingException: java.net.SocketTimeoutException: Read timed out
+	at org.glassfish.jersey.apache.connector.ApacheConnector.apply(ApacheConnector.java:534) ~[jersey-apache-connector-3.1.9.jar:na]
+	at org.glassfish.jersey.client.ClientRuntime.invoke(ClientRuntime.java:300) ~[jersey-client-3.1.9.jar:na]
+	at org.glassfish.jersey.client.JerseyInvocation.lambda$invoke$0(JerseyInvocation.java:674) ~[jersey-client-3.1.9.jar:na]
+	at org.glassfish.jersey.client.JerseyInvocation.call(JerseyInvocation.java:709) ~[jersey-client-3.1.9.jar:na]
+	at org.glassfish.jersey.client.JerseyInvocation.lambda$runInScope$3(JerseyInvocation.java:703) ~[jersey-client-3.1.9.jar:na]
+	at org.glassfish.jersey.internal.Errors.process(Errors.java:292) ~[jersey-common-3.1.9.jar:na]
+	at org.glassfish.jersey.internal.Errors.process(Errors.java:274) ~[jersey-common-3.1.9.jar:na]
+	at org.glassfish.jersey.internal.Errors.process(Errors.java:205) ~[jersey-common-3.1.9.jar:na]
+	at org.glassfish.jersey.process.internal.RequestScope.runInScope(RequestScope.java:391) ~[jersey-common-3.1.9.jar:na]
+	at org.glassfish.jersey.client.JerseyInvocation.runInScope(JerseyInvocation.java:703) ~[jersey-client-3.1.9.jar:na]
+	at org.glassfish.jersey.client.JerseyInvocation.invoke(JerseyInvocation.java:673) ~[jersey-client-3.1.9.jar:na]
+	at org.glassfish.jersey.client.JerseyInvocation$Builder.method(JerseyInvocation.java:439) ~[jersey-client-3.1.9.jar:na]
+	at org.glassfish.jersey.client.JerseyInvocation$Builder.post(JerseyInvocation.java:345) ~[jersey-client-3.1.9.jar:na]
+	at com.netflix.eureka.transport.Jersey3ReplicationClient.submitBatchUpdates(Jersey3ReplicationClient.java:116) ~[eureka-core-jersey3-2.0.3.jar:2.0.3]
+	at com.netflix.eureka.cluster.ReplicationTaskProcessor.process(ReplicationTaskProcessor.java:80) ~[eureka-core-2.0.3.jar:2.0.3]
+	at com.netflix.eureka.util.batcher.TaskExecutors$BatchWorkerRunnable.run(TaskExecutors.java:178) ~[eureka-core-2.0.3.jar:2.0.3]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+Caused by: java.net.SocketTimeoutException: Read timed out
+	at java.base/sun.nio.ch.NioSocketImpl.timedRead(NioSocketImpl.java:278) ~[na:na]
+	at java.base/sun.nio.ch.NioSocketImpl.implRead(NioSocketImpl.java:304) ~[na:na]
+	at java.base/sun.nio.ch.NioSocketImpl.read(NioSocketImpl.java:346) ~[na:na]
+	at java.base/sun.nio.ch.NioSocketImpl$1.read(NioSocketImpl.java:796) ~[na:na]
+	at java.base/java.net.Socket$SocketInputStream.read(Socket.java:1099) ~[na:na]
+	at org.apache.http.impl.io.SessionInputBufferImpl.streamRead(SessionInputBufferImpl.java:137) ~[httpcore-4.4.16.jar:4.4.16]
+	at org.apache.http.impl.io.SessionInputBufferImpl.fillBuffer(SessionInputBufferImpl.java:153) ~[httpcore-4.4.16.jar:4.4.16]
+	at org.apache.http.impl.io.SessionInputBufferImpl.readLine(SessionInputBufferImpl.java:280) ~[httpcore-4.4.16.jar:4.4.16]
+	at org.apache.http.impl.conn.DefaultHttpResponseParser.parseHead(DefaultHttpResponseParser.java:138) ~[httpclient-4.5.3.jar:4.5.3]
+	at org.apache.http.impl.conn.DefaultHttpResponseParser.parseHead(DefaultHttpResponseParser.java:56) ~[httpclient-4.5.3.jar:4.5.3]
+	at org.apache.http.impl.io.AbstractMessageParser.parse(AbstractMessageParser.java:259) ~[httpcore-4.4.16.jar:4.4.16]
+	at org.apache.http.impl.DefaultBHttpClientConnection.receiveResponseHeader(DefaultBHttpClientConnection.java:163) ~[httpcore-4.4.16.jar:4.4.16]
+	at org.apache.http.impl.conn.CPoolProxy.receiveResponseHeader(CPoolProxy.java:165) ~[httpclient-4.5.3.jar:4.5.3]
+	at org.apache.http.protocol.HttpRequestExecutor.doReceiveResponse(HttpRequestExecutor.java:273) ~[httpcore-4.4.16.jar:4.4.16]
+	at org.apache.http.protocol.HttpRequestExecutor.execute(HttpRequestExecutor.java:125) ~[httpcore-4.4.16.jar:4.4.16]
+	at org.apache.http.impl.execchain.MainClientExec.execute(MainClientExec.java:272) ~[httpclient-4.5.3.jar:4.5.3]
+	at org.apache.http.impl.execchain.ProtocolExec.execute(ProtocolExec.java:185) ~[httpclient-4.5.3.jar:4.5.3]
+	at org.apache.http.impl.execchain.RetryExec.execute(RetryExec.java:89) ~[httpclient-4.5.3.jar:4.5.3]
+	at org.apache.http.impl.execchain.RedirectExec.execute(RedirectExec.java:111) ~[httpclient-4.5.3.jar:4.5.3]
+	at org.apache.http.impl.client.InternalHttpClient.doExecute(InternalHttpClient.java:185) ~[httpclient-4.5.3.jar:4.5.3]
+	at org.apache.http.impl.client.CloseableHttpClient.execute(CloseableHttpClient.java:72) ~[httpclient-4.5.3.jar:4.5.3]
+	at org.glassfish.jersey.apache.connector.ApacheConnector.apply(ApacheConnector.java:486) ~[jersey-apache-connector-3.1.9.jar:na]
+	... 16 common frames omitted
+
+2026-10-29T09:43:06.288+05:30  INFO 4528 --- [discovery-service] [nio-8761-exec-7] c.n.e.registry.AbstractInstanceRegistry  : Registered instance CONFIG-SERVICE/DESKTOP-A2CM01C:config-service:8888 with status UP (replication=true)
+2026-10-29T09:43:07.334+05:30  INFO 4528 --- [discovery-service] [nio-8761-exec-9] c.n.e.registry.AbstractInstanceRegistry  : Registered instance CONFIG-SERVICE/DESKTOP-A2CM01C:config-service:8888 with status UP (replication=true)
+2026-10-29T09:43:41.500+05:30  INFO 4528 --- [discovery-service] [nio-8761-exec-1] c.n.e.registry.AbstractInstanceRegistry  : Registered instance USER-SERVICE/DESKTOP-A2CM01C:user-service:8082 with status UP (replication=false)
+2026-10-29T09:43:41.544+05:30  INFO 4528 --- [discovery-service] [nio-8761-exec-2] c.n.e.registry.AbstractInstanceRegistry  : Registered instance SMS-SERVICE/DESKTOP-A2CM01C:sms-service:8088 with status UP (replication=false)
+2026-10-29T09:43:41.556+05:30  INFO 4528 --- [discovery-service] [nio-8761-exec-3] c.n.e.registry.AbstractInstanceRegistry  : Registered instance DELIVERY-SERVICE/DESKTOP-A2CM01C:delivery-service:8086 with status UP (replication=false)
+2026-10-29T09:43:41.994+05:30  INFO 4528 --- [discovery-service] [nio-8761-exec-4] c.n.e.registry.AbstractInstanceRegistry  : Registered instance NOTIFICATION-SERVICE/DESKTOP-A2CM01C:notification-service:8087 with status UP (replication=false)
+2026-10-29T09:43:42.022+05:30  INFO 4528 --- [discovery-service] [nio-8761-exec-6] c.n.e.registry.AbstractInstanceRegistry  : Registered instance USER-SERVICE/DESKTOP-A2CM01C:user-service:8082 with status UP (replication=true)
+2026-10-29T09:43:42.023+05:30  INFO 4528 --- [discovery-service] [nio-8761-exec-6] c.n.e.registry.AbstractInstanceRegistry  : Registered instance SMS-SERVICE/DESKTOP-A2CM01C:sms-service:8088 with status UP (replication=true)
+2026-10-29T09:43:42.023+05:30  INFO 4528 --- [discovery-service] [nio-8761-exec-6] c.n.e.registry.AbstractInstanceRegistry  : Registered instance DELIVERY-SERVICE/DESKTOP-A2CM01C:delivery-service:8086 with status UP (replication=true)
+2026-10-29T09:43:42.024+05:30  INFO 4528 --- [discovery-service] [nio-8761-exec-6] c.n.e.registry.AbstractInstanceRegistry  : Registered instance NOTIFICATION-SERVICE/DESKTOP-A2CM01C:notification-service:8087 with status UP (replication=true)
+2026-10-29T09:43:43.406+05:30  INFO 4528 --- [discovery-service] [nio-8761-exec-9] c.n.e.registry.AbstractInstanceRegistry  : Registered instance MENU-SERVICE/DESKTOP-A2CM01C:menu-service:8084 with status UP (replication=false)
+2026-10-29T09:43:43.692+05:30  INFO 4528 --- [discovery-service] [nio-8761-exec-1] c.n.e.registry.AbstractInstanceRegistry  : Registered instance RESTAURANT-SERVICE/DESKTOP-A2CM01C:restaurant-service:8083 with status UP (replication=false)
+2026-10-29T09:43:43.744+05:30  INFO 4528 --- [discovery-service] [nio-8761-exec-2] c.n.e.registry.AbstractInstanceRegistry  : Registered instance AUTH-SERVICE/DESKTOP-A2CM01C:auth-service:8092 with status UP (replication=false)
+2026-10-29T09:43:43.786+05:30  INFO 4528 --- [discovery-service] [a-EvictionTimer] c.n.e.registry.AbstractInstanceRegistry  : Running the evict task with compensationTime 0ms
+2026-10-29T09:43:43.929+05:30  INFO 4528 --- [discovery-service] [nio-8761-exec-3] c.n.e.registry.AbstractInstanceRegistry  : Registered instance MENU-SERVICE/DESKTOP-A2CM01C:menu-service:8084 with status UP (replication=true)
+2026-10-29T09:43:43.930+05:30  INFO 4528 --- [discovery-service] [nio-8761-exec-3] c.n.e.registry.AbstractInstanceRegistry  : Registered instance RESTAURANT-SERVICE/DESKTOP-A2CM01C:restaurant-service:8083 with status UP (replication=true)
+2026-10-29T09:43:43.930+05:30  INFO 4528 --- [discovery-service] [nio-8761-exec-3] c.n.e.registry.AbstractInstanceRegistry  : Registered instance AUTH-SERVICE/DESKTOP-A2CM01C:auth-service:8092 with status UP (replication=true)
+2026-10-29T09:43:45.560+05:30  INFO 4528 --- [discovery-service] [nio-8761-exec-4] c.n.e.registry.AbstractInstanceRegistry  : Registered instance ORDER-SERVICE/DESKTOP-A2CM01C:order-service:8085 with status UP (replication=false)
+2026-10-29T09:43:46.073+05:30  INFO 4528 --- [discovery-service] [nio-8761-exec-6] c.n.e.registry.AbstractInstanceRegistry  : Registered instance ORDER-SERVICE/DESKTOP-A2CM01C:order-service:8085 with status UP (replication=true)
+2026-10-29T09:44:43.787+05:30  INFO 4528 --- [discovery-service] [a-EvictionTimer] c.n.e.registry.AbstractInstanceRegistry  : Running the evict task with compensationTime 0ms
+2026-10-29T09:45:43.803+05:30  INFO 4528 --- [discovery-service] [a-EvictionTimer] c.n.e.registry.AbstractInstanceRegistry  : Running the evict task with compensationTime 15ms
+2026-10-29T09:46:43.805+05:30  INFO 4528 --- [discovery-service] [a-EvictionTimer] c.n.e.registry.AbstractInstanceRegistry  : Running the evict task with compensationTime 2ms
+2026-10-29T09:47:43.807+05:30  INFO 4528 --- [discovery-service] [a-EvictionTimer] c.n.e.registry.AbstractInstanceRegistry  : Running the evict task with compensationTime 1ms
+2026-10-29T09:48:43.811+05:30  INFO 4528 --- [discovery-service] [a-EvictionTimer] c.n.e.registry.AbstractInstanceRegistry  : Running the evict task with compensationTime 4ms
+2026-10-29T09:49:43.819+05:30  INFO 4528 --- [discovery-service] [a-EvictionTimer] c.n.e.registry.AbstractInstanceRegistry  : Running the evict task with compensationTime 7ms
+^C
